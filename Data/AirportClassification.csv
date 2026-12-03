@@ -1,0 +1,1616 @@
+﻿AirportID,AirportCode,CityName,StateName,LocationType
+10001,01A,"Afognak Lake, AK",Alaska,Rural
+10005,05A,"Little Squaw, AK",Alaska,Rural
+10006,06A,"Kizhuyak, AK",Alaska,Rural
+10009,09A,"Homer, AK",Alaska,Rural
+10010,1B1,"Hudson, NY",New York,Rural
+10011,1G4,"Peach Springs, AZ",Arizona,Rural
+10012,1N7,"Blairstown, NJ",New Jersey,Rural
+10014,A01,"Fairbanks/Ft. Wainwright, AK",Alaska,Urban
+10016,A03,"Hallo Bay, AK",Alaska,Rural
+10017,A04,"Red Lake, AK",Alaska,Rural
+10019,A06,"Kougarok, AK",Alaska,Rural
+10030,A17,"Port Vita, AK",Alaska,Rural
+10031,A18,"Kantishna, AK",Alaska,Rural
+10033,A20,"Alpine, AK",Alaska,Rural
+10039,A26,"Ivotuk, AK",Alaska,Rural
+10040,A27,"Pogo Mines, AK",Alaska,Rural
+10042,A29,"Kiluda Bay, AK",Alaska,Rural
+10043,A30,"Terror Lake, AK",Alaska,Rural
+10047,A34,"Laura Lake, AK",Alaska,Rural
+10056,A43,"Kodiak Island, AK",Alaska,Rural
+10061,A48,"Port Hobron, AK",Alaska,Rural
+10063,A50,"Big Bay, AK",Alaska,Rural
+10065,A52,"Silver Salmon Creek, AK",Alaska,Rural
+10076,A63,"Yukon Charley Rivvers, AK",Alaska,Rural
+10078,A65,"Karluk Portage, AK",Alaska,Rural
+10083,A70,"Village Islands, AK",Alaska,Rural
+10085,A72,"Chinitna Bay, AK",Alaska,Rural
+10086,A73,"McKinley Park, AK",Alaska,Rural
+10088,A75,"Malina Bay, AK",Alaska,Rural
+10089,A76,"Red Fox Bay, AK",Alaska,Rural
+10100,A87,"Carry Inlet, AK",Alaska,Rural
+10122,AAF,"Apalachicola, FL",Florida,Rural
+10135,ABE,"Allentown/Bethlehem/Easton, PA",Pennsylvania,Urban
+10136,ABI,"Abilene, TX",Texas,Urban
+10139,ABL,"Ambler, AK",Alaska,Rural
+10140,ABQ,"Albuquerque, NM",New Mexico,Urban
+10141,ABR,"Aberdeen, SD",South Dakota,Rural
+10146,ABY,"Albany, GA",Georgia,Urban
+10154,ACK,"Nantucket, MA",Massachusetts,Rural
+10155,ACT,"Waco, TX",Texas,Urban
+10157,ACV,"Arcata/Eureka, CA",California,Rural
+10158,ACY,"Atlantic City, NJ",New Jersey,Urban
+10165,ADK,"Adak Island, AK",Alaska,Rural
+10167,ADM,"Ardmore, OK",Oklahoma,Rural
+10170,ADQ,"Kodiak, AK",Alaska,Rural
+10171,ADS,"Dallas, TX",Texas,Urban
+10172,ADW,"Camp Springs, MD",Maryland,Urban
+10184,AET,"Allakaket, AK",Alaska,Rural
+10185,AEX,"Alexandria, LA",Louisiana,Urban
+10191,AFO,"Afton, WY",Wyoming,Rural
+10194,AFW,"Dallas/Fort Worth, TX",Texas,Urban
+10198,AGC,"Pittsburgh, PA",Pennsylvania,Urban
+10204,AGN,"Angoon, AK",Alaska,Rural
+10208,AGS,"Augusta, GA",Georgia,Urban
+10216,AHN,"Athens, GA",Georgia,Urban
+10221,AIA,"Alliance, NE",Nebraska,Rural
+10223,AID,"Anderson, IN",Indiana,Urban
+10224,AIK,"Aiken, SC",South Carolina,Urban
+10225,AIN,"Wainwright, AK",Alaska,Rural
+10237,AKB,"Atka, AK",Alaska,Rural
+10241,AKI,"Akiak, AK",Alaska,Rural
+10243,AKK,"Akhiok, AK",Alaska,Rural
+10245,AKN,"King Salmon, AK",Alaska,Rural
+10247,AKP,"Anaktuvuk Pass, AK",Alaska,Rural
+10257,ALB,"Albany, NY",New York,Urban
+10259,ALE,"Alpine, TX",Texas,Rural
+10266,ALM,"Alamogordo, NM",New Mexico,Rural
+10267,ALN,"Alton, IL",Illinois,Urban
+10268,ALO,"Waterloo, IA",Iowa,Urban
+10272,ALS,"Alamosa, CO",Colorado,Rural
+10275,ALW,"Walla Walla, WA",Washington,Urban
+10278,ALZ,"Lazy Bay, AK",Alaska,Rural
+10279,AMA,"Amarillo, TX",Texas,Urban
+10294,AMW,"Ames, IA",Iowa,Urban
+10298,ANB,"Anniston, AL",Alabama,Urban
+10299,ANC,"Anchorage, AK",Alaska,Urban
+10300,AND,"Anderson, SC",South Carolina,Urban
+10304,ANI,"Aniak, AK",Alaska,Rural
+10309,ANP,"Annapolis, MD",Maryland,Urban
+10313,ANV,"Anvik, AK",Alaska,Rural
+10322,AOO,"Altoona, PA",Pennsylvania,Urban
+10324,AOS,"Amook Bay, AK",Alaska,Rural
+10325,APA,"Denver, CO",Colorado,Urban
+10327,APC,"Napa, CA",California,Urban
+10329,APF,"Naples, FL",Florida,Urban
+10333,APN,"Alpena, MI",Michigan,Rural
+10345,AR1,"Russellville, AR",Arkansas,Rural
+10347,ARA,"New Iberia, LA",Louisiana,Rural
+10348,ARB,"Ann Arbor, MI",Michigan,Urban
+10349,ARC,"Arctic Village, AK",Alaska,Rural
+10352,ARG,"Walnut Ridge, AR",Arkansas,Rural
+10361,ART,"Watertown, NY",New York,Urban
+10363,ARV,"Minocqua/Woodruff, WI",Wisconsin,Rural
+10372,ASE,"Aspen, CO",Colorado,Rural
+10374,ASH,"Nashua, NH",New Hampshire,Urban
+10380,ASN,"Talladega, AL",Alabama,Rural
+10385,AST,"Astoria/Seaside, OR",Oregon,Rural
+10388,ASX,"Ashland, WI",Wisconsin,Rural
+10396,ATK,"Atqasuk, AK",Alaska,Rural
+10397,ATL,"Atlanta, GA",Georgia,Urban
+10400,ATO,"Athens, OH",Ohio,Rural
+10404,ATS,"Artesia, NM",New Mexico,Rural
+10405,ATT,"Atmautluak, AK",Alaska,Rural
+10408,ATW,"Appleton, WI",Wisconsin,Urban
+10409,ATY,"Watertown, SD",South Dakota,Rural
+10414,AUG,"Augusta/Waterville, ME",Maine,Rural
+10416,AUK,"Alakanuk, AK",Alaska,Rural
+10418,AUN,"Auburn, CA",California,Urban
+10419,AUO,"Auburn, AL",Alabama,Urban
+10423,AUS,"Austin, TX",Texas,Urban
+10427,AUZ,"Aurora, IL",Illinois,Urban
+10431,AVL,"Asheville, NC",North Carolina,Urban
+10433,AVO,"Avon Park, FL",Florida,Rural
+10434,AVP,"Scranton/Wilkes-Barre, PA",Pennsylvania,Urban
+10436,AVW,"Tucson, AZ",Arizona,Urban
+10439,AWK,"Wake Island, TT",U.S. Pacific Trust Territories and Possessions,Rural
+10449,AXN,"Alexandria, MN",Minnesota,Rural
+10455,AXX,"Eagle Nest, NM",New Mexico,Rural
+10460,AYS,"Waycross, GA",Georgia,Rural
+10463,AZ1,"Grand Canyon, AZ",Arizona,Rural
+10465,AZ3,"Glendale, AZ",Arizona,Urban
+10466,AZA,"Phoenix, AZ",Arizona,Urban
+10469,AZO,"Kalamazoo, MI",Michigan,Urban
+10471,B19,"Biddeford, ME",Maine,Urban
+10472,B21,"Carrabassett, ME",Maine,Rural
+10476,BAD,"Shreveport, LA",Louisiana,Urban
+10478,BAF,"Westfield, MA",Massachusetts,Urban
+10484,BAM,"Battle Mountain, NV",Nevada,Rural
+10504,BBX,"Blue Bell, PA",Pennsylvania,Urban
+10508,BCB,"Blacksburg, VA",Virginia,Urban
+10511,BCE,"Bryce Canyon, UT",Utah,Rural
+10519,BCT,"Boca Raton, FL",Florida,Urban
+10529,BDL,"Hartford, CT",Connecticut,Urban
+10535,BDR,"Bridgeport, CT",Connecticut,Urban
+10538,BDY,"Bandon, OR",Oregon,Rural
+10540,BED,"Bedford, MA",Massachusetts,Urban
+10543,BEH,"Benton Harbor/St. Joseph, MI",Michigan,Urban
+10551,BET,"Bethel, AK",Alaska,Rural
+10556,BFB,"Blue Fox Bay, AK",Alaska,Rural
+10557,BFD,"Bradford, PA",Pennsylvania,Rural
+10558,BFF,"Scottsbluff, NE",Nebraska,Rural
+10559,BFI,"Seattle, WA",Washington,Urban
+10560,BFK,"Aurora, CO",Colorado,Urban
+10561,BFL,"Bakersfield, CA",California,Urban
+10562,BFM,"Mobile, AL",Alabama,Urban
+10569,BFT,"Beaufort, SC",South Carolina,Rural
+10572,BGD,"Borger, TX",Texas,Rural
+10573,BGE,"Bainbridge, GA",Georgia,Rural
+10577,BGM,"Binghamton, NY",New York,Urban
+10581,BGR,"Bangor, ME",Maine,Urban
+10582,BGS,"Big Spring, TX",Texas,Rural
+10583,BGT,"Bagdad, AZ",Arizona,Rural
+10589,BHB,"Bar Harbor, ME",Maine,Rural
+10590,IFP,"Bullhead City, AZ",Arizona,Urban
+10599,BHM,"Birmingham, AL",Alabama,Urban
+10613,BID,"Block Island, RI",Rhode Island,Rural
+10615,BIF,"El Paso, TX",Texas,Urban
+10617,BIH,"Bishop, CA",California,Rural
+10620,BIL,"Billings, MT",Montana,Urban
+10627,BIS,"Bismarck/Mandan, ND",North Dakota,Urban
+10630,BJC,"Broomfield, CO",Colorado,Urban
+10631,BJI,"Bemidji, MN",Minnesota,Rural
+10640,BKC,"Buckland, AK",Alaska,Rural
+10643,BKG,"Branson, MO",Missouri,Rural
+10647,BKL,"Cleveland, OH",Ohio,Urban
+10654,BKW,"Beckley, WV",West Virginia,Urban
+10655,BKX,"Brookings, SD",South Dakota,Rural
+10661,BLD,"Boulder City, NV",Nevada,Urban
+10665,BLH,"Blythe, CA",California,Rural
+10666,BLI,"Bellingham, WA",Washington,Urban
+10670,BLM,"Belmar/Farmingdale, NJ",New Jersey,Urban
+10676,BLV,"Belleville, IL",Illinois,Urban
+10680,BMC,"Brigham City, UT",Utah,Urban
+10683,BMG,"Bloomington, IN",Indiana,Urban
+10685,BMI,"Bloomington/Normal, IL",Illinois,Urban
+10687,BML,"Berlin, NH",New Hampshire,Rural
+10693,BNA,"Nashville, TN",Tennessee,Urban
+10697,BNF,"Baranof, AK",Alaska,Rural
+10713,BOI,"Boise, ID",Idaho,Urban
+10715,BOK,"Brookings, OR",Oregon,Rural
+10721,BOS,"Boston, MA",Massachusetts,Urban
+10722,BOW,"Bartow, FL",Florida,Urban
+10728,BPT,"Beaumont/Port Arthur, TX",Texas,Urban
+10731,BQK,"Brunswick, GA",Georgia,Urban
+10732,BQN,"Aguadilla, PR",Puerto Rico,Urban
+10739,BRD,"Brainerd, MN",Minnesota,Rural
+10744,BRL,"Burlington, IA",Iowa,Rural
+10747,BRO,"Brownsville, TX",Texas,Urban
+10754,BRW,"Barrow, AK",Alaska,Rural
+10756,BRY,"Bardstown, KY",Kentucky,Rural
+10775,BTI,"Barter Island, AK",Alaska,Rural
+10778,BTL,"Battle Creek, MI",Michigan,Urban
+10779,BTM,"Butte, MT",Montana,Rural
+10780,BTP,"Butler, PA",Pennsylvania,Urban
+10781,BTR,"Baton Rouge, LA",Louisiana,Urban
+10783,BTT,"Bettles, AK",Alaska,Rural
+10785,BTV,"Burlington, VT",Vermont,Urban
+10792,BUF,"Buffalo, NY",New York,Urban
+10800,BUR,"Burbank, CA",California,Urban
+10815,BVY,"Beverly, MA",Massachusetts,Urban
+10817,BWD,"Brownwood, TX",Texas,Rural
+10819,BWG,"Bowling Green, KY",Kentucky,Urban
+10821,BWI,"Baltimore, MD",Maryland,Urban
+10836,RKH,"Rock Hill, SC",South Carolina,Urban
+10838,BYH,"Blytheville, AR",Arkansas,Rural
+10844,BYW,"Blakely Island, WA",Washington,Rural
+10849,BZN,"Bozeman, MT",Montana,Rural
+10857,C01,"Camarillo, CA",California,Urban
+10868,CAE,"Columbia, SC",South Carolina,Urban
+10874,CAK,"Akron, OH",Ohio,Urban
+10879,CAR,"Caribou, ME",Maine,Rural
+10886,CBA,"Corner Bay, AK",Alaska,Rural
+10888,CBE,"Cumberland, MD",Maryland,Rural
+10892,CBK,"Colby, KS",Kansas,Rural
+10910,CCR,"Concord, CA",California,Urban
+10917,CDB,"Cold Bay, AK",Alaska,Rural
+10918,CDC,"Cedar City, UT",Utah,Rural
+10923,CDL,"Candle, AK",Alaska,Rural
+10924,CDN,"Camden, SC",South Carolina,Rural
+10925,CDR,"Chadron, NE",Nebraska,Rural
+10926,CDV,"Cordova, AK",Alaska,Rural
+10927,CDW,"Caldwell, NJ",New Jersey,Urban
+10930,CEC,"Crescent City, CA",California,Rural
+10933,CEF,"Chicopee Falls, MA",Massachusetts,Urban
+10938,CEM,"Central, AK",Alaska,Rural
+10945,CEU,"Clemson, SC",South Carolina,Rural
+10947,CEW,"Crestview, FL",Florida,Urban
+10949,CEY,"Murray, KY",Kentucky,Rural
+10950,CEZ,"Cortez, CO",Colorado,Rural
+10958,CFT,"Clifton, AZ",Arizona,Rural
+10960,CFV,"Coffeyville, KS",Kansas,Rural
+10961,CGA,"Craig, AK",Alaska,Rural
+10964,CGE,"Cambridge, MD",Maryland,Rural
+10965,CGF,"Cleveland, OH",Ohio,Urban
+10967,CGI,"Cape Girardeau, MO",Missouri,Urban
+10975,CGS,"College Park, MD",Maryland,Urban
+10979,CGZ,"Casa Grande, AZ",Arizona,Urban
+10980,CHA,"Chattanooga, TN",Tennessee,Urban
+10990,CHO,"Charlottesville, VA",Virginia,Urban
+10991,CHP,"Circle Hot Springs, AK",Alaska,Rural
+10994,CHS,"Charleston, SC",South Carolina,Urban
+10996,CHU,"Chuathbaluk, AK",Alaska,Rural
+11001,CIB,"Avalon, CA",California,Rural
+11002,CIC,"Chico, CA",California,Urban
+11003,CID,"Cedar Rapids/Iowa City, IA",Iowa,Urban
+11007,CIK,"Chalkyitsik, AK",Alaska,Rural
+11008,CIL,"Council, AK",Alaska,Rural
+11013,CIU,"Sault Ste. Marie, MI",Michigan,Rural
+11027,CKB,"Clarksburg/Fairmont, WV",West Virginia,Rural
+11028,CKD,"Crooked Creek, AK",Alaska,Rural
+11034,CKU,"Cordova, AK",Alaska,Rural
+11035,CKV,"Clarksville, TN",Tennessee,Urban
+11036,CKX,"Chicken, AK",Alaska,Rural
+11041,CLD,"Carlsbad, CA",California,Urban
+11042,CLE,"Cleveland, OH",Ohio,Urban
+11043,CLF,"Clear, AK",Alaska,Rural
+11049,CLL,"College Station/Bryan, TX",Texas,Urban
+11050,CLM,"Port Angeles, WA",Washington,Rural
+11053,CLP,"Clarks Point, AK",Alaska,Rural
+11056,CLS,"Chehalis, WA",Washington,Rural
+11057,CLT,"Charlotte, NC",North Carolina,Urban
+11058,CLU,"Columbus, IN",Indiana,Urban
+11066,CMH,"Columbus, OH",Ohio,Urban
+11067,CMI,"Champaign/Urbana, IL",Illinois,Urban
+11076,CMX,"Hancock/Houghton, MI",Michigan,Rural
+11085,CNM,"Carlsbad, NM",New Mexico,Rural
+11086,CNO,"Chino, CA",California,Urban
+11090,CNW,"Waco, TX",Texas,Urban
+11092,CNY,"Moab, UT",Utah,Rural
+11097,COD,"Cody, WY",Wyoming,Rural
+11098,COE,"Coeur d'Alene, ID",Idaho,Urban
+11099,COF,"Cocoa Beach, FL",Florida,Urban
+11106,CON,"Concord, NH",New Hampshire,Urban
+11109,COS,"Colorado Springs, CO",Colorado,Urban
+11111,COU,"Columbia, MO",Missouri,Urban
+11122,CPR,"Casper, WY",Wyoming,Urban
+11123,CPS,"St. Louis, MO",Missouri,Urban
+11126,CPX,"Culebra, PR",Puerto Rico,Rural
+11135,CRE,"Myrtle Beach, SC",South Carolina,Urban
+11136,CRG,"Jacksonville, FL",Florida,Urban
+11140,CRP,"Corpus Christi, TX",Texas,Urban
+11143,CRS,"Corsicana, TX",Texas,Rural
+11146,CRW,"Charleston/Dunbar, WV",West Virginia,Urban
+11150,CSG,"Columbus, GA",Georgia,Urban
+11152,CSM,"Clinton, OK",Oklahoma,Rural
+11153,CSN,"Carson City, NV",Nevada,Urban
+11165,CTH,"Coatesville, PA",Pennsylvania,Urban
+11175,CTY,"Cross City, FL",Florida,Rural
+11193,CVG,"Cincinnati, OH",Kentucky,Urban
+11197,CVN,"Clovis, NM",New Mexico,Rural
+11198,CVO,"Corvallis, OR",Oregon,Urban
+11200,CVS,"Clovis, NM",New Mexico,Rural
+11203,CWA,"Mosinee, WI",Wisconsin,Urban
+11207,CWI,"Clinton, IA",Iowa,Rural
+11209,CWS,"Center Island, WA",Washington,Rural
+11214,CXF,"Coldfoot, AK",Alaska,Rural
+11218,CXL,"Calexico, CA",California,Urban
+11219,CXO,"Conroe, TX",Texas,Urban
+11227,CYF,"Chefornak, AK",Alaska,Rural
+11233,CYS,"Cheyenne, WY",Wyoming,Urban
+11234,CYT,"Cape Yakataga, AK",Alaska,Rural
+11241,CZF,"Cape Romanzof, AK",Alaska,Rural
+11245,CZN,"Chisana, AK",Alaska,Rural
+11246,CZO,"Chistochina, AK",Alaska,Rural
+11252,DAB,"Daytona Beach, FL",Florida,Urban
+11257,DAG,"Daggett, CA",California,Rural
+11259,DAL,"Dallas, TX",Texas,Urban
+11261,DAN,"Danville, VA",Virginia,Urban
+11267,DAY,"Dayton, OH",Ohio,Urban
+11274,DBQ,"Dubuque, IA",Iowa,Urban
+11278,DCA,"Washington, DC",Virginia,Urban
+11280,DCK,"Dahl Creek, AK",Alaska,Rural
+11282,DCU,"Decatur, AL",Alabama,Urban
+11283,DDC,"Dodge City, KS",Kansas,Rural
+11288,DEC,"Decatur, IL",Illinois,Urban
+11289,DEH,"Decorah, IA",Iowa,Rural
+11292,DEN,"Denver, CO",Colorado,Urban
+11295,DET,"Detroit, MI",Michigan,Urban
+11298,DFW,"Dallas/Fort Worth, TX",Texas,Urban
+11299,DGB,"Danger Bay, AK",Alaska,Rural
+11303,DGW,"Douglas, WY",Wyoming,Rural
+11308,DHN,"Dothan, AL",Alabama,Urban
+11309,DHT,"Dalhart, TX",Texas,Rural
+11315,DIK,"Dickinson, ND",North Dakota,Rural
+11317,DIO,"Diomede Island, AK",Alaska,Rural
+11327,DJN,"Delta Junction, AK",Alaska,Rural
+11331,DKK,"Dunkirk, NY",New York,Rural
+11335,DLF,"Del Rio, TX",Texas,Rural
+11336,DLG,"Dillingham, AK",Alaska,Rural
+11337,DLH,"Duluth, MN",Minnesota,Urban
+11342,DLS,"The Dalles, OR",Oregon,Rural
+11344,DMA,"Tucson, AZ",Arizona,Urban
+11348,DMN,"Deming, NM",New Mexico,Rural
+11358,DNL,"Augusta, GA",Georgia,Urban
+11367,DOF,"Dora Bay, AK",Alaska,Rural
+11375,DOV,"Dover, DE",Delaware,Urban
+11376,DPA,"Chicago, IL",Illinois,Urban
+11381,AA8,"Deadhorse, AK",Alaska,Rural
+11383,DQC,"Sebastian, FL",Florida,Urban
+11387,M91,"Springfield, TN",Tennessee,Rural
+11391,DQK,"Fort Drum, NY",New York,Urban
+11392,DQL,"Anchorage, AK",Alaska,Urban
+11394,DQN,"New Smyrna Beach, FL",Florida,Urban
+11399,DQS,"Whitmore, AZ",Arizona,Rural
+11410,DRF,"Drift River, AK",Alaska,Rural
+11411,DRG,"Deering, AK",Alaska,Rural
+11413,DRO,"Durango, CO",Colorado,Rural
+11415,DRT,"Del Rio, TX",Texas,Rural
+11421,DSI,"Destin, FL",Florida,Urban
+11423,DSM,"Des Moines, IA",Iowa,Urban
+11430,DTO,"Denton, TX",Texas,Urban
+11431,DTR,"Decatur Island, WA",Washington,Rural
+11433,DTW,"Detroit, MI",Michigan,Urban
+11434,DUA,"Durant, OK",Oklahoma,Rural
+11440,DUG,"Douglas, AZ",Arizona,Urban
+11441,DUJ,"DuBois, PA",Pennsylvania,Rural
+11445,DUT,"Unalaska, AK",Alaska,Rural
+11447,DVL,"Devils Lake, ND",North Dakota,Rural
+11450,DVT,"Phoenix, AZ",Arizona,Urban
+11453,DWH,"Houston, TX",Texas,Urban
+11456,DXR,"Danbury, CT",Connecticut,Urban
+11459,DYS,"Abilene, TX",Texas,Urban
+11463,EAA,"Eagle, AK",Alaska,Rural
+11468,EAR,"Kearney, NE",Nebraska,Rural
+11470,EAT,"Wenatchee, WA",Washington,Urban
+11471,EAU,"Eau Claire, WI",Wisconsin,Urban
+11481,ECP,"Panama City, FL",Florida,Urban
+11484,EDA,"Edna Bay, AK",Alaska,Rural
+11486,EDE,"Edenton, NC",North Carolina,Rural
+11487,EDF,"Anchorage, AK",Alaska,Urban
+11490,EDW,"Edwards, CA",California,Rural
+11492,EEK,"Eek, AK",Alaska,Rural
+11493,EEN,"Keene, NH",New Hampshire,Rural
+11495,EFD,"Houston, TX",Texas,Urban
+11496,EFK,"Newport, VT",Vermont,Rural
+11503,EGE,"Eagle, CO",Colorado,Rural
+11506,EGP,"Eagle Pass, TX",Texas,Rural
+11510,EGV,"Eagle River, WI",Wisconsin,Rural
+11511,EGX,"Egegik, AK",Alaska,Rural
+11512,EHM,"Cape Newenham, AK",Alaska,Rural
+11513,EHR,"Eagle Harbor, AK",Alaska,Rural
+11517,EIL,"Fairbanks, AK",Alaska,Urban
+11522,EKA,"Eureka, CA",California,Rural
+11523,EKI,"Elkhart, IN",Indiana,Urban
+11525,EKO,"Elko, NV",Nevada,Rural
+11526,EKX,"Elizabethtown, KY",Kentucky,Urban
+11527,EKY,"Bessemer, AL",Alabama,Urban
+11531,ELD,"El Dorado, AR",Arkansas,Rural
+11535,ELI,"Elim, AK",Alaska,Rural
+11537,ELM,"Elmira/Corning, NY",New York,Urban
+11540,ELP,"El Paso, TX",Texas,Urban
+11545,ELV,"Elfin Cove, AK",Alaska,Rural
+11550,EMK,"Emmonak, AK",Alaska,Rural
+11554,EMT,"El Monte, CA",California,Urban
+11555,ENA,"Kenai, AK",Alaska,Rural
+11559,ENN,"Nenana, AK",Alaska,Rural
+11564,ENW,"Kenosha, WI",Wisconsin,Urban
+11577,ERI,"Erie, PA",Pennsylvania,Urban
+11582,ERV,"Kerrville, TX",Texas,Rural
+11587,ESC,"Escanaba, MI",Michigan,Rural
+11588,ESD,"Eastsound, WA",Washington,Rural
+11592,ESN,"Easton, MD",Maryland,Rural
+11603,EUG,"Eugene, OR",Oregon,Urban
+11612,EVV,"Evansville, IN",Indiana,Urban
+11615,EWB,"New Bedford/Fall River, MA",Massachusetts,Urban
+11617,EWN,"New Bern/Morehead/Beaufort, NC",North Carolina,Urban
+11618,EWR,"Newark, NJ",New Jersey,Urban
+11619,EXI,"Excursion Inlet, AK",Alaska,Rural
+11624,EYW,"Key West, FL",Florida,Rural
+11627,RBK,"Murrieta/Temecula, CA",California,Urban
+11630,FAI,"Fairbanks, AK",Alaska,Urban
+11632,FAK,"False Island, AK",Alaska,Rural
+11637,FAR,"Fargo, ND",North Dakota,Urban
+11638,FAT,"Fresno, CA",California,Urban
+11641,FAY,"Fayetteville, NC",North Carolina,Urban
+11643,FBK,"Fairbanks, AK",Alaska,Urban
+11646,FBS,"Friday Harbor, WA",Washington,Rural
+11648,FCA,"Kalispell, MT",Montana,Rural
+11650,FCM,"Minneapolis, MN",Minnesota,Urban
+11656,FDK,"Frederick, MD",Maryland,Urban
+11659,FDY,"Findlay, OH",Ohio,Rural
+11668,FFO,"Dayton, OH",Ohio,Urban
+11673,FHU,"Fort Huachuca, AZ",Arizona,Urban
+11675,FID,"Fishers Island, NY",New York,Rural
+11686,FL1,"Zephyrhills, FL",Florida,Urban
+11689,FL4,"Bunnell, FL",Florida,Rural
+11693,FLD,"Fond Du Lac, WI",Wisconsin,Urban
+11695,FLG,"Flagstaff, AZ",Arizona,Urban
+11697,FLL,"Fort Lauderdale, FL",Florida,Urban
+11699,FLO,"Florence, SC",South Carolina,Urban
+11702,FLT,"Flat, AK",Alaska,Rural
+11711,FMN,"Farmington, NM",New Mexico,Urban
+11714,FMY,"Fort Myers, FL",Florida,Urban
+11719,FNL,"Fort Collins/Loveland, CO",Colorado,Urban
+11720,FNR,"Funter Bay Alaska, AK",Alaska,Rural
+11721,FNT,"Flint, MI",Michigan,Urban
+11725,FOD,"Fort Dodge, IA",Iowa,Rural
+11726,FOE,"Topeka, KS",Kansas,Urban
+11728,FOK,"Westhampton, NY",New York,Urban
+11732,FPR,"Fort Pierce, FL",Florida,Urban
+11733,FPY,"Perry, FL",Florida,Rural
+11742,FQI,"Scott, KY",Kentucky,Rural
+11750,FQQ,"Dry Bay, AK",Alaska,Rural
+11762,FRD,"Friday Harbor, WA",Washington,Rural
+11764,FRG,"East Farmingdale, NY",New York,Urban
+11769,FRR,"Front Royal, VA",Virginia,Rural
+11773,FRY,"Fryeburg, ME",Maine,Rural
+11775,FSD,"Sioux Falls, SD",South Dakota,Urban
+11778,FSM,"Fort Smith, AR",Arkansas,Urban
+11780,FST,"Ft. Stockton, TX",Texas,Rural
+11789,FTW,"Dallas/Fort Worth, TX",Texas,Urban
+11790,FTY,"Atlanta, GA",Georgia,Urban
+11803,FVG,"Wickenburg, AZ",Arizona,Rural
+11811,FVO,"Aurora, OR",Oregon,Urban
+11813,FVQ,"Donlin Creek Mine, AK",Alaska,Rural
+11822,FVZ,"Deadhorse, AK",Alaska,Rural
+11823,FWA,"Fort Wayne, IN",Indiana,Urban
+11825,FWL,"Farewell, AK",Alaska,Rural
+11827,FXE,"Fort Lauderdale, FL",Florida,Urban
+11828,A35,"Kaktovik, AK",Alaska,Rural
+11833,FYU,"Fort Yukon, AK",Alaska,Rural
+11834,FYV,"Fayetteville, AR",Arkansas,Urban
+11840,GAD,"Gadsden, AL",Alabama,Urban
+11842,GAI,"Gaithersburg, MD",Maryland,Urban
+11844,GAL,"Galena, AK",Alaska,Rural
+11845,GAM,"Gambell, AK",Alaska,Rural
+11859,GBH,"Galbraith Lake, AK",Alaska,Rural
+11862,GBR,"Great Barrington, MA",Massachusetts,Rural
+11865,GCC,"Gillette, WY",Wyoming,Rural
+11867,GCK,"Garden City, KS",Kansas,Rural
+11869,GCN,"Grand Canyon, AZ",Arizona,Rural
+11870,GCY,"Greeneville, TN",Tennessee,Rural
+11871,GDC,"Greenville, SC",South Carolina,Urban
+11879,GDV,"Glendive, MT",Montana,Rural
+11883,GED,"Georgetown, DE",Delaware,Rural
+11884,GEG,"Spokane, WA",Washington,Urban
+11885,GEK,"Ganes Creek, AK",Alaska,Rural
+11893,GEY,"Greybull, WY",Wyoming,Rural
+11898,GFK,"Grand Forks, ND",North Dakota,Urban
+11899,GFL,"Glens Falls, NY",New York,Urban
+11904,GGE,"Georgetown, SC",South Carolina,Rural
+11905,GGG,"Longview, TX",Texas,Urban
+11908,GGW,"Glasgow, MT",Montana,Rural
+11921,GJT,"Grand Junction, CO",Colorado,Urban
+11924,GKN,"Gulkana, AK",Alaska,Rural
+11931,GLH,"Greenville, MS",Mississippi,Rural
+11938,GLR,"Gaylord, MI",Michigan,Rural
+11939,GLS,"Galveston, TX",Texas,Urban
+11941,GLV,"Golovin, AK",Alaska,Rural
+11942,GLW,"Glasgow, KY",Kentucky,Rural
+11946,GMT,"Granite Mountain, AK",Alaska,Rural
+11947,GMU,"Greenville, SC",South Carolina,Urban
+11952,GNU,"Goodnews Bay, AK",Alaska,Rural
+11953,GNV,"Gainesville, FL",Florida,Urban
+11959,GOL,"Gold Beach, OR",Oregon,Rural
+11961,GON,"New London/Groton, CT",Connecticut,Urban
+11973,GPT,"Gulfport/Biloxi, MS",Mississippi,Urban
+11974,GPZ,"Grand Rapids, MN",Minnesota,Rural
+11977,GRB,"Green Bay, WI",Wisconsin,Urban
+11980,GRI,"Grand Island, NE",Nebraska,Urban
+11982,GRK,"Killeen, TX",Texas,Urban
+11986,GRR,"Grand Rapids, MI",Michigan,Urban
+11992,GSB,"Goldsboro, NC",North Carolina,Urban
+11994,GSH,"Goshen, IN",Indiana,Urban
+11995,GSO,"Greensboro/High Point, NC",North Carolina,Urban
+11996,GSP,"Greer, SC",South Carolina,Urban
+11997,GST,"Gustavus, AK",Alaska,Rural
+12003,GTF,"Great Falls, MT",Montana,Urban
+12007,GTR,"Columbus, MS",Mississippi,Rural
+12012,GUC,"Gunnison, CO",Colorado,Rural
+12016,GUM,"Guam, TT",U.S. Pacific Trust Territories and Possessions,Urban
+12018,GUP,"Gallup, NM",New Mexico,Rural
+12021,GUS,"Peru, IN",Indiana,Rural
+12028,GVL,"Gainesville, GA",Georgia,Urban
+12029,GVQ,"Batavia, NY",New York,Rural
+12031,GVT,"Greenville, TX",Texas,Rural
+12039,GWO,"Greenwood, MS",Mississippi,Rural
+12054,GYR,"Goodyear, AZ",Arizona,Urban
+12055,GYY,"Gary, IN",Indiana,Urban
+12062,HAF,"Half Moon Bay, CA",California,Urban
+12068,HAO,"Hamilton, OH",Ohio,Urban
+12070,HAR,"Harrisburg, PA",Pennsylvania,Urban
+12087,HCR,"Holy Cross, AK",Alaska,Rural
+12092,HDH,"Mokuleia, HI",Hawaii,Rural
+12094,HDN,"Hayden, CO",Colorado,Rural
+12106,HEZ,"Natchez, MS",Mississippi,Rural
+12108,HFD,"Hartford, CT",Connecticut,Urban
+12119,HGR,"Hagerstown, MD",Maryland,Urban
+12122,HGZ,"Hogatza, AK",Alaska,Rural
+12124,HHH,"Hilton Head, SC",South Carolina,Rural
+12127,HHR,"Hawthorne, CA",California,Urban
+12128,KS3,"Hiawatha, KS",Kansas,Rural
+12129,HIB,"Hibbing, MN",Minnesota,Rural
+12130,HIE,"Whitefield, NH",New Hampshire,Rural
+12131,HIF,"Ogden, UT",Utah,Urban
+12132,HII,"Lake Havasu City, AZ",Arizona,Urban
+12134,HIK,"Honolulu, HI",Hawaii,Urban
+12136,HIO,"Hillsboro, OR",Oregon,Urban
+12141,HKB,"Healy, AK",Alaska,Rural
+12149,HKY,"Hickory, NC",North Carolina,Urban
+12153,HLG,"Wheeling, WV",West Virginia,Urban
+12154,HLI,"Hollister, CA",California,Urban
+12155,HLM,"Holland, MI",Michigan,Urban
+12156,HLN,"Helena, MT",Montana,Rural
+12163,HMN,"Alamogordo, NM",New Mexico,Rural
+12171,HNH,"Hoonah, AK",Alaska,Rural
+12173,HNL,"Honolulu, HI",Hawaii,Urban
+12174,HNM,"Hana, HI",Hawaii,Rural
+12175,HNS,"Haines, AK",Alaska,Rural
+12177,HOB,"Hobbs, NM",New Mexico,Rural
+12184,HOM,"Homer, AK",Alaska,Rural
+12185,HON,"Huron, SD",South Dakota,Rural
+12187,HOP,"Hopkinsville, KY",Kentucky,Rural
+12190,HOT,"Hot Springs, AR",Arkansas,Urban
+12191,HOU,"Houston, TX",Texas,Urban
+12195,HPB,"Hooper Bay, AK",Alaska,Rural
+12197,HPN,"White Plains, NY",New York,Urban
+12200,HQM,"Hoquiam, WA",Washington,Rural
+12206,HRL,"Harlingen/San Benito, TX",Texas,Urban
+12207,HRO,"Harrison, AR",Arkansas,Rural
+12211,HSH,"Las Vegas, NV",Nevada,Urban
+12214,HSL,"Huslia, AK",Alaska,Rural
+12216,HST,"Homestead, FL",Florida,Urban
+12217,HSV,"Huntsville, AL",Alabama,Urban
+12222,HTO,"East Hampton, NY",New York,Urban
+12223,HTS,"Ashland, WV",West Virginia,Urban
+12228,HUF,"Terre Haute, IN",Indiana,Urban
+12232,HUL,"Houlton, ME",Maine,Rural
+12233,HUM,"Houma, LA",Louisiana,Urban
+12235,HUS,"Hughes, AK",Alaska,Rural
+12236,HUT,"Hutchinson, KS",Kansas,Rural
+12244,HVN,"New Haven, CT",Connecticut,Urban
+12245,HVR,"Havre, MT",Montana,Rural
+12247,HWD,"Hayward, CA",California,Urban
+12250,HYA,"Hyannis, MA",Massachusetts,Urban
+12252,HYG,"Hydaburg, AK",Alaska,Rural
+12253,HYL,"Hollis, AK",Alaska,Rural
+12254,HYR,"Hayward, WI",Wisconsin,Rural
+12255,HYS,"Hays, KS",Kansas,Rural
+12259,HZL,"Hazleton, PA",Pennsylvania,Urban
+12263,IAB,"Wichita, KS",Kansas,Urban
+12264,IAD,"Washington, DC",Virginia,Urban
+12265,IAG,"Niagara Falls, NY",New York,Urban
+12266,IAH,"Houston, TX",Texas,Urban
+12268,IAN,"Kiana, AK",Alaska,Rural
+12278,ICT,"Wichita, KS",Kansas,Urban
+12280,IDA,"Idaho Falls, ID",Idaho,Urban
+12281,IDI,"Indiana, PA",Pennsylvania,Rural
+12283,IDP,"Independence, KS",Kansas,Rural
+12294,IGG,"Igiugig, AK",Alaska,Rural
+12297,IGM,"Kingman, AZ",Arizona,Urban
+12306,LOT,"Chicago/Romeoville, IL",Illinois,Urban
+12314,IKK,"Kankakee, IL",Illinois,Urban
+12315,IKO,"Nikolski, AK",Alaska,Rural
+12317,IKV,"Ankeny, IA",Iowa,Urban
+12320,ILG,"Wilmington, DE",Delaware,Urban
+12321,ILI,"Iliamna, AK",Alaska,Rural
+12323,ILM,"Wilmington, NC",North Carolina,Urban
+12324,ILN,"Wilmington, OH",Ohio,Rural
+12333,IMM,"Immokalee, FL",Florida,Rural
+12335,IMT,"Iron Mountain/Kingsfd, MI",Michigan,Rural
+12337,IN2,"Indianapolis, IN",Indiana,Urban
+12339,IND,"Indianapolis, IN",Indiana,Urban
+12343,INL,"International Falls, MN",Minnesota,Rural
+12347,INS,"Indian Springs, NV",Nevada,Rural
+12348,INT,"Winston-Salem, NC",North Carolina,Urban
+12358,IOW,"Iowa City, IA",Iowa,Urban
+12363,IPL,"El Centro, CA",California,Urban
+12365,IPT,"Williamsport, PA",Pennsylvania,Urban
+12370,IRC,"Circle, AK",Alaska,Rural
+12375,IRK,"Kirksville, MO",Missouri,Rural
+12388,ISM,"Orlando, FL",Florida,Urban
+12390,ISO,"Kinston, NC",North Carolina,Rural
+12391,ISP,"Islip, NY",New York,Urban
+12394,ISS,"Wiscasset, ME",Maine,Rural
+12396,ISW,"Wisconsin Rapids, WI",Wisconsin,Rural
+12397,ITH,"Ithaca/Cortland, NY",New York,Urban
+12402,ITO,"Hilo, HI",Hawaii,Rural
+12412,IWD,"Ironwood, MI",Michigan,Rural
+12436,IYK,"Inyokern, CA",California,Rural
+12441,JAC,"Jackson, WY",Wyoming,Rural
+12448,JAN,"Jackson/Vicksburg, MS",Mississippi,Urban
+12451,JAX,"Jacksonville, FL",Florida,Urban
+12455,JBR,"Jonesboro, AR",Arkansas,Urban
+12460,JCI,"Olathe, KS",Kansas,Urban
+12474,JEF,"Jefferson City, MO",Missouri,Urban
+12478,JFK,"New York, NY",New York,Urban
+12479,JFN,"Jefferson, OH",Ohio,Rural
+12484,JGG,"Williamsburg, VA",Virginia,Urban
+12492,JHM,"Kapalua, HI",Hawaii,Rural
+12494,JHW,"Jamestown, NY",New York,Rural
+12509,JLA,"Cooper Lodge, AK",Alaska,Rural
+12511,JLN,"Joplin, MO",Missouri,Urban
+12519,JMS,"Jamestown, ND",North Dakota,Rural
+12523,JNU,"Juneau, AK",Alaska,Rural
+12544,USA,"Concord, NC",North Carolina,Urban
+12545,JRA,"New York, NY",New York,Urban
+12546,JRB,"New York, NY",New York,Urban
+12549,JRF,"Kapolei, HI",Hawaii,Urban
+12553,JRV,"Ceiba, PR",Puerto Rico,Rural
+12559,JST,"Johnstown, PA",Pennsylvania,Urban
+12571,JVL,"Beloit/Janesville, WI",Wisconsin,Urban
+12574,TN8,"Nashville, TN",Tennessee,Urban
+12583,JZE,"Trading Bay, AK",Alaska,Rural
+12587,JZI,"Portland, TN",Tennessee,Rural
+12591,JZM,"Hog River, AK",Alaska,Rural
+12595,JZQ,"Brooksville, FL",Florida,Urban
+12598,JZT,"Arlington, TX",Texas,Urban
+12599,JZU,"Bennington, VT",Vermont,Rural
+12610,KAE,"Kake, AK",Alaska,Rural
+12615,KAL,"Kaltag, AK",Alaska,Rural
+12621,KBC,"Birch Creek, AK",Alaska,Rural
+12633,KCC,"Coffman Cove, AK",Alaska,Rural
+12635,KCG,"Chignik Bay, AK",Alaska,Rural
+12638,KCL,"Chignik Lagoon, AK",Alaska,Rural
+12641,KCQ,"Chignik, AK",Alaska,Rural
+12649,KEB,"Nanwalek, AK",Alaska,Rural
+12652,KEH,"Kenmore, WA",Washington,Urban
+12653,KEK,"Ekwok, AK",Alaska,Rural
+12661,OCA,"Key Largo, FL",Florida,Rural
+12663,KFP,"False Pass, AK",Alaska,Rural
+12671,KGK,"Koliganek, AK",Alaska,Rural
+12676,KGX,"Grayling, AK",Alaska,Rural
+12704,KKA,"Koyuk, AK",Alaska,Rural
+12705,KKB,"Kitoi Bay, AK",Alaska,Rural
+12708,KKH,"Kongiganak, AK",Alaska,Rural
+12709,KKI,"Akiachak, AK",Alaska,Rural
+12712,KKL,"Karluk Lake, AK",Alaska,Rural
+12719,KLG,"Kalskag, AK",Alaska,Rural
+12720,KLL,"Levelock, AK",Alaska,Rural
+12721,KLN,"Larsen Bay, AK",Alaska,Rural
+12725,KLS,"Kelso, WA",Washington,Urban
+12728,KLW,"Klawock, AK",Alaska,Rural
+12737,KMO,"Manokotak, AK",Alaska,Rural
+12743,KMY,"Moser Bay, AK",Alaska,Rural
+12745,KNB,"Kanab, UT",Utah,Rural
+12748,KNK,"Kokhanok, AK",Alaska,Rural
+12755,KNW,"New Stuyahok, AK",Alaska,Rural
+12758,KOA,"Kona, HI",Hawaii,Rural
+12769,KOT,"Kotlik, AK",Alaska,Rural
+12771,KOY,"Olga Bay, AK",Alaska,Rural
+12772,KOZ,"Ouzinkie, AK",Alaska,Rural
+12773,KPB,"Point Baker, AK",Alaska,Rural
+12774,KPC,"Port Clarence, AK",Alaska,Rural
+12777,KPK,"Parks, AK",Alaska,Rural
+12779,KPN,"Kipnuk, AK",Alaska,Rural
+12782,KPR,"Port Williams, AK",Alaska,Rural
+12784,KPV,"Perryville, AK",Alaska,Rural
+12785,KPY,"Port Bailey, AK",Alaska,Rural
+12786,KQA,"Akutan, AK",Alaska,Rural
+12807,KSM,"St. Mary's, AK",Alaska,Rural
+12815,KTB,"Thorne Bay, AK",Alaska,Rural
+12819,KTN,"Ketchikan, AK",Alaska,Rural
+12822,KTS,"Brevig Mission, AK",Alaska,Rural
+12831,KUK,"Kasigluk, AK",Alaska,Rural
+12841,KVC,"King Cove, AK",Alaska,Rural
+12844,KVL,"Kivalina, AK",Alaska,Rural
+12847,KWF,"Waterfall, AK",Alaska,Rural
+12851,KWK,"Kwigillingok, AK",Alaska,Rural
+12853,KWN,"Quinhagak, AK",Alaska,Rural
+12854,KWP,"West Point, AK",Alaska,Rural
+12855,KWT,"Kwethluk, AK",Alaska,Rural
+12857,KXA,"Kasaan, AK",Alaska,Rural
+12866,KYK,"Karluk, AK",Alaska,Rural
+12868,KYU,"Koyukuk, AK",Alaska,Rural
+12869,KZB,"Zachar Bay, AK",Alaska,Rural
+12873,LAA,"Lamar, CO",Colorado,Rural
+12878,LAF,"Lafayette, IN",Indiana,Urban
+12882,LAL,"Lakeland, FL",Florida,Urban
+12884,LAN,"Lansing, MI",Michigan,Urban
+12888,LAR,"Laramie, WY",Wyoming,Rural
+12889,LAS,"Las Vegas, NV",Nevada,Urban
+12891,LAW,"Lawton/Fort Sill, OK",Oklahoma,Urban
+12892,LAX,"Los Angeles, CA",California,Urban
+12896,LBB,"Lubbock, TX",Texas,Urban
+12898,LBE,"Latrobe, PA",Pennsylvania,Urban
+12899,LBF,"North Platte, NE",Nebraska,Rural
+12902,LBL,"Liberal, KS",Kansas,Rural
+12915,LCH,"Lake Charles, LA",Louisiana,Urban
+12916,LCI,"Laconia, NH",New Hampshire,Rural
+12917,LCK,"Columbus, OH",Ohio,Urban
+12925,LDJ,"Linden, NJ",New Jersey,Urban
+12927,LDM,"Ludington, MI",Michigan,Rural
+12932,LEB,"Lebanon-Hanover, NH",New Hampshire,Rural
+12934,LEE,"Leesburg, FL",Florida,Urban
+12944,LEW,"Lewiston/Auburn, ME",Maine,Urban
+12945,LEX,"Lexington, KY",Kentucky,Urban
+12947,LFI,"Newport News/Hampton, VA",Virginia,Urban
+12951,LFT,"Lafayette, LA",Louisiana,Urban
+12953,LGA,"New York, NY",New York,Urban
+12954,LGB,"Long Beach, CA",California,Urban
+12955,LGC,"LaGrange, GA",Georgia,Rural
+12965,LGU,"Logan, UT",Utah,Urban
+12982,LIH,"Lihue, HI",Hawaii,Rural
+12992,LIT,"Little Rock, AR",Arkansas,Urban
+12993,LIV,"Livengood, AK",Alaska,Rural
+13002,LKE,"Seattle, WA",Washington,Urban
+13003,LKK,"Kulik Lake, AK",Alaska,Rural
+13008,LKP,"Lake Placid, NY",New York,Rural
+13015,LLY,"Mount Holly, NJ",New Jersey,Urban
+13016,LMA,"Lake Minchumina, AK",Alaska,Rural
+13024,LMT,"Klamath Falls, OR",Oregon,Rural
+13028,LNI,"Lonely, AK",Alaska,Rural
+13029,LNK,"Lincoln, NE",Nebraska,Urban
+13032,LNS,"Lancaster, PA",Pennsylvania,Urban
+13034,LNY,"Lanai, HI",Hawaii,Rural
+13044,LOU,"Louisville, KY",Kentucky,Urban
+13046,LOZ,"London/Corbin, KY",Kentucky,Rural
+13049,LPC,"Lompoc, CA",California,Urban
+13055,LPS,"Lopez Island, WA",Washington,Rural
+13057,LPW,"Little Port Walter, AK",Alaska,Rural
+13061,LRD,"Laredo, TX",Texas,Urban
+13063,LRF,"Jacksonville, AR",Arkansas,Urban
+13072,LRU,"Las Cruces, NM",New Mexico,Urban
+13076,LSE,"La Crosse, WI",Wisconsin,Urban
+13077,LSF,"Columbus, GA",Georgia,Urban
+13083,LSR,"Lost River, AK",Alaska,Rural
+13087,LSV,"Las Vegas, NV",Nevada,Urban
+13105,LUK,"Cincinnati, OH",Ohio,Urban
+13106,LUL,"Laurel, MS",Mississippi,Rural
+13109,LUP,"Kalaupapa, HI",Hawaii,Rural
+13111,LUR,"Cape Lisburne, AK",Alaska,Rural
+13115,LVD,"Lime Village, AK",Alaska,Rural
+13117,LVK,"Livermore, CA",California,Urban
+13118,LVM,"Livingston, MT",Montana,Rural
+13120,LVS,"Las Vegas, NM",New Mexico,Rural
+13121,LWB,"Lewisburg, WV",West Virginia,Rural
+13122,LWC,"Lawrence, KS",Kansas,Urban
+13125,LWM,"Lawrence, MA",Massachusetts,Urban
+13127,LWS,"Lewiston, ID",Idaho,Urban
+13139,LYH,"Lynchburg, VA",Virginia,Urban
+13144,LYU,"Ely, MN",Minnesota,Rural
+13151,LZU,"Lawrenceville, GA",Georgia,Urban
+13152,MA1,"Edgartown, MA",Massachusetts,Rural
+13157,MAE,"Madera, CA",California,Urban
+13158,MAF,"Midland/Odessa, TX",Texas,Urban
+13176,MAZ,"Mayaguez, PR",Puerto Rico,Urban
+13182,MBL,"Manistee/Ludington, MI",Michigan,Rural
+13184,MBS,"Saginaw/Bay City/Midland, MI",Michigan,Urban
+13192,MCC,"Sacramento, CA",California,Urban
+13194,MCE,"Merced, CA",California,Urban
+13195,MCF,"Tampa, FL",Florida,Urban
+13196,MCG,"McGrath, AK",Alaska,Rural
+13198,MCI,"Kansas City, MO",Missouri,Urban
+13200,MCK,"McCook, NE",Nebraska,Rural
+13203,MCN,"Macon, GA",Georgia,Urban
+13204,MCO,"Orlando, FL",Florida,Urban
+13211,MCW,"Mason City, IA",Iowa,Rural
+13217,MDD,"Midland/Odessa, TX",Texas,Urban
+13221,MDH,"Carbondale, IL",Illinois,Urban
+13226,MDO,"Middleton Island, AK",Alaska,Rural
+13230,MDT,"Harrisburg, PA",Pennsylvania,Urban
+13232,MDW,"Chicago, IL",Illinois,Urban
+13236,ME1,"Rangeley, ME",Maine,Rural
+13241,MEI,"Meridian, MS",Mississippi,Rural
+13242,MEJ,"Meadville, PA",Pennsylvania,Rural
+13244,MEM,"Memphis, TN",Tennessee,Urban
+13246,MEO,"Manteo, NC",North Carolina,Rural
+13249,MER,"Atwater, CA",California,Urban
+13251,MEV,"Minden, NV",Nevada,Rural
+13255,MFD,"Mansfield, OH",Ohio,Urban
+13256,MFE,"Mission/McAllen/Edinburg, TX",Texas,Urban
+13259,MFH,"Mesquite, NV",Nevada,Rural
+13264,MFR,"Medford, OR",Oregon,Urban
+13268,MFV,"Melfa, VA",Virginia,Rural
+13273,MGE,"Marietta, GA",Georgia,Urban
+13277,MGM,"Montgomery, AL",Alabama,Urban
+13280,MGR,"Moultrie/Thomasville, GA",Georgia,Rural
+13282,MGW,"Morgantown, WV",West Virginia,Urban
+13287,MHE,"Mitchell, SD",South Dakota,Rural
+13290,MHK,"Manhattan/Ft. Riley, KS",Kansas,Urban
+13292,MHM,"Minchumina, AK",Alaska,Rural
+13295,MHR,"Sacramento, CA",California,Urban
+13296,MHT,"Manchester, NH",New Hampshire,Urban
+13297,MHV,"Mojave, CA",California,Rural
+13301,MI2,"Holland, MI",Michigan,Urban
+13303,MIA,"Miami, FL",Florida,Urban
+13304,MIB,"Minot, ND",North Dakota,Rural
+13307,MIE,"Muncie/Anderson/Newcastle, IN",Indiana,Urban
+13314,MIO,"Miami, OK",Oklahoma,Rural
+13321,MIV,"Millville, NJ",New Jersey,Urban
+13338,MJX,"Toms River, NJ",New Jersey,Urban
+13341,MKC,"Kansas City, MO",Missouri,Urban
+13342,MKE,"Milwaukee, WI",Wisconsin,Urban
+13344,MKG,"Muskegon, MI",Michigan,Urban
+13347,MKK,"Hoolehua, HI",Hawaii,Rural
+13348,MKL,"Jackson, TN",Tennessee,Urban
+13360,MLB,"Melbourne, FL",Florida,Urban
+13361,MLC,"McAlester, OK",Oklahoma,Rural
+13367,MLI,"Moline, IL",Illinois,Urban
+13369,MLL,"Marshall, AK",Alaska,Rural
+13376,MLT,"Millinocket, ME",Maine,Rural
+13377,MLU,"Monroe, LA",Louisiana,Urban
+13381,MLY,"Manley Hot Springs, AK",Alaska,Rural
+13388,MMH,"Mammoth Lakes, CA",California,Rural
+13394,MMN,"Stow, MA",Massachusetts,Urban
+13398,MMU,"Morristown, NJ",New Jersey,Urban
+13415,MNT,"Minto, AK",Alaska,Rural
+13418,MNZ,"Manassas, VA",Virginia,Urban
+13419,MO1,"Mosby, MO",Missouri,Rural
+13422,MOB,"Mobile, AL",Alabama,Urban
+13424,MOD,"Modesto, CA",California,Urban
+13433,MOT,"Minot, ND",North Dakota,Rural
+13434,MOU,"Mountain Village, AK",Alaska,Rural
+13439,MPB,"Miami, FL",Florida,Urban
+13446,MPO,"Mt. Pocono, PA",Pennsylvania,Rural
+13450,MPV,"Montpelier/Barre, VT",Vermont,Rural
+13453,MQJ,"Indianapolis, IN",Indiana,Urban
+13459,MQT,"Marquette, MI",Michigan,Urban
+13461,MQY,"Smyrna, TN",Tennessee,Urban
+13463,MRB,"Martinsburg, WV",West Virginia,Urban
+13464,MRC,"Columbia, TN",Tennessee,Rural
+13467,MRI,"Anchorage, AK",Alaska,Urban
+13469,MRK,"Marco Island, FL",Florida,Urban
+13470,MRN,"Morganton, NC",North Carolina,Rural
+13476,MRY,"Monterey, CA",California,Urban
+13480,MSC,"Mesa, AZ",Arizona,Urban
+13484,MSL,"Muscle Shoals, AL",Alabama,Urban
+13485,MSN,"Madison, WI",Wisconsin,Urban
+13486,MSO,"Missoula, MT",Montana,Urban
+13487,MSP,"Minneapolis, MN",Minnesota,Urban
+13490,MSS,"Massena, NY",New York,Rural
+13493,MSV,"Monticello, NY",New York,Rural
+13495,MSY,"New Orleans, LA",Louisiana,Urban
+13498,MTC,"Mt. Clemens, MI",Michigan,Urban
+13501,MTH,"Marathon, FL",Florida,Rural
+13502,MTJ,"Montrose/Delta, CO",Colorado,Rural
+13504,MTM,"Metlakatla, AK",Alaska,Rural
+13505,MTN,"Baltimore, MD",Maryland,Urban
+13506,MTO,"Mattoon/Charleston, IL",Illinois,Rural
+13507,MTP,"Montauk Point, NY",New York,Rural
+13513,MTX,"Fairbanks, AK",Alaska,Urban
+13520,MUE,"Kamuela, HI",Hawaii,Rural
+13525,MUO,"Mountain Home, ID",Idaho,Rural
+13535,MVL,"Morrisville, VT",Vermont,Rural
+13537,MVN,"Mount Vernon, IL",Illinois,Rural
+13540,MVW,"Burlington/Mount Vernon, WA",Washington,Urban
+13541,MVY,"Martha's Vineyard, MA",Massachusetts,Rural
+13543,MWA,"Marion/Herrin, IL",Illinois,Urban
+13546,MWH,"Moses Lake, WA",Washington,Rural
+13547,MWL,"Mineral Wells, TX",Texas,Rural
+13549,MWO,"Middletown, OH",Ohio,Urban
+13555,MXF,"Montgomery, AL",Alabama,Urban
+13564,MXY,"McCarthy, AK",Alaska,Rural
+13570,MYF,"San Diego, CA",California,Urban
+13574,MYK,"May Creek, AK",Alaska,Rural
+13575,MYL,"McCall, ID",Idaho,Rural
+13577,MYR,"Myrtle Beach, SC",South Carolina,Urban
+13579,MYU,"Mekoryuk, AK",Alaska,Rural
+13580,MYV,"Marysville, CA",California,Urban
+13587,MZJ,"Marana, AZ",Arizona,Urban
+13595,MZZ,"Marion, IN",Indiana,Rural
+13596,N47,"Pottstown, PA",Pennsylvania,Urban
+13599,NAD,"North Adams, MA",Massachusetts,Rural
+13612,NBG,"New Orleans, LA",Louisiana,Urban
+13622,NC4,"Currituck, NC",North Carolina,Rural
+13629,NCN,"Chenega, AK",Alaska,Rural
+13630,NCO,"North Kingstown, RI",Rhode Island,Urban
+13655,NEW,"New Orleans, LA",Louisiana,Urban
+13656,NFL,"Fallon, NV",Nevada,Rural
+13662,NGF,"Kaneohe, HI",Hawaii,Urban
+13667,NGU,"Norfolk, VA",Virginia,Urban
+13671,NHK,"Patuxent River, MD",Maryland,Rural
+13674,NHZ,"Brunswick, ME",Maine,Urban
+13676,NIB,"Nikolai, AK",Alaska,Rural
+13681,NIN,"Ninilchik, AK",Alaska,Rural
+13682,NIP,"Jacksonville, FL",Florida,Urban
+13685,NJ1,"Berlin, NJ",New Jersey,Urban
+13686,NJ2,"West Creek, NJ",New Jersey,Rural
+13689,NJK,"El Centro, CA",California,Urban
+13693,NKI,"Naukiti, AK",Alaska,Rural
+13697,N1C,"Cherry Point, NC",North Carolina,Rural
+13700,NKX,"San Diego, CA",California,Urban
+13704,NLG,"Nelson Lagoon, AK",Alaska,Rural
+13710,NME,"Nightmute, AK",Alaska,Rural
+13714,NNK,"Naknek, AK",Alaska,Rural
+13715,NNL,"Nondalton, AK",Alaska,Rural
+13725,NOT,"Novato, CA",California,Urban
+13728,NPA,"Pensacola, FL",Florida,Urban
+13731,NPT,"Newport, RI",Rhode Island,Urban
+13732,NQA,"Millington, TN",Tennessee,Urban
+13736,NQX,"Key West, FL",Florida,Rural
+13750,1FL,"Titusville, FL",Florida,Urban
+13756,NTD,"Port Hueneme, CA",California,Urban
+13763,NTU,"Oceana, VA",Virginia,Urban
+13767,NUI,"Nuiqsut, AK",Alaska,Rural
+13768,NUL,"Nulato, AK",Alaska,Rural
+13770,NUP,"Nunapitchuk, AK",Alaska,Rural
+13771,NUQ,"Mountain View, CA",California,Urban
+13772,NUW,"Whidbey Island, WA",Washington,Rural
+13781,NY1,"Kingston, NY",New York,Urban
+13785,NYL,"Yuma, AZ",Arizona,Urban
+13788,VQQ,"Jacksonville, FL",Florida,Urban
+13791,NZY,"San Diego, CA",California,Urban
+13792,O85,"Redding, CA",California,Urban
+13795,OAJ,"Jacksonville/Camp Lejeune, NC",North Carolina,Urban
+13796,OAK,"Oakland, CA",California,Urban
+13806,OBU,"Kobuk, AK",Alaska,Rural
+13808,OCE,"Ocean City, MD",Maryland,Rural
+13809,OCF,"Ocala, FL",Florida,Urban
+13814,OCW,"Washington, NC",North Carolina,Rural
+13821,ODW,"Oak Harbor, WA",Washington,Rural
+13824,OFF,"Omaha, NE",Nebraska,Urban
+13829,OGD,"Ogden, UT",Utah,Urban
+13830,OGG,"Kahului, HI",Hawaii,Urban
+13832,OGS,"Ogdensburg, NY",New York,Rural
+13835,OH3,"Chillicothe, OH",Ohio,Rural
+13841,OHC,"Northeast Cape, AK",Alaska,Rural
+13845,OIC,"Norwich, NY",New York,Rural
+13851,OKC,"Oklahoma City, OK",Oklahoma,Urban
+13854,OKK,"Kokomo/Logansport/Peru, IN",Indiana,Urban
+13861,OLE,"Olean, NY",New York,Rural
+13862,OLF,"Wolf Point, MT",Montana,Rural
+13863,OLH,"Old Harbor, AK",Alaska,Rural
+13865,OLM,"Olympia, WA",Washington,Urban
+13868,OLS,"Nogales, AZ",Arizona,Rural
+13871,OMA,"Omaha, NE",Nebraska,Urban
+13873,OME,"Nome, AK",Alaska,Rural
+13884,ONH,"Oneonta, NY",New York,Rural
+13888,ONN,"Onion Bay, AK",Alaska,Rural
+13890,ONP,"Newport, OR",Oregon,Rural
+13891,ONT,"Ontario, CA",California,Urban
+13894,OOK,"Toksook, AK",Alaska,Rural
+13898,OPF,"Miami, FL",Florida,Urban
+13902,OQB,"Bible Camp, AK",Alaska,Rural
+13906,OQG,"Tracy Arm, AK",Alaska,Rural
+13924,OQZ,"American Creek, AK",Alaska,Rural
+13925,OR1,"Grants Pass, OR",Oregon,Urban
+13927,OR3,"Florence, OR",Oregon,Rural
+13930,ORD,"Chicago, IL",Illinois,Urban
+13931,ORF,"Norfolk, VA",Virginia,Urban
+13933,ORH,"Worcester, MA",Massachusetts,Urban
+13934,ORI,"Port Lions, AK",Alaska,Rural
+13936,ORL,"Orlando, FL",Florida,Urban
+13940,ORT,"Northway, AK",Alaska,Rural
+13942,ORV,"Noorvik, AK",Alaska,Rural
+13947,OSC,"Oscoda, MI",Michigan,Rural
+13949,OSH,"Oshkosh, WI",Wisconsin,Urban
+13958,OSU,"Columbus, OH",Ohio,Urban
+13964,OTH,"North Bend/Coos Bay, OR",Oregon,Rural
+13968,OTS,"Anacortes, WA",Washington,Urban
+13970,OTZ,"Kotzebue, AK",Alaska,Rural
+13976,OUN,"Norman, OK",Oklahoma,Urban
+13983,OWB,"Owensboro, KY",Kentucky,Urban
+13984,OWD,"Norwood, MA",Massachusetts,Urban
+13987,OXC,"Waterbury, CT",Connecticut,Urban
+13988,OXR,"Oxnard/Ventura, CA",California,Urban
+14001,PA2,"Bedford, PA",Pennsylvania,Rural
+14004,PAE,"Everett, WA",Washington,Urban
+14006,PAH,"Paducah, KY",Kentucky,Rural
+14009,PAM,"Panama City, FL",Florida,Urban
+14011,PAO,"Palo Alto, CA",California,Urban
+14013,PAQ,"Palmer, AK",Alaska,Urban
+14025,PBG,"Plattsburgh, NY",New York,Rural
+14027,PBI,"West Palm Beach/Palm Beach, FL",Florida,Urban
+14028,PBK,"Pack Creek, AK",Alaska,Rural
+14037,PCA,"Portage Creek, AK",Alaska,Rural
+14039,PCD,"Prairie Du Chien, WI",Wisconsin,Rural
+14044,PCT,"Princeton, NJ",New Jersey,Urban
+14046,PDB,"Pedro Bay, AK",Alaska,Rural
+14050,PDK,"Atlanta, GA",Georgia,Urban
+14054,PDT,"Pendleton, OR",Oregon,Rural
+14057,PDX,"Portland, OR",Oregon,Urban
+14062,PEC,"Pelican, AK",Alaska,Rural
+14081,PGA,"Page, AZ",Arizona,Rural
+14082,PGD,"Punta Gorda, FL",Florida,Urban
+14088,PGM,"Port Graham, AK",Alaska,Rural
+14089,PGO,"Pagosa Springs, CO",Colorado,Rural
+14091,PGS,"Peach Springs, AZ",Arizona,Rural
+14092,PGV,"Greenville, NC",North Carolina,Urban
+14098,PHF,"Newport News/Williamsburg, VA",Virginia,Urban
+14100,PHL,"Philadelphia, PA",Pennsylvania,Urban
+14102,PHO,"Point Hope, AK",Alaska,Rural
+14107,PHX,"Phoenix, AZ",Arizona,Urban
+14108,PIA,"Peoria, IL",Illinois,Urban
+14109,PIB,"Hattiesburg/Laurel, MS",Mississippi,Urban
+14112,PIE,"St. Petersburg, FL",Florida,Urban
+14113,PIH,"Pocatello, ID",Idaho,Urban
+14116,PIM,"Pine Mountain, GA",Georgia,Rural
+14119,PIP,"Pilot Point, AK",Alaska,Rural
+14120,PIR,"Pierre, SD",South Dakota,Rural
+14122,PIT,"Pittsburgh, PA",Pennsylvania,Urban
+14125,PIZ,"Point Lay, AK",Alaska,Rural
+14130,PKA,"Napaskiak, AK",Alaska,Rural
+14131,PKB,"Parkersburg, WV",West Virginia,Urban
+14150,PLN,"Pellston, MI",Michigan,Rural
+14167,PML,"Port Moller, AK",Alaska,Rural
+14182,PNE,"Philadelphia, PA",Pennsylvania,Urban
+14193,PNS,"Pensacola, FL",Florida,Urban
+14194,PNX,"Sherman-Denison, TX",Texas,Urban
+14197,POB,"Fayetteville, NC",North Carolina,Urban
+14198,POC,"La Verne, CA",California,Urban
+14212,POU,"Poughkeepsie, NY",New York,Urban
+14218,PPC,"Prospect Creek, AK",Alaska,Rural
+14222,PPG,"Pago Pago, TT",U.S. Pacific Trust Territories and Possessions,Rural
+14223,PPM,"Pompano Beach, FL",Florida,Urban
+14229,PPV,"Port Protection, AK",Alaska,Rural
+14231,PQI,"Presque Isle/Houlton, ME",Maine,Rural
+14234,PQS,"Pilot Station, AK",Alaska,Rural
+14236,PRB,"Paso Robles, CA",California,Rural
+14237,PRC,"Prescott, AZ",Arizona,Urban
+14252,PSC,"Pasco/Kennewick/Richland, WA",Washington,Urban
+14254,PSE,"Ponce, PR",Puerto Rico,Urban
+14255,PSF,"Pittsfield, MA",Massachusetts,Rural
+14256,PSG,"Petersburg, AK",Alaska,Rural
+14258,PSK,"Dublin, VA",Virginia,Rural
+14259,PSM,"Portsmouth, NH",New Hampshire,Urban
+14262,PSP,"Palm Springs, CA",California,Urban
+14268,PTA,"Port Alsworth, AK",Alaska,Rural
+14270,PTD,"Port Alexander, AK",Alaska,Rural
+14273,PTH,"Port Heiden, AK",Alaska,Rural
+14275,PTK,"Pontiac, MI",Michigan,Urban
+14276,PTL,"Port Armstrong, AK",Alaska,Rural
+14281,PTT,"Pratt, KS",Kansas,Rural
+14282,PTU,"Platinum, AK",Alaska,Rural
+14284,PTW,"Pottstown, PA",Pennsylvania,Urban
+14288,PUB,"Pueblo, CO",Colorado,Urban
+14289,PUC,"Price, UT",Utah,Rural
+14295,PUL,"Poulsbo, WA",Washington,Urban
+14303,PUW,"Pullman, WA",Washington,Rural
+14306,PVC,"Provincetown, MA",Massachusetts,Rural
+14307,PVD,"Providence, RI",Rhode Island,Urban
+14314,PVU,"Provo, UT",Utah,Urban
+14315,PVW,"Plainview, TX",Texas,Rural
+14318,PWA,"Oklahoma City, OK",Oklahoma,Urban
+14320,PWK,"Chicago, IL",Illinois,Urban
+14321,PWM,"Portland, ME",Maine,Urban
+14323,PWT,"Bremerton, WA",Washington,Urban
+14332,PYM,"Plymouth, MA",Massachusetts,Urban
+14344,QAJ,"Globe, AZ",Arizona,Rural
+14371,CJR,"Culpeper, VA",Virginia,Rural
+14397,QMA,"Kennesaw, GA",Georgia,Urban
+14400,QMN,"Mansfield, MA",Massachusetts,Urban
+14412,QQB,"Keyes Point, AK",Alaska,Rural
+14417,QQG,"Westminster, MD",Maryland,Urban
+14422,QQL,"Bonners Ferry, ID",Idaho,Rural
+14427,QQQ,"Grass Valley, CA",California,Rural
+14430,QQT,"Peachtree City, GA",Georgia,Urban
+14431,QQU,"Window Rock, AZ",Arizona,Rural
+14435,QQY,"San Marcos, TX",Texas,Urban
+14447,RAC,"Racine, WI",Wisconsin,Urban
+14454,RAL,"Riverside, CA",California,Urban
+14457,RAP,"Rapid City, SD",South Dakota,Urban
+14465,RBD,"Dallas/Fort Worth, TX",Texas,Urban
+14466,RBF,"Big Bear City, CA",California,Rural
+14467,RBG,"Roseburg, OR",Oregon,Rural
+14468,RBH,"Brooks Lodge, AK",Alaska,Rural
+14469,RBL,"Red Bluff, CA",California,Rural
+14470,RBN,"Fort Jefferson, FL",Florida,Rural
+14474,RBY,"Ruby, AK",Alaska,Rural
+14475,RCA,"Rapid City, SD",South Dakota,Urban
+14477,RCE,"Roche Harbor, WA",Washington,Rural
+14485,RDB,"Red Dog, AK",Alaska,Rural
+14487,RDD,"Redding, CA",California,Urban
+14488,RDG,"Reading, PA",Pennsylvania,Urban
+14489,RDM,"Bend/Redmond, OR",Oregon,Urban
+14490,RDR,"Red River, ND",North Dakota,Rural
+14492,RDU,"Raleigh/Durham, NC",North Carolina,Urban
+14493,RDV,"Red Devil, AK",Alaska,Rural
+14512,RFD,"Rockford, IL",Illinois,Urban
+14520,RHI,"Rhinelander, WI",Wisconsin,Rural
+14524,RIC,"Richmond, VA",Virginia,Urban
+14530,RIL,"Rifle, CO",Colorado,Rural
+14533,RIV,"Riverside, CA",California,Urban
+14534,RIW,"Riverton/Lander, WY",Wyoming,Rural
+14539,RKD,"Rockland, ME",Maine,Rural
+14543,RKS,"Rock Springs, WY",Wyoming,Rural
+14551,RLU,"Bornite/Ruby Creek, AK",Alaska,Rural
+14553,RME,"Rome, NY",New York,Urban
+14557,RMN,"Stafford, VA",Virginia,Urban
+14559,RMP,"Rampart, AK",Alaska,Rural
+14570,RNO,"Reno, NV",Nevada,Urban
+14572,RNT,"Renton, WA",Washington,Urban
+14574,ROA,"Roanoke, VA",Virginia,Urban
+14576,ROC,"Rochester, NY",New York,Urban
+14577,ROG,"Rogers, AR",Arkansas,Urban
+14582,ROP,"Rota, TT",U.S. Pacific Trust Territories and Possessions,Rural
+14588,ROW,"Roswell, NM",New Mexico,Rural
+14597,RQE,"Prosser, WA",Washington,Rural
+14601,RQI,"Nixon Fork Mine, AK",Alaska,Rural
+14603,RQK,"China Lake, CA",California,Rural
+14605,RQM,"Sterling, MA",Massachusetts,Urban
+14614,RQV,"Salt Lake City, UT",Utah,Urban
+14618,RQZ,"Mary Esther, FL",Florida,Urban
+14627,RSH,"Russian Mission, AK",Alaska,Rural
+14628,RSJ,"Rosario, WA",Washington,Rural
+14630,RSN,"Ruston, LA",Louisiana,Rural
+14633,RST,"Rochester, MN",Minnesota,Urban
+14635,RSW,"Fort Myers, FL",Florida,Urban
+14640,RTN,"Raton, NM",New Mexico,Rural
+14648,RUT,"Rutland, VT",Vermont,Rural
+14656,RWI,"Rocky Mount, NC",North Carolina,Urban
+14657,RWL,"Rawlins, WY",Wyoming,Rural
+14660,RYE,"Greeley, CO",Colorado,Urban
+14670,SAA,"Saratoga, WY",Wyoming,Rural
+14672,SAC,"Sacramento, CA",California,Urban
+14673,SAD,"Safford, AZ",Arizona,Rural
+14674,SAF,"Santa Fe, NM",New Mexico,Urban
+14679,SAN,"San Diego, CA",California,Urban
+14683,SAT,"San Antonio, TX",Texas,Urban
+14685,SAV,"Savannah, GA",Georgia,Urban
+14689,SBA,"Santa Barbara, CA",California,Urban
+14691,SBD,"San Bernardino, CA",California,Urban
+14695,SBM,"Sheboygan, WI",Wisconsin,Urban
+14696,SBN,"South Bend, IN",Indiana,Urban
+14698,SBP,"San Luis Obispo, CA",California,Urban
+14704,SBY,"Salisbury, MD",Maryland,Urban
+14706,SC1,"Beaufort, SC",South Carolina,Rural
+14709,SCC,"Deadhorse, AK",Alaska,Rural
+14711,SCE,"State College, PA",Pennsylvania,Urban
+14712,SCF,"Phoenix, AZ",Arizona,Urban
+14713,SCH,"Schenectady, NY",New York,Urban
+14716,SCK,"Stockton, CA",California,Urban
+14718,SCM,"Scammon Bay, AK",Alaska,Rural
+14730,SDF,"Louisville, KY",Kentucky,Urban
+14736,SDM,"San Diego, CA",California,Urban
+14738,SDP,"Sandpoint, AK",Alaska,Rural
+14744,SDX,"Sedona, AZ",Arizona,Rural
+14745,SDY,"Sidney, MT",Montana,Rural
+14747,SEA,"Seattle, WA",Washington,Urban
+14749,SEE,"San Diego, CA",California,Urban
+14750,SEF,"Sebring, FL",Florida,Rural
+14751,SEG,"Selinsgrove, PA",Pennsylvania,Rural
+14753,SEM,"Selma, AL",Alabama,Rural
+14761,SFB,"Sanford, FL",Florida,Urban
+14764,SFF,"Spokane, WA",Washington,Urban
+14769,SFM,"Sanford, ME",Maine,Rural
+14771,SFO,"San Francisco, CA",California,Urban
+14778,SFZ,"Smithfield, RI",Rhode Island,Urban
+14783,SGF,"Springfield, MO",Missouri,Urban
+14785,SGH,"Springfield, OH",Ohio,Urban
+14792,SGR,"Sugar Land, TX",Texas,Urban
+14794,SGU,"St. George, UT",Utah,Urban
+14797,SGY,"Skagway, AK",Alaska,Rural
+14802,SHD,"Staunton, VA",Virginia,Urban
+14804,SHG,"Shungnak, AK",Alaska,Rural
+14805,SHH,"Shishmaref, AK",Alaska,Rural
+14810,SHN,"Shelton, WA",Washington,Rural
+14812,SHR,"Sheridan, WY",Wyoming,Rural
+14814,SHV,"Shreveport, LA",Louisiana,Urban
+14816,SHX,"Shageluk, AK",Alaska,Rural
+14819,SIG,"San Juan, PR",Puerto Rico,Urban
+14822,SIK,"Sikeston, MO",Missouri,Rural
+14828,SIT,"Sitka, AK",Alaska,Rural
+14830,SIY,"Montague, CA",California,Rural
+14831,SJC,"San Jose, CA",California,Urban
+14842,SJT,"San Angelo, TX",Texas,Urban
+14843,SJU,"San Juan, PR",Puerto Rico,Urban
+14848,SKA,"Spokane, WA",Washington,Urban
+14853,SKF,"San Antonio, TX",Texas,Urban
+14855,SKJ,"Sitkinak, AK",Alaska,Rural
+14856,SKK,"Shaktoolik, AK",Alaska,Rural
+14863,SKW,"Skwentna, AK",Alaska,Rural
+14865,SKY,"Sandusky, OH",Ohio,Rural
+14869,SLC,"Salt Lake City, UT",Utah,Urban
+14871,SLE,"Salem, OR",Oregon,Urban
+14875,SLK,"Saranac Lake/Lake Placid, NY",New York,Rural
+14877,SLN,"Salina, KS",Kansas,Urban
+14880,SLQ,"Sleetmute, AK",Alaska,Rural
+14892,SME,"Somerset, KY",Kentucky,Rural
+14893,SMF,"Sacramento, CA",California,Urban
+14895,SMK,"St. Michael, AK",Alaska,Rural
+14897,SMN,"Salmon, ID",Idaho,Rural
+14898,SMO,"Santa Monica, CA",California,Urban
+14899,NJ3,"Somerville, NJ",New Jersey,Urban
+14905,SMX,"Santa Maria, CA",California,Urban
+14908,SNA,"Santa Ana, CA",California,Urban
+14919,SNP,"St. Paul, AK",Alaska,Rural
+14922,SNS,"Salinas/Monterey, CA",California,Urban
+14927,SNY,"Sidney, NE",Nebraska,Rural
+14938,SOP,"Pinehurst/Southern Pines, NC",North Carolina,Rural
+14942,SOV,"Seldovia, AK",Alaska,Rural
+14943,SOW,"Show Low, AZ",Arizona,Rural
+14945,SPB,"Charlotte Amalie, VI",U.S. Virgin Islands,Rural
+14950,SPG,"Tampa, FL",Florida,Urban
+14952,SPI,"Springfield, IL",Illinois,Urban
+14955,SPN,"Saipan, TT",U.S. Pacific Trust Territories and Possessions,Rural
+14960,SPS,"Wichita Falls, TX",Texas,Urban
+14962,SPW,"Spencer, IA",Iowa,Rural
+14965,SQA,"Santa Ynez, CA",California,Rural
+14967,SQL,"San Carlos, CA",California,Urban
+14972,SQV,"Sequim, WA",Washington,Rural
+14975,SRC,"Searcy, AR",Arkansas,Rural
+14986,SRQ,"Sarasota/Bradenton, FL",Florida,Urban
+14987,SRV,"Stony River, AK",Alaska,Rural
+14992,SSB,"Christiansted, VI",U.S. Virgin Islands,Rural
+14993,SSC,"Sumter, SC",South Carolina,Urban
+14996,SSI,"Brunswick, GA",Georgia,Urban
+15008,STC,"St. Cloud, MN",Minnesota,Urban
+15010,STE,"Stevens Point, WI",Wisconsin,Rural
+15012,STG,"St. George Island, AK",Alaska,Rural
+15016,STL,"St. Louis, MO",Missouri,Urban
+15020,STP,"Minneapolis/St. Paul, MN",Minnesota,Urban
+15023,STS,"Santa Rosa, CA",California,Urban
+15024,STT,"Charlotte Amalie, VI",U.S. Virgin Islands,Rural
+15027,STX,"Christiansted, VI",U.S. Virgin Islands,Rural
+15030,SUA,"Stuart, FL",Florida,Urban
+15041,SUN,"Sun Valley/Hailey/Ketchum, ID",Idaho,Rural
+15042,SUO,"Sunriver, OR",Oregon,Rural
+15043,SUS,"St. Louis, MO",Missouri,Urban
+15045,SUU,"Fairfield, CA",California,Urban
+15048,SUX,"Sioux City, IA",Iowa,Urban
+15049,SVA,"Savoonga, AK",Alaska,Rural
+15051,SVC,"Silver City/Hurley, NM",New Mexico,Rural
+15054,SVH,"Statesville, NC",North Carolina,Rural
+15057,SVN,"Savannah, GA",Georgia,Urban
+15061,SVS,"Stevens Village, AK",Alaska,Rural
+15063,SVW,"Sparrevohn, AK",Alaska,Rural
+15069,SWD,"Seward, AK",Alaska,Rural
+15070,SWF,"Newburgh/Poughkeepsie, NY",New York,Urban
+15074,SWO,"Stillwater, OK",Oklahoma,Urban
+15078,SWW,"Sweetwater, TX",Texas,Rural
+15085,SXP,"Sheldon Point, AK",Alaska,Rural
+15086,SXQ,"Soldotna, AK",Alaska,Rural
+15089,SXY,"Sidney, NY",New York,Rural
+15090,SYA,"Shemya, AK",Alaska,Rural
+15091,SYB,"Seal Bay, AK",Alaska,Rural
+15093,SYI,"Shelbyville/Tullahoma, TN",Tennessee,Rural
+15096,SYR,"Syracuse, NY",New York,Urban
+15108,SZL,"Knob Noster, MO",Missouri,Rural
+15124,TAL,"Tanana, AK",Alaska,Rural
+15138,TBN,"Fort Leonard Wood, MO",Missouri,Rural
+15141,TBR,"Statesboro, GA",Georgia,Rural
+15153,TCL,"Tuscaloosa, AL",Alabama,Urban
+15154,TCM,"Tacoma, WA",Washington,Urban
+15159,TCS,"Truth Or Consequences, NM",New Mexico,Rural
+15160,TCT,"Takotna, AK",Alaska,Rural
+15163,TDF,"Roxboro, NC",North Carolina,Rural
+15165,TDZ,"Toledo, OH",Ohio,Urban
+15167,TEB,"Teterboro, NJ",New Jersey,Urban
+15170,TEH,"Tetlin, AK",Alaska,Rural
+15171,TEK,"Tatitlek, AK",Alaska,Rural
+15177,TEX,"Telluride, CO",Colorado,Rural
+15195,THA,"Tullahoma, TN",Tennessee,Rural
+15203,THV,"York, PA",Pennsylvania,Urban
+15211,TIK,"Oklahoma City, OK",Oklahoma,Urban
+15215,TIQ,"Tinian, TT",U.S. Pacific Trust Territories and Possessions,Rural
+15220,TIW,"Tacoma, WA",Washington,Urban
+15221,TIX,"Titusville, FL",Florida,Urban
+15228,TKA,"Talkeetna, AK",Alaska,Rural
+15231,TKE,"Tenakee, AK",Alaska,Rural
+15232,TKF,"Truckee, CA",California,Rural
+15235,TKI,"Tokeen, AK",Alaska,Rural
+15236,TKJ,"Tok, AK",Alaska,Rural
+15245,TLA,"Teller, AK",Alaska,Rural
+15249,TLH,"Tallahassee, FL",Florida,Urban
+15250,TLJ,"Tatalina, AK",Alaska,Rural
+15255,TLR,"Tulare, CA",California,Urban
+15257,TLT,"Tuluksak, AK",Alaska,Rural
+15260,TMB,"Miami, FL",Florida,Urban
+15275,TN6,"Dyersburg, TN",Tennessee,Rural
+15278,TNC,"Tin City, AK",Alaska,Rural
+15282,TNK,"Tununak, AK",Alaska,Rural
+15286,TNT,"Miami, FL",Florida,Urban
+15289,TOA,"Torrance, CA",California,Urban
+15293,TOG,"Togiak, AK",Alaska,Rural
+15295,TOL,"Toledo, OH",Ohio,Urban
+15299,TOR,"Torrington, WY",Wyoming,Rural
+15304,TPA,"Tampa, FL",Florida,Urban
+15307,TPF,"Tampa, FL",Florida,Urban
+15323,TRI,"Bristol/Johnson City/Kingsport, TN",Tennessee,Urban
+15325,TRM,"Thermal, CA",California,Rural
+15339,TSG,"Tanacross, AK",Alaska,Rural
+15342,TSM,"Taos, NM",New Mexico,Rural
+15344,TSP,"Tehachapi, CA",California,Rural
+15346,TSS,"New York, NY",New York,Urban
+15351,TTD,"Troutdale, OR",Oregon,Urban
+15356,TTN,"Trenton, NJ",New Jersey,Urban
+15370,TUL,"Tulsa, OK",Oklahoma,Urban
+15374,TUP,"Tupelo, MS",Mississippi,Urban
+15376,TUS,"Tucson, AZ",Arizona,Urban
+15380,TVC,"Traverse City, MI",Michigan,Rural
+15381,TVF,"Thief River Falls, MN",Minnesota,Rural
+15382,TVI,"Thomasville, GA",Georgia,Rural
+15383,TVL,"Lake Tahoe, CA",California,Rural
+15385,TWA,"Twin Hills, AK",Alaska,Rural
+15387,TWD,"Port Townsend, WA",Washington,Rural
+15389,TWF,"Twin Falls, ID",Idaho,Rural
+15393,TX1,"Mesquite, TX",Texas,Urban
+15396,TX4,"Ballinger, TX",Texas,Rural
+15398,TX6,"Horseshoe Bay, TX",Texas,Rural
+15401,TXK,"Texarkana, AR",Arkansas,Urban
+15406,TYE,"Tyonek, AK",Alaska,Rural
+15411,TYR,"Tyler, TX",Texas,Urban
+15412,TYS,"Knoxville, TN",Tennessee,Urban
+15422,UAM,"Guam, TT",U.S. Pacific Trust Territories and Possessions,Urban
+15427,UBF,"Chatham, MA",Massachusetts,Rural
+15434,UDD,"Bermuda Dunes, CA",California,Urban
+15440,UES,"Waukesha, WI",Wisconsin,Urban
+15444,UGB,"Pilot Point, AK",Alaska,Rural
+15446,UGI,"Uganik, AK",Alaska,Rural
+15447,UGN,"Waukegan, IL",Illinois,Urban
+15448,UGS,"Ugashik, AK",Alaska,Rural
+15454,UIN,"Quincy, IL",Illinois,Rural
+15458,UKI,"Ukiah, CA",California,Rural
+15472,UMT,"Umiat, AK",Alaska,Rural
+15478,UNK,"Unalakleet, AK",Alaska,Rural
+15481,UOX,"Oxford, MS",Mississippi,Rural
+15497,UST,"St. Augustine, FL",Florida,Urban
+15498,UT1,"Heber, UT",Utah,Rural
+15504,UTO,"Utopia, AK",Alaska,Rural
+15508,UUK,"Kuparuk, AK",Alaska,Rural
+15511,UVA,"Uvalde, TX",Texas,Rural
+15525,UXK,"Petaluma, CA",California,Urban
+15529,UXO,"Fitchburg, MA",Massachusetts,Urban
+15530,UXP,"Bay St. Louis, MS",Mississippi,Rural
+15532,UXR,"Monument Valley, UT",Utah,Rural
+15534,LPR,"Lorain/Elyria, OH",Ohio,Urban
+15548,VA4,"Leesburg, VA",Virginia,Urban
+15550,VAD,"Valdosta, GA",Georgia,Urban
+15554,VAK,"Chevak, AK",Alaska,Rural
+15561,VBG,"Lompoc, CA",California,Urban
+15569,VCT,"Victoria, TX",Texas,Urban
+15570,VCV,"Victorville, CA",California,Urban
+15574,VDI,"Vidalia, GA",Georgia,Rural
+15579,VDZ,"Valdez, AK",Alaska,Rural
+15581,VEE,"Venetie, AK",Alaska,Rural
+15582,VEL,"Vernal, UT",Utah,Rural
+15589,VGT,"Las Vegas, NV",Nevada,Urban
+15599,VIK,"Kavik River, AK",Alaska,Rural
+15601,VIS,"Visalia, CA",California,Urban
+15607,VLD,"Valdosta, GA",Georgia,Urban
+15615,VNC,"Venice, FL",Florida,Urban
+15618,VNY,"Van Nuys, CA",California,Urban
+15620,VOK,"Camp Douglas, WI",Wisconsin,Rural
+15624,VPS,"Valparaiso, FL",Florida,Urban
+15625,VPZ,"Valparaiso, IN",Indiana,Urban
+15626,VQS,"Vieques, PR",Puerto Rico,Rural
+15628,VRB,"Vero Beach, FL",Florida,Urban
+15634,VSF,"Springfield, VT",Vermont,Rural
+15637,VTN,"Valentine, NE",Nebraska,Rural
+15640,VUO,"Vancouver, WA",Washington,Urban
+15646,VWA,"Headland, AL",Alabama,Rural
+15648,VWC,"Gallatin, TN",Tennessee,Urban
+15649,VWD,"Hanford, CA",California,Urban
+15650,VWE,"Chelan, WA",Washington,Rural
+15656,VWK,"Saratoga Springs, NY",New York,Urban
+15659,VWN,"Parker, AZ",Arizona,Rural
+15660,VWO,"Arlington, WA",Washington,Urban
+15664,VWS,"Wichita, KS",Kansas,Urban
+15681,VZF,"Afognak Straits, AK",Alaska,Rural
+15687,VZL,"Los Alamitos, CA",California,Urban
+15700,VZY,"Katmai Lodge, AK",Alaska,Rural
+15706,WA5,"Winthrop, WA",Washington,Rural
+15709,WAA,"Wales, AK",Alaska,Rural
+15721,WBB,"Stebbins, AK",Alaska,Rural
+15725,WBQ,"Beaver, AK",Alaska,Rural
+15731,WCR,"Chandalar, AK",Alaska,Rural
+15741,WFB,"Ketchikan, AK",Alaska,Rural
+15749,WGO,"Winchester, VA",Virginia,Urban
+15754,WHD,"Hyder, AK",Alaska,Rural
+15769,WJF,"Lancaster, CA",California,Urban
+15779,WKV,"Philadelphia, PA",Pennsylvania,Urban
+15785,WLK,"Selawik, AK",Alaska,Rural
+15793,WMK,"Meyers Chuck, AK",Alaska,Rural
+15794,WMO,"White Mountain, AK",Alaska,Rural
+15798,WNA,"Napakiak, AK",Alaska,Rural
+15807,WOW,"Willow, AK",Alaska,Rural
+15815,WQC,"Hamilton, MT",Montana,Rural
+15825,CWF,"Lake Charles, LA",Louisiana,Urban
+15833,WQU,"Portales, NM",New Mexico,Rural
+15836,WQX,"Kiavak, AK",Alaska,Rural
+15839,WRB,"Macon, GA",Georgia,Urban
+15841,WRG,"Wrangell, AK",Alaska,Rural
+15842,WRI,"Fort Dix, NJ",New Jersey,Urban
+15848,WSH,"Shirley, NY",New York,Urban
+15852,WSM,"Wiseman, AK",Alaska,Rural
+15853,WSN,"South Naknek, AK",Alaska,Rural
+15855,WST,"Westerly, RI",Rhode Island,Urban
+15856,WSX,"Westsound, WA",Washington,Rural
+15861,WTK,"Noatak, AK",Alaska,Rural
+15862,WTL,"Tuntutuliak, AK",Alaska,Rural
+15866,WTT,"Whittier, AK",Alaska,Rural
+15877,WVI,"Watsonville, CA",California,Urban
+15879,WVL,"Augusta/Waterville, ME",Maine,Rural
+15881,WWA,"Wasilla, AK",Alaska,Urban
+15882,WWD,"Cape May, NJ",New Jersey,Urban
+15885,WWP,"Whale Pass, AK",Alaska,Rural
+15887,WWT,"Newtok, AK",Alaska,Rural
+15892,WY1,"Pinedale, WY",Wyoming,Rural
+15897,WYS,"West Yellowstone, MT",Montana,Rural
+15919,XNA,"Fayetteville, AR",Arkansas,Urban
+15934,A8K,"Granite Point, AK",Alaska,Rural
+15956,XWW,"Driggs, ID",Idaho,Rural
+15964,XXE,"Lakewood, NJ",New Jersey,Urban
+15971,XXN,"Willits, CA",California,Rural
+15972,XXO,"Hurricane, UT",Utah,Rural
+15973,XXP,"Lakeport, CA",California,Rural
+15975,XXR,"Mariposa, CA",California,Rural
+15976,XXS,"Creswell, OR",Oregon,Rural
+15977,XXT,"Polson, MT",Montana,Rural
+15978,XXU,"Ashland, OR",Oregon,Urban
+15979,XXV,"Decatur, WA",Washington,Rural
+15980,LCQ,"Lake City, FL",Florida,Rural
+15981,XXX,"Mena, AR",Arkansas,Rural
+15982,XXY,"Fortuna, CA",California,Rural
+15991,YAK,"Yakutat, AK",Alaska,Rural
+16091,YIP,"Detroit, MI",Michigan,Urban
+16101,YKM,"Yakima, WA",Washington,Urban
+16133,YNG,"Youngstown/Warren, OH",Ohio,Urban
+16218,YUM,"Yuma, AZ",Arizona,Urban
+16311,ZNC,"Nyac, AK",Alaska,Rural
+16335,ZXB,"Albuquerque, NM",New Mexico,Urban
+16336,ZXC,"Gasquet, CA",California,Rural
+16339,ZXF,"Illinois Creek, AK",Alaska,Rural
+16340,ZXH,"Chomondely Sound, AK",Alaska,Rural
+16353,ZXU,"North Kingstown, RI",Rhode Island,Urban
+16361,ZZV,"Zanesville, OH",Ohio,Rural
+16363,FHB,"Fernandina Beach, FL",Florida,Urban
+16390,BVU,"Beluga, AK",Alaska,Rural
+16422,GUF,"Gulf Shores, AL",Alabama,Urban
+16425,NY4,"Potsdam, NY",New York,Rural
+16428,L41,"Marble Canyon, AZ",Arizona,Rural
+16429,6B0,"Middlebury, VT",Vermont,Rural
+16441,CT1,"Plainville, CT",Connecticut,Urban
+16442,NY5,"Millbrook, NY",New York,Rural
+16445,ID1,"Driggs, ID",Idaho,Rural
+16454,VGC,"Hamilton, NY",New York,Rural
+16463,MD1,"Michellville, MD",Maryland,Urban
+16479,MA2,"Montague, MA",Massachusetts,Rural
+16487,MA3,"Taunton, MA",Massachusetts,Urban
+16491,PNN,"Princeton, ME",Maine,Rural
+16495,CT2,"Simsbury, CT",Connecticut,Urban
+16497,AL6,"Fairhope, AL",Alabama,Urban
+16498,NY7,"Skaneateles, NY",New York,Rural
+16499,NY6,"Johnstown, NY",New York,Rural
+16500,MN5,"Red Wing, MN",Minnesota,Rural
+16503,ME2,"Islesboro, ME",Maine,Rural
+16504,PA3,"Honesdale, PA",Pennsylvania,Rural
+16509,TN9,"Sevierville, TN",Tennessee,Rural
+16510,NC7,"Beaufort, NC",North Carolina,Rural
+16512,NY8,"Mattituck, NY",New York,Urban
+16519,PA4,"Carlisle, PA",Pennsylvania,Urban
+16520,DE2,"Middletown, DE",Delaware,Urban
+16525,PA5,"West Chester, PA",Pennsylvania,Urban
+16526,MA4,"Marshfield, MA",Massachusetts,Urban
+16527,MVC,"Monroeville, AL",Alabama,Rural
+16528,VA5,"Richmond, VA",Virginia,Urban
+16540,ME3,"Belfast, ME",Maine,Rural
+16541,OBE,"Okeechobee, FL",Florida,Rural
+16542,RBW,"Walterboro, SC",South Carolina,Rural
+16543,MA5,"Northampton, MA",Massachusetts,Urban
+16548,NH1,"Hampton, NH",New Hampshire,Urban
+16552,NC8,"Burlington, NC",North Carolina,Urban
+16553,ME4,"Oxford, ME",Maine,Rural
+16558,LA2,"Hammond, LA",Louisiana,Urban
+16560,OR4,"Bend, OR",Oregon,Urban
+16567,7AK,"Akun, AK",Alaska,Rural
+16568,NJ4,"Ocean City, NJ",New Jersey,Urban
+16569,NY9,"Hornell, NY",New York,Rural
+16571,1NY,"Penn Yan, NY",New York,Rural
+16582,GA5,"Thomson, GA",Georgia,Rural
+16603,DHB,"Deer Harbor, WA",Washington,Rural
+16624,VT2,"Warren, VT",Vermont,Rural
+16627,ME5,"Bethel, ME",Maine,Rural
+16635,NM1,"Belen, NM",New Mexico,Rural
+16656,CT5,"Danielson, CT",Connecticut,Rural
+16658,GLE,"Gainesville, TX",Texas,Rural
+16663,IN6,"Jeffersonville, IN",Indiana,Urban
+16666,DE3,"Dover-Cheswold, DE",Delaware,Urban
+16668,A1K,"Deadhorse1, AK",Alaska,Rural
+16679,MRF,"Marfa, TX",Texas,Rural
+16680,N1Y,"Canandaigua, NY",New York,Rural
+16681,CT6,"East Haddam, CT",Connecticut,Rural
+16682,GTY,"Gettysburg, PA",Pennsylvania,Rural
+16684,PA8,"Collegeville, PA",Pennsylvania,Urban
+16704,NY3,"Brockport, NY",New York,Urban
+16710,MD2,"Indian Head, MD",Maryland,Urban
+16711,NV4,"Reno, NV",Nevada,Urban
+16715,N2Y,"Seneca Falls, NY",New York,Rural
+16720,A6K,"Fairbanks1, AK",Alaska,Urban
+16725,NV5,"Gerlach, NV",Nevada,Rural
+16727,NJ7,"New Jersey, NJ",New Jersey,Urban
+16728,N3C,"Franklin, NC",North Carolina,Rural
+16745,T6X,"Houston, TX",Texas,Urban
+16748,DYL,"Doylestown, PA",Pennsylvania,Urban
+16751,FL7,"Placida, FL",Florida,Rural
+16755,T8X,"Dallas, TX",Texas,Urban
+16764,FME,"Fort Meade, MD",Maryland,Urban
+16771,RNH,"New Richmond, WI",Wisconsin,Rural
+16774,VA8,"Richmond, VA",Virginia,Urban
+16777,P1A,"Farmington, PA",Pennsylvania,Rural
+16783,GA7,"Greensboro, GA",Georgia,Rural
+16787,RNM,"Ramona, CA",California,Rural
+16789,VHN,"Van Horn, TX",Texas,Rural
+16791,TRL,"Terrell, TX",Texas,Rural
+16795,MN7,"Minneapolis, MN",Minnesota,Urban
+16803,A5K,"Paxson, AK",Alaska,Rural
+16807,MA6,"Hopedale, MA",Massachusetts,Urban
+16813,NH4,"Moultonboro, NH",New Hampshire,Rural
+16815,N4Y,"Southampton, NY",New York,Urban
+16816,FL8,"Deland, FL",Florida,Urban
+16817,NV6,"Pahrump, NV",Nevada,Rural
+16821,MI7,"South Haven, MI",Michigan,Rural
+16829,LNA,"West Palm Beach, FL",Florida,Urban
+16830,2NY,"Port Washington, NY",New York,Urban
+16831,3NY,"Suffolk, NY",New York,Urban
+16832,NYS,"New York, NY",New York,Urban
+16838,VA9,"Norfolk, VA",Virginia,Urban
+16848,2GA,"Camilla, GA",Georgia,Rural
+16851,NJ9,"Cross Keys, NJ",New Jersey,Urban
+16853,1TX,"Dumas, TX",Texas,Rural
+16856,VJI,"Abingdon, VA",Virginia,Rural
+16857,SSF,"San Antonio, TX",Texas,Urban
+16867,N6Y,"Ellenville, NY",New York,Rural
+16869,XWA,"Williston, ND",North Dakota,Rural
+16871,CT7,"Chester, CT",Connecticut,Rural
+16876,SC6,"Charleston, SC",South Carolina,Urban
+16879,T4X,"Llano, TX",Texas,Rural
+16901,2FL,"West Palm Beach, FL",Florida,Urban
+16910,LOW,"Louisa, VA",Virginia,Rural
+16914,4CL,"El Mirage, CA",California,Rural
+16918,CO7,"Meeker, CO",Colorado,Rural
+16923,1AK,"Mertarvik, AK",Alaska,Rural
+16927,N8C,"Oak Island, NC",North Carolina,Rural
+16935,LNN,"Willoughby, OH",Ohio,Urban
+16936,MT3,"Ennis, MT",Montana,Rural
+16942,9TX,"Center, TX",Texas,Rural
+16947,T82,"Fredericksburg, TX",Texas,Rural
+16948,MKN,"Comanche, TX",Texas,Rural
+16954,BNH,"Boston, MA",Massachusetts,Urban
+16959,1PA,"Connellsville, PA",Pennsylvania,Rural
+16973,AZ8,"Green Valley, AZ",Arizona,Urban
+16974,MD3,"Churchville, MD",Maryland,Urban
+16976,MLJ,"Milledgeville, GA",Georgia,Rural
+16980,2VA,"Williamsburg, VA",Virginia,Urban
+16982,2AK,"Deerpark, AK",Alaska,Rural
+16983,2WK,"Odessa, WA",Washington,Rural
+16986,PHK,"Pahokee, FL",Florida,Rural
+16987,BKT,"Blackstone, VA",Virginia,Rural
+16990,1NJ,"Andover, NJ",New Jersey,Rural
+16991,3NC,"Hendersonville, NC",North Carolina,Urban
+16992,3AK,"Tintina, AK",Alaska,Rural
+16993,MN8,"Walker, MN",Minnesota,Rural
+16999,PR1,"Cabo Rojo, PR",Puerto Rico,Rural
+17002,5GA,"Calhoun, GA",Georgia,Rural
+17004,OR5,"Condon, OR",Oregon,Rural
+17007,6GA,"Cornelia, GA",Georgia,Rural
+17008,2NJ,"Williamstown, NJ",New Jersey,Urban
+17011,6AK,"Newtok, AK",Alaska,Rural
+17012,3FL,"Wauchula, FL",Florida,Rural
+17013,TXX,"Fulshear, TX",Texas,Urban
+17014,SC7,"Allendale, SC",South Carolina,Rural
+17020,5CA,"Palmdale, CA",California,Urban
+17021,3NJ,"Camden, NJ",New Jersey,Urban
+17023,5NJ,"Newark, NJ",New Jersey,Urban
+17024,2PA,"Philadelphia, PA",Pennsylvania,Urban
+17031,1CT,"Somers, CT",Connecticut,Rural
+17033,OXD,"Oxford, OH",Ohio,Urban
+17035,6CA,"Little River, CA",California,Rural
+17037,2WA,"Tacoma, WA",Washington,Urban
+17039,4NC,"Andrews, NC",North Carolina,Rural
+17040,N8Y,"Harriman, NY",New York,Urban
+17043,NH6,"Newport, NH",New Hampshire,Rural
+17044,MD6,"Elkton, MD",Maryland,Rural
+17045,WI7,"Baraboo, WI",Wisconsin,Rural
+17047,MDN,"Madison, IN",Indiana,Rural
+17048,3VA,"West Point, VA",Virginia,Rural
+17049,5PA,"Allentown, PA",Pennsylvania,Urban
+17050,OWK,"Norridgewock, ME",Maine,Rural
+17051,5FL,"Apalachicola, FL",Florida,Rural
+17052,6PA,"Chambersburg, PA",Pennsylvania,Urban
+17054,MO6,"Lees Summit, MO",Missouri,Urban
+17058,BXK,"Buckeye, AZ",Arizona,Urban
+17060,7CA,"Lincoln, CA",California,Urban
+17062,6FL,"Arcadia, FL",Florida,Rural
+17063,2OH,"Coshocton, OH",Ohio,Rural
+17064,KY8,"Stanton, KY",Kentucky,Rural
+17065,7FL,"West Palm Beach, FL",Florida,Urban
+17075,JVI,"Manville, NJ",New Jersey,Urban
+17076,8FL,"Keystone Heights, FL",Florida,Rural
+17078,IL4,"Pittsfield, IL",Illinois,Rural
+17079,N40,"Pittstown, NJ",New Jersey,Rural
+17155,ANW,"Ainsworth, NE",Nebraska,Rural
+17163,05K,"Port Alsworth, AK",Alaska,Rural

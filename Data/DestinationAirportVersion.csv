@@ -1,0 +1,1875 @@
+AirportSequenceID,AirportID,AirportCode,CityName,StateName
+1000101,10001,01A,"Afognak Lake, AK",Alaska
+1000501,10005,05A,"Little Squaw, AK",Alaska
+1000601,10006,06A,"Kizhuyak, AK",Alaska
+1000901,10009,09A,"Homer, AK",Alaska
+1001002,10010,1B1,"Hudson, NY",New York
+1001104,10011,1G4,"Peach Springs, AZ",Arizona
+1001201,10012,1N7,"Blairstown, NJ",New Jersey
+1001402,10014,A01,"Fairbanks/Ft. Wainwright, AK",Alaska
+1001403,10014,A01,"Fairbanks/Ft. Wainwright, AK",Alaska
+1001601,10016,A03,"Hallo Bay, AK",Alaska
+1001701,10017,A04,"Red Lake, AK",Alaska
+1001901,10019,A06,"Kougarok, AK",Alaska
+1003001,10030,A17,"Port Vita, AK",Alaska
+1003104,10031,A18,"Kantishna, AK",Alaska
+1003301,10033,A20,"Alpine, AK",Alaska
+1003901,10039,A26,"Ivotuk, AK",Alaska
+1004001,10040,A27,"Pogo Mines, AK",Alaska
+1004201,10042,A29,"Kiluda Bay, AK",Alaska
+1004301,10043,A30,"Terror Lake, AK",Alaska
+1004701,10047,A34,"Laura Lake, AK",Alaska
+1005601,10056,A43,"Kodiak Island, AK",Alaska
+1006101,10061,A48,"Port Hobron, AK",Alaska
+1006301,10063,A50,"Big Bay, AK",Alaska
+1006501,10065,A52,"Silver Salmon Creek, AK",Alaska
+1007605,10076,A63,"Yukon Charley Rivvers, AK",Alaska
+1007801,10078,A65,"Karluk Portage, AK",Alaska
+1008301,10083,A70,"Village Islands, AK",Alaska
+1008501,10085,A72,"Chinitna Bay, AK",Alaska
+1008601,10086,A73,"McKinley Park, AK",Alaska
+1008801,10088,A75,"Malina Bay, AK",Alaska
+1008901,10089,A76,"Red Fox Bay, AK",Alaska
+1010001,10100,A87,"Carry Inlet, AK",Alaska
+1012204,10122,AAF,"Apalachicola, FL",Florida
+1012205,10122,AAF,"Apalachicola, FL",Florida
+1013506,10135,ABE,"Allentown/Bethlehem/Easton, PA",Pennsylvania
+1013507,10135,ABE,"Allentown/Bethlehem/Easton, PA",Pennsylvania
+1013603,10136,ABI,"Abilene, TX",Texas
+1013604,10136,ABI,"Abilene, TX",Texas
+1013901,10139,ABL,"Ambler, AK",Alaska
+1014005,10140,ABQ,"Albuquerque, NM",New Mexico
+1014006,10140,ABQ,"Albuquerque, NM",New Mexico
+1014106,10141,ABR,"Aberdeen, SD",South Dakota
+1014107,10141,ABR,"Aberdeen, SD",South Dakota
+1014602,10146,ABY,"Albany, GA",Georgia
+1015405,10154,ACK,"Nantucket, MA",Massachusetts
+1015406,10154,ACK,"Nantucket, MA",Massachusetts
+1015502,10155,ACT,"Waco, TX",Texas
+1015503,10155,ACT,"Waco, TX",Texas
+1015706,10157,ACV,"Arcata/Eureka, CA",California
+1015804,10158,ACY,"Atlantic City, NJ",New Jersey
+1015805,10158,ACY,"Atlantic City, NJ",New Jersey
+1016506,10165,ADK,"Adak Island, AK",Alaska
+1016705,10167,ADM,"Ardmore, OK",Oklahoma
+1016706,10167,ADM,"Ardmore, OK",Oklahoma
+1017004,10170,ADQ,"Kodiak, AK",Alaska
+1017102,10171,ADS,"Dallas, TX",Texas
+1017205,10172,ADW,"Camp Springs, MD",Maryland
+1018402,10184,AET,"Allakaket, AK",Alaska
+1018502,10185,AEX,"Alexandria, LA",Louisiana
+1018503,10185,AEX,"Alexandria, LA",Louisiana
+1019103,10191,AFO,"Afton, WY",Wyoming
+1019408,10194,AFW,"Dallas/Fort Worth, TX",Texas
+1019806,10198,AGC,"Pittsburgh, PA",Pennsylvania
+1019807,10198,AGC,"Pittsburgh, PA",Pennsylvania
+1020401,10204,AGN,"Angoon, AK",Alaska
+1020803,10208,AGS,"Augusta, GA",Georgia
+1021605,10216,AHN,"Athens, GA",Georgia
+1022105,10221,AIA,"Alliance, NE",Nebraska
+1022106,10221,AIA,"Alliance, NE",Nebraska
+1022302,10223,AID,"Anderson, IN",Indiana
+1022403,10224,AIK,"Aiken, SC",South Carolina
+1022502,10225,AIN,"Wainwright, AK",Alaska
+1023702,10237,AKB,"Atka, AK",Alaska
+1024102,10241,AKI,"Akiak, AK",Alaska
+1024302,10243,AKK,"Akhiok, AK",Alaska
+1024502,10245,AKN,"King Salmon, AK",Alaska
+1024503,10245,AKN,"King Salmon, AK",Alaska
+1024702,10247,AKP,"Anaktuvuk Pass, AK",Alaska
+1025702,10257,ALB,"Albany, NY",New York
+1025703,10257,ALB,"Albany, NY",New York
+1025902,10259,ALE,"Alpine, TX",Texas
+1026607,10266,ALM,"Alamogordo, NM",New Mexico
+1026702,10267,ALN,"Alton, IL",Illinois
+1026803,10268,ALO,"Waterloo, IA",Iowa
+1026804,10268,ALO,"Waterloo, IA",Iowa
+1027205,10272,ALS,"Alamosa, CO",Colorado
+1027506,10275,ALW,"Walla Walla, WA",Washington
+1027801,10278,ALZ,"Lazy Bay, AK",Alaska
+1027903,10279,AMA,"Amarillo, TX",Texas
+1027904,10279,AMA,"Amarillo, TX",Texas
+1029402,10294,AMW,"Ames, IA",Iowa
+1029805,10298,ANB,"Anniston, AL",Alabama
+1029906,10299,ANC,"Anchorage, AK",Alaska
+1030002,10300,AND,"Anderson, SC",South Carolina
+1030003,10300,AND,"Anderson, SC",South Carolina
+1030402,10304,ANI,"Aniak, AK",Alaska
+1030902,10309,ANP,"Annapolis, MD",Maryland
+1031302,10313,ANV,"Anvik, AK",Alaska
+1032202,10322,AOO,"Altoona, PA",Pennsylvania
+1032401,10324,AOS,"Amook Bay, AK",Alaska
+1032505,10325,APA,"Denver, CO",Colorado
+1032506,10325,APA,"Denver, CO",Colorado
+1032704,10327,APC,"Napa, CA",California
+1032905,10329,APF,"Naples, FL",Florida
+1033302,10333,APN,"Alpena, MI",Michigan
+1034503,10345,AR1,"Russellville, AR",Arkansas
+1034703,10347,ARA,"New Iberia, LA",Louisiana
+1034902,10349,ARC,"Arctic Village, AK",Alaska
+1035202,10352,ARG,"Walnut Ridge, AR",Arkansas
+1036105,10361,ART,"Watertown, NY",New York
+1036301,10363,ARV,"Minocqua/Woodruff, WI",Wisconsin
+1037205,10372,ASE,"Aspen, CO",Colorado
+1037406,10374,ASH,"Nashua, NH",New Hampshire
+1038002,10380,ASN,"Talladega, AL",Alabama
+1038502,10385,AST,"Astoria/Seaside, OR",Oregon
+1038802,10388,ASX,"Ashland, WI",Wisconsin
+1039605,10396,ATK,"Atqasuk, AK",Alaska
+1039707,10397,ATL,"Atlanta, GA",Georgia
+1039708,10397,ATL,"Atlanta, GA",Georgia
+1040005,10400,ATO,"Athens, OH",Ohio
+1040406,10404,ATS,"Artesia, NM",New Mexico
+1040505,10405,ATT,"Atmautluak, AK",Alaska
+1040805,10408,ATW,"Appleton, WI",Wisconsin
+1040903,10409,ATY,"Watertown, SD",South Dakota
+1041402,10414,AUG,"Augusta/Waterville, ME",Maine
+1041403,10414,AUG,"Augusta/Waterville, ME",Maine
+1041605,10416,AUK,"Alakanuk, AK",Alaska
+1041802,10418,AUN,"Auburn, CA",California
+1041902,10419,AUO,"Auburn, AL",Alabama
+1041903,10419,AUO,"Auburn, AL",Alabama
+1042302,10423,AUS,"Austin, TX",Texas
+1042702,10427,AUZ,"Aurora, IL",Illinois
+1043106,10431,AVL,"Asheville, NC",North Carolina
+1043302,10433,AVO,"Avon Park, FL",Florida
+1043405,10434,AVP,"Scranton/Wilkes-Barre, PA",Pennsylvania
+1043406,10434,AVP,"Scranton/Wilkes-Barre, PA",Pennsylvania
+1043602,10436,AVW,"Tucson, AZ",Arizona
+1043903,10439,AWK,"Wake Island, TT",U.S. Pacific Trust Territories and Possessions
+1045502,10455,AXX,"Eagle Nest, NM",New Mexico
+1046003,10460,AYS,"Waycross, GA",Georgia
+1046302,10463,AZ1,"Grand Canyon, AZ",Arizona
+1046502,10465,AZ3,"Glendale, AZ",Arizona
+1046503,10465,AZ3,"Glendale, AZ",Arizona
+1046602,10466,AZA,"Phoenix, AZ",Arizona
+1046603,10466,AZA,"Phoenix, AZ",Arizona
+1046902,10469,AZO,"Kalamazoo, MI",Michigan
+1046903,10469,AZO,"Kalamazoo, MI",Michigan
+1047101,10471,B19,"Biddeford, ME",Maine
+1047206,10472,B21,"Carrabassett, ME",Maine
+1047605,10476,BAD,"Shreveport, LA",Louisiana
+1047805,10478,BAF,"Westfield, MA",Massachusetts
+1048402,10484,BAM,"Battle Mountain, NV",Nevada
+1050403,10504,BBX,"Blue Bell, PA",Pennsylvania
+1050803,10508,BCB,"Blacksburg, VA",Virginia
+1051102,10511,BCE,"Bryce Canyon, UT",Utah
+1051901,10519,BCT,"Boca Raton, FL",Florida
+1052907,10529,BDL,"Hartford, CT",Connecticut
+1053503,10535,BDR,"Bridgeport, CT",Connecticut
+1053802,10538,BDY,"Bandon, OR",Oregon
+1054005,10540,BED,"Bedford, MA",Massachusetts
+1054006,10540,BED,"Bedford, MA",Massachusetts
+1054306,10543,BEH,"Benton Harbor/St. Joseph, MI",Michigan
+1055102,10551,BET,"Bethel, AK",Alaska
+1055601,10556,BFB,"Blue Fox Bay, AK",Alaska
+1055702,10557,BFD,"Bradford, PA",Pennsylvania
+1055803,10558,BFF,"Scottsbluff, NE",Nebraska
+1055804,10558,BFF,"Scottsbluff, NE",Nebraska
+1055902,10559,BFI,"Seattle, WA",Washington
+1056003,10560,BFK,"Aurora, CO",Colorado
+1056103,10561,BFL,"Bakersfield, CA",California
+1056104,10561,BFL,"Bakersfield, CA",California
+1056203,10562,BFM,"Mobile, AL",Alabama
+1056204,10562,BFM,"Mobile, AL",Alabama
+1056903,10569,BFT,"Beaufort, SC",South Carolina
+1057202,10572,BGD,"Borger, TX",Texas
+1057302,10573,BGE,"Bainbridge, GA",Georgia
+1057705,10577,BGM,"Binghamton, NY",New York
+1058102,10581,BGR,"Bangor, ME",Maine
+1058202,10582,BGS,"Big Spring, TX",Texas
+1058305,10583,BGT,"Bagdad, AZ",Arizona
+1058903,10589,BHB,"Bar Harbor, ME",Maine
+1058904,10589,BHB,"Bar Harbor, ME",Maine
+1059006,10590,IFP,"Bullhead City, AZ",Arizona
+1059904,10599,BHM,"Birmingham, AL",Alabama
+1061302,10613,BID,"Block Island, RI",Rhode Island
+1061502,10615,BIF,"El Paso, TX",Texas
+1061705,10617,BIH,"Bishop, CA",California
+1062003,10620,BIL,"Billings, MT",Montana
+1062702,10627,BIS,"Bismarck/Mandan, ND",North Dakota
+1062703,10627,BIS,"Bismarck/Mandan, ND",North Dakota
+1063004,10630,BJC,"Broomfield, CO",Colorado
+1063005,10630,BJC,"Broomfield, CO",Colorado
+1063104,10631,BJI,"Bemidji, MN",Minnesota
+1064002,10640,BKC,"Buckland, AK",Alaska
+1064301,10643,BKG,"Branson, MO",Missouri
+1064705,10647,BKL,"Cleveland, OH",Ohio
+1065402,10654,BKW,"Beckley, WV",West Virginia
+1065505,10655,BKX,"Brookings, SD",South Dakota
+1066106,10661,BLD,"Boulder City, NV",Nevada
+1066503,10665,BLH,"Blythe, CA",California
+1066602,10666,BLI,"Bellingham, WA",Washington
+1067002,10670,BLM,"Belmar/Farmingdale, NJ",New Jersey
+1067603,10676,BLV,"Belleville, IL",Illinois
+1068006,10680,BMC,"Brigham City, UT",Utah
+1068303,10683,BMG,"Bloomington, IN",Indiana
+1068304,10683,BMG,"Bloomington, IN",Indiana
+1068503,10685,BMI,"Bloomington/Normal, IL",Illinois
+1068504,10685,BMI,"Bloomington/Normal, IL",Illinois
+1068702,10687,BML,"Berlin, NH",New Hampshire
+1069302,10693,BNA,"Nashville, TN",Tennessee
+1069303,10693,BNA,"Nashville, TN",Tennessee
+1069701,10697,BNF,"Baranof, AK",Alaska
+1071302,10713,BOI,"Boise, ID",Idaho
+1071503,10715,BOK,"Brookings, OR",Oregon
+1072102,10721,BOS,"Boston, MA",Massachusetts
+1072103,10721,BOS,"Boston, MA",Massachusetts
+1072203,10722,BOW,"Bartow, FL",Florida
+1072804,10728,BPT,"Beaumont/Port Arthur, TX",Texas
+1072805,10728,BPT,"Beaumont/Port Arthur, TX",Texas
+1072806,10728,BPT,"Beaumont/Port Arthur, TX",Texas
+1073103,10731,BQK,"Brunswick, GA",Georgia
+1073203,10732,BQN,"Aguadilla, PR",Puerto Rico
+1073907,10739,BRD,"Brainerd, MN",Minnesota
+1074403,10744,BRL,"Burlington, IA",Iowa
+1074706,10747,BRO,"Brownsville, TX",Texas
+1074707,10747,BRO,"Brownsville, TX",Texas
+1075405,10754,BRW,"Barrow, AK",Alaska
+1075601,10756,BRY,"Bardstown, KY",Kentucky
+1077507,10775,BTI,"Barter Island, AK",Alaska
+1077803,10778,BTL,"Battle Creek, MI",Michigan
+1077902,10779,BTM,"Butte, MT",Montana
+1077903,10779,BTM,"Butte, MT",Montana
+1078003,10780,BTP,"Butler, PA",Pennsylvania
+1078105,10781,BTR,"Baton Rouge, LA",Louisiana
+1078302,10783,BTT,"Bettles, AK",Alaska
+1078502,10785,BTV,"Burlington, VT",Vermont
+1078503,10785,BTV,"Burlington, VT",Vermont
+1079206,10792,BUF,"Buffalo, NY",New York
+1080003,10800,BUR,"Burbank, CA",California
+1081505,10815,BVY,"Beverly, MA",Massachusetts
+1081702,10817,BWD,"Brownwood, TX",Texas
+1081902,10819,BWG,"Bowling Green, KY",Kentucky
+1082106,10821,BWI,"Baltimore, MD",Maryland
+1083601,10836,RKH,"Rock Hill, SC",South Carolina
+1083803,10838,BYH,"Blytheville, AR",Arkansas
+1084402,10844,BYW,"Blakely Island, WA",Washington
+1084907,10849,BZN,"Bozeman, MT",Montana
+1085703,10857,C01,"Camarillo, CA",California
+1086803,10868,CAE,"Columbia, SC",South Carolina
+1087402,10874,CAK,"Akron, OH",Ohio
+1087403,10874,CAK,"Akron, OH",Ohio
+1087905,10879,CAR,"Caribou, ME",Maine
+1088601,10886,CBA,"Corner Bay, AK",Alaska
+1089201,10892,CBK,"Colby, KS",Kansas
+1091003,10910,CCR,"Concord, CA",California
+1091706,10917,CDB,"Cold Bay, AK",Alaska
+1091802,10918,CDC,"Cedar City, UT",Utah
+1091803,10918,CDC,"Cedar City, UT",Utah
+1092302,10923,CDL,"Candle, AK",Alaska
+1092402,10924,CDN,"Camden, SC",South Carolina
+1092502,10925,CDR,"Chadron, NE",Nebraska
+1092603,10926,CDV,"Cordova, AK",Alaska
+1092702,10927,CDW,"Caldwell, NJ",New Jersey
+1093002,10930,CEC,"Crescent City, CA",California
+1093302,10933,CEF,"Chicopee Falls, MA",Massachusetts
+1093802,10938,CEM,"Central, AK",Alaska
+1094505,10945,CEU,"Clemson, SC",South Carolina
+1094702,10947,CEW,"Crestview, FL",Florida
+1095002,10950,CEZ,"Cortez, CO",Colorado
+1095802,10958,CFT,"Clifton, AZ",Arizona
+1096101,10961,CGA,"Craig, AK",Alaska
+1096405,10964,CGE,"Cambridge, MD",Maryland
+1096503,10965,CGF,"Cleveland, OH",Ohio
+1096702,10967,CGI,"Cape Girardeau, MO",Missouri
+1096703,10967,CGI,"Cape Girardeau, MO",Missouri
+1097502,10975,CGS,"College Park, MD",Maryland
+1097902,10979,CGZ,"Casa Grande, AZ",Arizona
+1098002,10980,CHA,"Chattanooga, TN",Tennessee
+1098003,10980,CHA,"Chattanooga, TN",Tennessee
+1099005,10990,CHO,"Charlottesville, VA",Virginia
+1099104,10991,CHP,"Circle Hot Springs, AK",Alaska
+1099402,10994,CHS,"Charleston, SC",South Carolina
+1099602,10996,CHU,"Chuathbaluk, AK",Alaska
+1100101,11001,CIB,"Avalon, CA",California
+1100203,11002,CIC,"Chico, CA",California
+1100204,11002,CIC,"Chico, CA",California
+1100303,11003,CID,"Cedar Rapids/Iowa City, IA",Iowa
+1100702,11007,CIK,"Chalkyitsik, AK",Alaska
+1100805,11008,CIL,"Council, AK",Alaska
+1101303,11013,CIU,"Sault Ste. Marie, MI",Michigan
+1101304,11013,CIU,"Sault Ste. Marie, MI",Michigan
+1102705,11027,CKB,"Clarksburg/Fairmont, WV",West Virginia
+1102803,11028,CKD,"Crooked Creek, AK",Alaska
+1103405,11034,CKU,"Cordova, AK",Alaska
+1103502,11035,CKV,"Clarksville, TN",Tennessee
+1103605,11036,CKX,"Chicken, AK",Alaska
+1104103,11041,CLD,"Carlsbad, CA",California
+1104205,11042,CLE,"Cleveland, OH",Ohio
+1104206,11042,CLE,"Cleveland, OH",Ohio
+1104301,11043,CLF,"Clear, AK",Alaska
+1104903,11049,CLL,"College Station/Bryan, TX",Texas
+1104904,11049,CLL,"College Station/Bryan, TX",Texas
+1105002,11050,CLM,"Port Angeles, WA",Washington
+1105302,11053,CLP,"Clarks Point, AK",Alaska
+1105603,11056,CLS,"Chehalis, WA",Washington
+1105703,11057,CLT,"Charlotte, NC",North Carolina
+1105704,11057,CLT,"Charlotte, NC",North Carolina
+1105802,11058,CLU,"Columbus, IN",Indiana
+1105803,11058,CLU,"Columbus, IN",Indiana
+1106606,11066,CMH,"Columbus, OH",Ohio
+1106703,11067,CMI,"Champaign/Urbana, IL",Illinois
+1106704,11067,CMI,"Champaign/Urbana, IL",Illinois
+1107603,11076,CMX,"Hancock/Houghton, MI",Michigan
+1107604,11076,CMX,"Hancock/Houghton, MI",Michigan
+1108502,11085,CNM,"Carlsbad, NM",New Mexico
+1108602,11086,CNO,"Chino, CA",California
+1109004,11090,CNW,"Waco, TX",Texas
+1109205,11092,CNY,"Moab, UT",Utah
+1109206,11092,CNY,"Moab, UT",Utah
+1109702,11097,COD,"Cody, WY",Wyoming
+1109802,11098,COE,"Coeur d'Alene, ID",Idaho
+1110602,11106,CON,"Concord, NH",New Hampshire
+1110603,11106,CON,"Concord, NH",New Hampshire
+1110902,11109,COS,"Colorado Springs, CO",Colorado
+1111106,11111,COU,"Columbia, MO",Missouri
+1111107,11111,COU,"Columbia, MO",Missouri
+1112205,11122,CPR,"Casper, WY",Wyoming
+1112301,11123,CPS,"St. Louis, MO",Missouri
+1112605,11126,CPX,"Culebra, PR",Puerto Rico
+1113502,11135,CRE,"Myrtle Beach, SC",South Carolina
+1113604,11136,CRG,"Jacksonville, FL",Florida
+1114008,11140,CRP,"Corpus Christi, TX",Texas
+1114009,11140,CRP,"Corpus Christi, TX",Texas
+1114608,11146,CRW,"Charleston/Dunbar, WV",West Virginia
+1115005,11150,CSG,"Columbus, GA",Georgia
+1115006,11150,CSG,"Columbus, GA",Georgia
+1115203,11152,CSM,"Clinton, OK",Oklahoma
+1115303,11153,CSN,"Carson City, NV",Nevada
+1116502,11165,CTH,"Coatesville, PA",Pennsylvania
+1117502,11175,CTY,"Cross City, FL",Florida
+1119302,11193,CVG,"Cincinnati, OH",Kentucky
+1119707,11197,CVN,"Clovis, NM",New Mexico
+1119708,11197,CVN,"Clovis, NM",New Mexico
+1119805,11198,CVO,"Corvallis, OR",Oregon
+1120005,11200,CVS,"Clovis, NM",New Mexico
+1120302,11203,CWA,"Mosinee, WI",Wisconsin
+1120303,11203,CWA,"Mosinee, WI",Wisconsin
+1120702,11207,CWI,"Clinton, IA",Iowa
+1121402,11214,CXF,"Coldfoot, AK",Alaska
+1121805,11218,CXL,"Calexico, CA",California
+1121906,11219,CXO,"Conroe, TX",Texas
+1122706,11227,CYF,"Chefornak, AK",Alaska
+1123302,11233,CYS,"Cheyenne, WY",Wyoming
+1123303,11233,CYS,"Cheyenne, WY",Wyoming
+1123405,11234,CYT,"Cape Yakataga, AK",Alaska
+1124105,11241,CZF,"Cape Romanzof, AK",Alaska
+1124505,11245,CZN,"Chisana, AK",Alaska
+1124604,11246,CZO,"Chistochina, AK",Alaska
+1125203,11252,DAB,"Daytona Beach, FL",Florida
+1125703,11257,DAG,"Daggett, CA",California
+1125904,11259,DAL,"Dallas, TX",Texas
+1125905,11259,DAL,"Dallas, TX",Texas
+1126106,11261,DAN,"Danville, VA",Virginia
+1126702,11267,DAY,"Dayton, OH",Ohio
+1126703,11267,DAY,"Dayton, OH",Ohio
+1127402,11274,DBQ,"Dubuque, IA",Iowa
+1127805,11278,DCA,"Washington, DC",Virginia
+1128005,11280,DCK,"Dahl Creek, AK",Alaska
+1128202,11282,DCU,"Decatur, AL",Alabama
+1128302,11283,DDC,"Dodge City, KS",Kansas
+1128802,11288,DEC,"Decatur, IL",Illinois
+1128902,11289,DEH,"Decorah, IA",Iowa
+1129202,11292,DEN,"Denver, CO",Colorado
+1129203,11292,DEN,"Denver, CO",Colorado
+1129506,11295,DET,"Detroit, MI",Michigan
+1129806,11298,DFW,"Dallas/Fort Worth, TX",Texas
+1129901,11299,DGB,"Danger Bay, AK",Alaska
+1130302,11303,DGW,"Douglas, WY",Wyoming
+1130802,11308,DHN,"Dothan, AL",Alabama
+1130902,11309,DHT,"Dalhart, TX",Texas
+1131503,11315,DIK,"Dickinson, ND",North Dakota
+1131504,11315,DIK,"Dickinson, ND",North Dakota
+1131702,11317,DIO,"Diomede Island, AK",Alaska
+1132704,11327,DJN,"Delta Junction, AK",Alaska
+1133104,11331,DKK,"Dunkirk, NY",New York
+1133602,11336,DLG,"Dillingham, AK",Alaska
+1133705,11337,DLH,"Duluth, MN",Minnesota
+1133706,11337,DLH,"Duluth, MN",Minnesota
+1134205,11342,DLS,"The Dalles, OR",Oregon
+1134402,11344,DMA,"Tucson, AZ",Arizona
+1134801,11348,DMN,"Deming, NM",New Mexico
+1136701,11367,DOF,"Dora Bay, AK",Alaska
+1137502,11375,DOV,"Dover, DE",Delaware
+1137601,11376,DPA,"Chicago, IL",Illinois
+1138101,11381,AA8,"Deadhorse, AK",Alaska
+1138302,11383,DQC,"Sebastian, FL",Florida
+1138701,11387,M91,"Springfield, TN",Tennessee
+1139106,11391,DQK,"Fort Drum, NY",New York
+1139203,11392,DQL,"Anchorage, AK",Alaska
+1139402,11394,DQN,"New Smyrna Beach, FL",Florida
+1139902,11399,DQS,"Whitmore, AZ",Arizona
+1141002,11410,DRF,"Drift River, AK",Alaska
+1141105,11411,DRG,"Deering, AK",Alaska
+1141307,11413,DRO,"Durango, CO",Colorado
+1141501,11415,DRT,"Del Rio, TX",Texas
+1142104,11421,DSI,"Destin, FL",Florida
+1142308,11423,DSM,"Des Moines, IA",Iowa
+1142309,11423,DSM,"Des Moines, IA",Iowa
+1143006,11430,DTO,"Denton, TX",Texas
+1143101,11431,DTR,"Decatur Island, WA",Washington
+1143302,11433,DTW,"Detroit, MI",Michigan
+1143401,11434,DUA,"Durant, OK",Oklahoma
+1144005,11440,DUG,"Douglas, AZ",Arizona
+1144102,11441,DUJ,"DuBois, PA",Pennsylvania
+1144505,11445,DUT,"Unalaska, AK",Alaska
+1144705,11447,DVL,"Devils Lake, ND",North Dakota
+1145002,11450,DVT,"Phoenix, AZ",Arizona
+1145303,11453,DWH,"Houston, TX",Texas
+1145304,11453,DWH,"Houston, TX",Texas
+1145602,11456,DXR,"Danbury, CT",Connecticut
+1145905,11459,DYS,"Abilene, TX",Texas
+1146302,11463,EAA,"Eagle, AK",Alaska
+1146802,11468,EAR,"Kearney, NE",Nebraska
+1146803,11468,EAR,"Kearney, NE",Nebraska
+1147005,11470,EAT,"Wenatchee, WA",Washington
+1147103,11471,EAU,"Eau Claire, WI",Wisconsin
+1148102,11481,ECP,"Panama City, FL",Florida
+1148401,11484,EDA,"Edna Bay, AK",Alaska
+1148603,11486,EDE,"Edenton, NC",North Carolina
+1148703,11487,EDF,"Anchorage, AK",Alaska
+1149005,11490,EDW,"Edwards, CA",California
+1149202,11492,EEK,"Eek, AK",Alaska
+1149302,11493,EEN,"Keene, NH",New Hampshire
+1149504,11495,EFD,"Houston, TX",Texas
+1149607,11496,EFK,"Newport, VT",Vermont
+1150305,11503,EGE,"Eagle, CO",Colorado
+1150602,11506,EGP,"Eagle Pass, TX",Texas
+1151002,11510,EGV,"Eagle River, WI",Wisconsin
+1151103,11511,EGX,"Egegik, AK",Alaska
+1151205,11512,EHM,"Cape Newenham, AK",Alaska
+1151301,11513,EHR,"Eagle Harbor, AK",Alaska
+1151702,11517,EIL,"Fairbanks, AK",Alaska
+1152203,11522,EKA,"Eureka, CA",California
+1152307,11523,EKI,"Elkhart, IN",Indiana
+1152505,11525,EKO,"Elko, NV",Nevada
+1152602,11526,EKX,"Elizabethtown, KY",Kentucky
+1152702,11527,EKY,"Bessemer, AL",Alabama
+1153104,11531,ELD,"El Dorado, AR",Arkansas
+1153502,11535,ELI,"Elim, AK",Alaska
+1153706,11537,ELM,"Elmira/Corning, NY",New York
+1153707,11537,ELM,"Elmira/Corning, NY",New York
+1154005,11540,ELP,"El Paso, TX",Texas
+1154006,11540,ELP,"El Paso, TX",Texas
+1154501,11545,ELV,"Elfin Cove, AK",Alaska
+1155001,11550,EMK,"Emmonak, AK",Alaska
+1155407,11554,EMT,"El Monte, CA",California
+1155502,11555,ENA,"Kenai, AK",Alaska
+1155503,11555,ENA,"Kenai, AK",Alaska
+1155904,11559,ENN,"Nenana, AK",Alaska
+1156403,11564,ENW,"Kenosha, WI",Wisconsin
+1157706,11577,ERI,"Erie, PA",Pennsylvania
+1157707,11577,ERI,"Erie, PA",Pennsylvania
+1158201,11582,ERV,"Kerrville, TX",Texas
+1158702,11587,ESC,"Escanaba, MI",Michigan
+1158802,11588,ESD,"Eastsound, WA",Washington
+1159202,11592,ESN,"Easton, MD",Maryland
+1160302,11603,EUG,"Eugene, OR",Oregon
+1160303,11603,EUG,"Eugene, OR",Oregon
+1161206,11612,EVV,"Evansville, IN",Indiana
+1161207,11612,EVV,"Evansville, IN",Indiana
+1161504,11615,EWB,"New Bedford/Fall River, MA",Massachusetts
+1161708,11617,EWN,"New Bern/Morehead/Beaufort, NC",North Carolina
+1161709,11617,EWN,"New Bern/Morehead/Beaufort, NC",North Carolina
+1161802,11618,EWR,"Newark, NJ",New Jersey
+1161803,11618,EWR,"Newark, NJ",New Jersey
+1161902,11619,EXI,"Excursion Inlet, AK",Alaska
+1162403,11624,EYW,"Key West, FL",Florida
+1162703,11627,RBK,"Murrieta/Temecula, CA",California
+1163003,11630,FAI,"Fairbanks, AK",Alaska
+1163004,11630,FAI,"Fairbanks, AK",Alaska
+1163201,11632,FAK,"False Island, AK",Alaska
+1163703,11637,FAR,"Fargo, ND",North Dakota
+1163704,11637,FAR,"Fargo, ND",North Dakota
+1163807,11638,FAT,"Fresno, CA",California
+1164102,11641,FAY,"Fayetteville, NC",North Carolina
+1164103,11641,FAY,"Fayetteville, NC",North Carolina
+1164303,11643,FBK,"Fairbanks, AK",Alaska
+1164601,11646,FBS,"Friday Harbor, WA",Washington
+1164802,11648,FCA,"Kalispell, MT",Montana
+1164803,11648,FCA,"Kalispell, MT",Montana
+1165002,11650,FCM,"Minneapolis, MN",Minnesota
+1165604,11656,FDK,"Frederick, MD",Maryland
+1165902,11659,FDY,"Findlay, OH",Ohio
+1166801,11668,FFO,"Dayton, OH",Ohio
+1167302,11673,FHU,"Fort Huachuca, AZ",Arizona
+1167502,11675,FID,"Fishers Island, NY",New York
+1168604,11686,FL1,"Zephyrhills, FL",Florida
+1168605,11686,FL1,"Zephyrhills, FL",Florida
+1168906,11689,FL4,"Bunnell, FL",Florida
+1169302,11693,FLD,"Fond Du Lac, WI",Wisconsin
+1169502,11695,FLG,"Flagstaff, AZ",Arizona
+1169706,11697,FLL,"Fort Lauderdale, FL",Florida
+1169707,11697,FLL,"Fort Lauderdale, FL",Florida
+1169902,11699,FLO,"Florence, SC",South Carolina
+1169903,11699,FLO,"Florence, SC",South Carolina
+1170202,11702,FLT,"Flat, AK",Alaska
+1170203,11702,FLT,"Flat, AK",Alaska
+1171102,11711,FMN,"Farmington, NM",New Mexico
+1171103,11711,FMN,"Farmington, NM",New Mexico
+1171402,11714,FMY,"Fort Myers, FL",Florida
+1171903,11719,FNL,"Fort Collins/Loveland, CO",Colorado
+1172001,11720,FNR,"Funter Bay Alaska, AK",Alaska
+1172105,11721,FNT,"Flint, MI",Michigan
+1172502,11725,FOD,"Fort Dodge, IA",Iowa
+1172503,11725,FOD,"Fort Dodge, IA",Iowa
+1172605,11726,FOE,"Topeka, KS",Kansas
+1172804,11728,FOK,"Westhampton, NY",New York
+1173205,11732,FPR,"Fort Pierce, FL",Florida
+1173206,11732,FPR,"Fort Pierce, FL",Florida
+1174204,11742,FQI,"Scott, KY",Kentucky
+1175001,11750,FQQ,"Dry Bay, AK",Alaska
+1176202,11762,FRD,"Friday Harbor, WA",Washington
+1176405,11764,FRG,"East Farmingdale, NY",New York
+1176406,11764,FRG,"East Farmingdale, NY",New York
+1176902,11769,FRR,"Front Royal, VA",Virginia
+1177302,11773,FRY,"Fryeburg, ME",Maine
+1177502,11775,FSD,"Sioux Falls, SD",South Dakota
+1177503,11775,FSD,"Sioux Falls, SD",South Dakota
+1177802,11778,FSM,"Fort Smith, AR",Arkansas
+1177803,11778,FSM,"Fort Smith, AR",Arkansas
+1177804,11778,FSM,"Fort Smith, AR",Arkansas
+1178002,11780,FST,"Ft. Stockton, TX",Texas
+1178904,11789,FTW,"Dallas/Fort Worth, TX",Texas
+1178905,11789,FTW,"Dallas/Fort Worth, TX",Texas
+1179002,11790,FTY,"Atlanta, GA",Georgia
+1179003,11790,FTY,"Atlanta, GA",Georgia
+1180305,11803,FVG,"Wickenburg, AZ",Arizona
+1181101,11811,FVO,"Aurora, OR",Oregon
+1181302,11813,FVQ,"Donlin Creek Mine, AK",Alaska
+1182201,11822,FVZ,"Deadhorse, AK",Alaska
+1182304,11823,FWA,"Fort Wayne, IN",Indiana
+1182506,11825,FWL,"Farewell, AK",Alaska
+1182702,11827,FXE,"Fort Lauderdale, FL",Florida
+1182703,11827,FXE,"Fort Lauderdale, FL",Florida
+1182802,11828,A35,"Kaktovik, AK",Alaska
+1183305,11833,FYU,"Fort Yukon, AK",Alaska
+1183403,11834,FYV,"Fayetteville, AR",Arkansas
+1184002,11840,GAD,"Gadsden, AL",Alabama
+1184201,11842,GAI,"Gaithersburg, MD",Maryland
+1184404,11844,GAL,"Galena, AK",Alaska
+1184502,11845,GAM,"Gambell, AK",Alaska
+1185902,11859,GBH,"Galbraith Lake, AK",Alaska
+1186202,11862,GBR,"Great Barrington, MA",Massachusetts
+1186503,11865,GCC,"Gillette, WY",Wyoming
+1186504,11865,GCC,"Gillette, WY",Wyoming
+1186703,11867,GCK,"Garden City, KS",Kansas
+1186704,11867,GCK,"Garden City, KS",Kansas
+1186902,11869,GCN,"Grand Canyon, AZ",Arizona
+1187001,11870,GCY,"Greeneville, TN",Tennessee
+1187105,11871,GDC,"Greenville, SC",South Carolina
+1187902,11879,GDV,"Glendive, MT",Montana
+1188306,11883,GED,"Georgetown, DE",Delaware
+1188402,11884,GEG,"Spokane, WA",Washington
+1188501,11885,GEK,"Ganes Creek, AK",Alaska
+1189305,11893,GEY,"Greybull, WY",Wyoming
+1189802,11898,GFK,"Grand Forks, ND",North Dakota
+1189803,11898,GFK,"Grand Forks, ND",North Dakota
+1189902,11899,GFL,"Glens Falls, NY",New York
+1190402,11904,GGE,"Georgetown, SC",South Carolina
+1190502,11905,GGG,"Longview, TX",Texas
+1190503,11905,GGG,"Longview, TX",Texas
+1190803,11908,GGW,"Glasgow, MT",Montana
+1190804,11908,GGW,"Glasgow, MT",Montana
+1192102,11921,GJT,"Grand Junction, CO",Colorado
+1192103,11921,GJT,"Grand Junction, CO",Colorado
+1192402,11924,GKN,"Gulkana, AK",Alaska
+1193105,11931,GLH,"Greenville, MS",Mississippi
+1193106,11931,GLH,"Greenville, MS",Mississippi
+1193802,11938,GLR,"Gaylord, MI",Michigan
+1193803,11938,GLR,"Gaylord, MI",Michigan
+1193902,11939,GLS,"Galveston, TX",Texas
+1194102,11941,GLV,"Golovin, AK",Alaska
+1194202,11942,GLW,"Glasgow, KY",Kentucky
+1194602,11946,GMT,"Granite Mountain, AK",Alaska
+1194702,11947,GMU,"Greenville, SC",South Carolina
+1195205,11952,GNU,"Goodnews Bay, AK",Alaska
+1195302,11953,GNV,"Gainesville, FL",Florida
+1195303,11953,GNV,"Gainesville, FL",Florida
+1195902,11959,GOL,"Gold Beach, OR",Oregon
+1196102,11961,GON,"New London/Groton, CT",Connecticut
+1196103,11961,GON,"New London/Groton, CT",Connecticut
+1197302,11973,GPT,"Gulfport/Biloxi, MS",Mississippi
+1197303,11973,GPT,"Gulfport/Biloxi, MS",Mississippi
+1197407,11974,GPZ,"Grand Rapids, MN",Minnesota
+1197705,11977,GRB,"Green Bay, WI",Wisconsin
+1198002,11980,GRI,"Grand Island, NE",Nebraska
+1198003,11980,GRI,"Grand Island, NE",Nebraska
+1198202,11982,GRK,"Killeen, TX",Texas
+1198603,11986,GRR,"Grand Rapids, MI",Michigan
+1198604,11986,GRR,"Grand Rapids, MI",Michigan
+1199202,11992,GSB,"Goldsboro, NC",North Carolina
+1199404,11994,GSH,"Goshen, IN",Indiana
+1199502,11995,GSO,"Greensboro/High Point, NC",North Carolina
+1199603,11996,GSP,"Greer, SC",South Carolina
+1199702,11997,GST,"Gustavus, AK",Alaska
+1200305,12003,GTF,"Great Falls, MT",Montana
+1200306,12003,GTF,"Great Falls, MT",Montana
+1200704,12007,GTR,"Columbus, MS",Mississippi
+1201205,12012,GUC,"Gunnison, CO",Colorado
+1201206,12012,GUC,"Gunnison, CO",Colorado
+1201602,12016,GUM,"Guam, TT",U.S. Pacific Trust Territories and Possessions
+1201802,12018,GUP,"Gallup, NM",New Mexico
+1202102,12021,GUS,"Peru, IN",Indiana
+1202802,12028,GVL,"Gainesville, GA",Georgia
+1202901,12029,GVQ,"Batavia, NY",New York
+1203101,12031,GVT,"Greenville, TX",Texas
+1203908,12039,GWO,"Greenwood, MS",Mississippi
+1205408,12054,GYR,"Goodyear, AZ",Arizona
+1205505,12055,GYY,"Gary, IN",Indiana
+1205506,12055,GYY,"Gary, IN",Indiana
+1206202,12062,HAF,"Half Moon Bay, CA",California
+1206805,12068,HAO,"Hamilton, OH",Ohio
+1207005,12070,HAR,"Harrisburg, PA",Pennsylvania
+1208702,12087,HCR,"Holy Cross, AK",Alaska
+1209402,12094,HDN,"Hayden, CO",Colorado
+1210602,12106,HEZ,"Natchez, MS",Mississippi
+1210802,12108,HFD,"Hartford, CT",Connecticut
+1211902,12119,HGR,"Hagerstown, MD",Maryland
+1212201,12122,HGZ,"Hogatza, AK",Alaska
+1212402,12124,HHH,"Hilton Head, SC",South Carolina
+1212702,12127,HHR,"Hawthorne, CA",California
+1212903,12129,HIB,"Hibbing, MN",Minnesota
+1213002,12130,HIE,"Whitefield, NH",New Hampshire
+1213102,12131,HIF,"Ogden, UT",Utah
+1213202,12132,HII,"Lake Havasu City, AZ",Arizona
+1213406,12134,HIK,"Honolulu, HI",Hawaii
+1213607,12136,HIO,"Hillsboro, OR",Oregon
+1214101,12141,HKB,"Healy, AK",Alaska
+1214902,12149,HKY,"Hickory, NC",North Carolina
+1214903,12149,HKY,"Hickory, NC",North Carolina
+1215302,12153,HLG,"Wheeling, WV",West Virginia
+1215402,12154,HLI,"Hollister, CA",California
+1215501,12155,HLM,"Holland, MI",Michigan
+1215605,12156,HLN,"Helena, MT",Montana
+1216306,12163,HMN,"Alamogordo, NM",New Mexico
+1217105,12171,HNH,"Hoonah, AK",Alaska
+1217305,12173,HNL,"Honolulu, HI",Hawaii
+1217402,12174,HNM,"Hana, HI",Hawaii
+1217503,12175,HNS,"Haines, AK",Alaska
+1217705,12177,HOB,"Hobbs, NM",New Mexico
+1217706,12177,HOB,"Hobbs, NM",New Mexico
+1218405,12184,HOM,"Homer, AK",Alaska
+1218406,12184,HOM,"Homer, AK",Alaska
+1218502,12185,HON,"Huron, SD",South Dakota
+1218703,12187,HOP,"Hopkinsville, KY",Kentucky
+1219002,12190,HOT,"Hot Springs, AR",Arkansas
+1219103,12191,HOU,"Houston, TX",Texas
+1219104,12191,HOU,"Houston, TX",Texas
+1219502,12195,HPB,"Hooper Bay, AK",Alaska
+1219702,12197,HPN,"White Plains, NY",New York
+1220002,12200,HQM,"Hoquiam, WA",Washington
+1220605,12206,HRL,"Harlingen/San Benito, TX",Texas
+1220606,12206,HRL,"Harlingen/San Benito, TX",Texas
+1220702,12207,HRO,"Harrison, AR",Arkansas
+1221102,12211,HSH,"Las Vegas, NV",Nevada
+1221402,12214,HSL,"Huslia, AK",Alaska
+1221603,12216,HST,"Homestead, FL",Florida
+1221702,12217,HSV,"Huntsville, AL",Alabama
+1222204,12222,HTO,"East Hampton, NY",New York
+1222305,12223,HTS,"Ashland, WV",West Virginia
+1222804,12228,HUF,"Terre Haute, IN",Indiana
+1223202,12232,HUL,"Houlton, ME",Maine
+1223302,12233,HUM,"Houma, LA",Louisiana
+1223502,12235,HUS,"Hughes, AK",Alaska
+1223605,12236,HUT,"Hutchinson, KS",Kansas
+1223606,12236,HUT,"Hutchinson, KS",Kansas
+1224404,12244,HVN,"New Haven, CT",Connecticut
+1224502,12245,HVR,"Havre, MT",Montana
+1224503,12245,HVR,"Havre, MT",Montana
+1224702,12247,HWD,"Hayward, CA",California
+1225003,12250,HYA,"Hyannis, MA",Massachusetts
+1225201,12252,HYG,"Hydaburg, AK",Alaska
+1225301,12253,HYL,"Hollis, AK",Alaska
+1225406,12254,HYR,"Hayward, WI",Wisconsin
+1225502,12255,HYS,"Hays, KS",Kansas
+1225906,12259,HZL,"Hazleton, PA",Pennsylvania
+1226304,12263,IAB,"Wichita, KS",Kansas
+1226402,12264,IAD,"Washington, DC",Virginia
+1226403,12264,IAD,"Washington, DC",Virginia
+1226505,12265,IAG,"Niagara Falls, NY",New York
+1226506,12265,IAG,"Niagara Falls, NY",New York
+1226603,12266,IAH,"Houston, TX",Texas
+1226604,12266,IAH,"Houston, TX",Texas
+1226803,12268,IAN,"Kiana, AK",Alaska
+1227805,12278,ICT,"Wichita, KS",Kansas
+1227806,12278,ICT,"Wichita, KS",Kansas
+1228002,12280,IDA,"Idaho Falls, ID",Idaho
+1228003,12280,IDA,"Idaho Falls, ID",Idaho
+1228106,12281,IDI,"Indiana, PA",Pennsylvania
+1228304,12283,IDP,"Independence, KS",Kansas
+1229402,12294,IGG,"Igiugig, AK",Alaska
+1229702,12297,IGM,"Kingman, AZ",Arizona
+1230603,12306,LOT,"Chicago/Romeoville, IL",Illinois
+1231402,12314,IKK,"Kankakee, IL",Illinois
+1231502,12315,IKO,"Nikolski, AK",Alaska
+1231704,12317,IKV,"Ankeny, IA",Iowa
+1232002,12320,ILG,"Wilmington, DE",Delaware
+1232003,12320,ILG,"Wilmington, DE",Delaware
+1232102,12321,ILI,"Iliamna, AK",Alaska
+1232305,12323,ILM,"Wilmington, NC",North Carolina
+1232306,12323,ILM,"Wilmington, NC",North Carolina
+1232401,12324,ILN,"Wilmington, OH",Ohio
+1232402,12324,ILN,"Wilmington, OH",Ohio
+1233502,12335,IMT,"Iron Mountain/Kingsfd, MI",Michigan
+1233701,12337,IN2,"Indianapolis, IN",Indiana
+1233702,12337,IN2,"Indianapolis, IN",Indiana
+1233904,12339,IND,"Indianapolis, IN",Indiana
+1234305,12343,INL,"International Falls, MN",Minnesota
+1234702,12347,INS,"Indian Springs, NV",Nevada
+1234802,12348,INT,"Winston-Salem, NC",North Carolina
+1235802,12358,IOW,"Iowa City, IA",Iowa
+1236305,12363,IPL,"El Centro, CA",California
+1236504,12365,IPT,"Williamsport, PA",Pennsylvania
+1237005,12370,IRC,"Circle, AK",Alaska
+1237505,12375,IRK,"Kirksville, MO",Missouri
+1237506,12375,IRK,"Kirksville, MO",Missouri
+1238802,12388,ISM,"Orlando, FL",Florida
+1239002,12390,ISO,"Kinston, NC",North Carolina
+1239103,12391,ISP,"Islip, NY",New York
+1239402,12394,ISS,"Wiscasset, ME",Maine
+1239607,12396,ISW,"Wisconsin Rapids, WI",Wisconsin
+1239703,12397,ITH,"Ithaca/Cortland, NY",New York
+1240203,12402,ITO,"Hilo, HI",Hawaii
+1240204,12402,ITO,"Hilo, HI",Hawaii
+1241202,12412,IWD,"Ironwood, MI",Michigan
+1243602,12436,IYK,"Inyokern, CA",California
+1243603,12436,IYK,"Inyokern, CA",California
+1244102,12441,JAC,"Jackson, WY",Wyoming
+1244807,12448,JAN,"Jackson/Vicksburg, MS",Mississippi
+1245102,12451,JAX,"Jacksonville, FL",Florida
+1245103,12451,JAX,"Jacksonville, FL",Florida
+1245502,12455,JBR,"Jonesboro, AR",Arkansas
+1245503,12455,JBR,"Jonesboro, AR",Arkansas
+1246002,12460,JCI,"Olathe, KS",Kansas
+1247805,12478,JFK,"New York, NY",New York
+1247905,12479,JFN,"Jefferson, OH",Ohio
+1248401,12484,JGG,"Williamsburg, VA",Virginia
+1248402,12484,JGG,"Williamsburg, VA",Virginia
+1249202,12492,JHM,"Kapalua, HI",Hawaii
+1249402,12494,JHW,"Jamestown, NY",New York
+1250904,12509,JLA,"Cooper Lodge, AK",Alaska
+1251103,12511,JLN,"Joplin, MO",Missouri
+1251104,12511,JLN,"Joplin, MO",Missouri
+1251902,12519,JMS,"Jamestown, ND",North Dakota
+1252306,12523,JNU,"Juneau, AK",Alaska
+1254404,12544,USA,"Concord, NC",North Carolina
+1254501,12545,JRA,"New York, NY",New York
+1254602,12546,JRB,"New York, NY",New York
+1254902,12549,JRF,"Kapolei, HI",Hawaii
+1255303,12553,JRV,"Ceiba, PR",Puerto Rico
+1255905,12559,JST,"Johnstown, PA",Pennsylvania
+1255906,12559,JST,"Johnstown, PA",Pennsylvania
+1257102,12571,JVL,"Beloit/Janesville, WI",Wisconsin
+1257404,12574,TN8,"Nashville, TN",Tennessee
+1258301,12583,JZE,"Trading Bay, AK",Alaska
+1258702,12587,JZI,"Portland, TN",Tennessee
+1258703,12587,JZI,"Portland, TN",Tennessee
+1259105,12591,JZM,"Hog River, AK",Alaska
+1259504,12595,JZQ,"Brooksville, FL",Florida
+1259505,12595,JZQ,"Brooksville, FL",Florida
+1259802,12598,JZT,"Arlington, TX",Texas
+1259902,12599,JZU,"Bennington, VT",Vermont
+1259903,12599,JZU,"Bennington, VT",Vermont
+1261001,12610,KAE,"Kake, AK",Alaska
+1261501,12615,KAL,"Kaltag, AK",Alaska
+1262105,12621,KBC,"Birch Creek, AK",Alaska
+1263301,12633,KCC,"Coffman Cove, AK",Alaska
+1263504,12635,KCG,"Chignik Bay, AK",Alaska
+1263804,12638,KCL,"Chignik Lagoon, AK",Alaska
+1264105,12641,KCQ,"Chignik, AK",Alaska
+1264902,12649,KEB,"Nanwalek, AK",Alaska
+1265201,12652,KEH,"Kenmore, WA",Washington
+1265305,12653,KEK,"Ekwok, AK",Alaska
+1266108,12661,OCA,"Key Largo, FL",Florida
+1266306,12663,KFP,"False Pass, AK",Alaska
+1267105,12671,KGK,"Koliganek, AK",Alaska
+1267605,12676,KGX,"Grayling, AK",Alaska
+1270402,12704,KKA,"Koyuk, AK",Alaska
+1270501,12705,KKB,"Kitoi Bay, AK",Alaska
+1270804,12708,KKH,"Kongiganak, AK",Alaska
+1270907,12709,KKI,"Akiachak, AK",Alaska
+1271201,12712,KKL,"Karluk Lake, AK",Alaska
+1271905,12719,KLG,"Kalskag, AK",Alaska
+1272005,12720,KLL,"Levelock, AK",Alaska
+1272102,12721,KLN,"Larsen Bay, AK",Alaska
+1272502,12725,KLS,"Kelso, WA",Washington
+1272801,12728,KLW,"Klawock, AK",Alaska
+1273701,12737,KMO,"Manokotak, AK",Alaska
+1274301,12743,KMY,"Moser Bay, AK",Alaska
+1274505,12745,KNB,"Kanab, UT",Utah
+1274801,12748,KNK,"Kokhanok, AK",Alaska
+1275502,12755,KNW,"New Stuyahok, AK",Alaska
+1275804,12758,KOA,"Kona, HI",Hawaii
+1275805,12758,KOA,"Kona, HI",Hawaii
+1276902,12769,KOT,"Kotlik, AK",Alaska
+1277101,12771,KOY,"Olga Bay, AK",Alaska
+1277202,12772,KOZ,"Ouzinkie, AK",Alaska
+1277301,12773,KPB,"Point Baker, AK",Alaska
+1277402,12774,KPC,"Port Clarence, AK",Alaska
+1277701,12777,KPK,"Parks, AK",Alaska
+1277906,12779,KPN,"Kipnuk, AK",Alaska
+1278201,12782,KPR,"Port Williams, AK",Alaska
+1278403,12784,KPV,"Perryville, AK",Alaska
+1278501,12785,KPY,"Port Bailey, AK",Alaska
+1278601,12786,KQA,"Akutan, AK",Alaska
+1280702,12807,KSM,"St. Mary's, AK",Alaska
+1281501,12815,KTB,"Thorne Bay, AK",Alaska
+1281902,12819,KTN,"Ketchikan, AK",Alaska
+1282203,12822,KTS,"Brevig Mission, AK",Alaska
+1283102,12831,KUK,"Kasigluk, AK",Alaska
+1284103,12841,KVC,"King Cove, AK",Alaska
+1284402,12844,KVL,"Kivalina, AK",Alaska
+1284701,12847,KWF,"Waterfall, AK",Alaska
+1285105,12851,KWK,"Kwigillingok, AK",Alaska
+1285302,12853,KWN,"Quinhagak, AK",Alaska
+1285401,12854,KWP,"West Point, AK",Alaska
+1285502,12855,KWT,"Kwethluk, AK",Alaska
+1285701,12857,KXA,"Kasaan, AK",Alaska
+1286602,12866,KYK,"Karluk, AK",Alaska
+1286802,12868,KYU,"Koyukuk, AK",Alaska
+1286901,12869,KZB,"Zachar Bay, AK",Alaska
+1287303,12873,LAA,"Lamar, CO",Colorado
+1287803,12878,LAF,"Lafayette, IN",Indiana
+1288204,12882,LAL,"Lakeland, FL",Florida
+1288403,12884,LAN,"Lansing, MI",Michigan
+1288802,12888,LAR,"Laramie, WY",Wyoming
+1288803,12888,LAR,"Laramie, WY",Wyoming
+1288904,12889,LAS,"Las Vegas, NV",Nevada
+1289102,12891,LAW,"Lawton/Fort Sill, OK",Oklahoma
+1289103,12891,LAW,"Lawton/Fort Sill, OK",Oklahoma
+1289208,12892,LAX,"Los Angeles, CA",California
+1289209,12892,LAX,"Los Angeles, CA",California
+1289607,12896,LBB,"Lubbock, TX",Texas
+1289608,12896,LBB,"Lubbock, TX",Texas
+1289806,12898,LBE,"Latrobe, PA",Pennsylvania
+1289902,12899,LBF,"North Platte, NE",Nebraska
+1290205,12902,LBL,"Liberal, KS",Kansas
+1290206,12902,LBL,"Liberal, KS",Kansas
+1291503,12915,LCH,"Lake Charles, LA",Louisiana
+1291602,12916,LCI,"Laconia, NH",New Hampshire
+1291703,12917,LCK,"Columbus, OH",Ohio
+1292506,12925,LDJ,"Linden, NJ",New Jersey
+1292703,12927,LDM,"Ludington, MI",Michigan
+1293202,12932,LEB,"Lebanon-Hanover, NH",New Hampshire
+1293402,12934,LEE,"Leesburg, FL",Florida
+1294402,12944,LEW,"Lewiston/Auburn, ME",Maine
+1294503,12945,LEX,"Lexington, KY",Kentucky
+1294702,12947,LFI,"Newport News/Hampton, VA",Virginia
+1295106,12951,LFT,"Lafayette, LA",Louisiana
+1295107,12951,LFT,"Lafayette, LA",Louisiana
+1295304,12953,LGA,"New York, NY",New York
+1295407,12954,LGB,"Long Beach, CA",California
+1295503,12955,LGC,"LaGrange, GA",Georgia
+1296503,12965,LGU,"Logan, UT",Utah
+1298202,12982,LIH,"Lihue, HI",Hawaii
+1298203,12982,LIH,"Lihue, HI",Hawaii
+1299206,12992,LIT,"Little Rock, AR",Arkansas
+1299301,12993,LIV,"Livengood, AK",Alaska
+1300201,13002,LKE,"Seattle, WA",Washington
+1300305,13003,LKK,"Kulik Lake, AK",Alaska
+1300802,13008,LKP,"Lake Placid, NY",New York
+1301502,13015,LLY,"Mount Holly, NJ",New Jersey
+1301604,13016,LMA,"Lake Minchumina, AK",Alaska
+1302406,13024,LMT,"Klamath Falls, OR",Oregon
+1302802,13028,LNI,"Lonely, AK",Alaska
+1302902,13029,LNK,"Lincoln, NE",Nebraska
+1302903,13029,LNK,"Lincoln, NE",Nebraska
+1303202,13032,LNS,"Lancaster, PA",Pennsylvania
+1303402,13034,LNY,"Lanai, HI",Hawaii
+1304602,13046,LOZ,"London/Corbin, KY",Kentucky
+1304902,13049,LPC,"Lompoc, CA",California
+1305502,13055,LPS,"Lopez Island, WA",Washington
+1305701,13057,LPW,"Little Port Walter, AK",Alaska
+1306106,13061,LRD,"Laredo, TX",Texas
+1306305,13063,LRF,"Jacksonville, AR",Arkansas
+1306306,13063,LRF,"Jacksonville, AR",Arkansas
+1307202,13072,LRU,"Las Cruces, NM",New Mexico
+1307203,13072,LRU,"Las Cruces, NM",New Mexico
+1307605,13076,LSE,"La Crosse, WI",Wisconsin
+1307606,13076,LSE,"La Crosse, WI",Wisconsin
+1307705,13077,LSF,"Columbus, GA",Georgia
+1308302,13083,LSR,"Lost River, AK",Alaska
+1308702,13087,LSV,"Las Vegas, NV",Nevada
+1310502,13105,LUK,"Cincinnati, OH",Ohio
+1310503,13105,LUK,"Cincinnati, OH",Ohio
+1310602,13106,LUL,"Laurel, MS",Mississippi
+1310902,13109,LUP,"Kalaupapa, HI",Hawaii
+1311102,13111,LUR,"Cape Lisburne, AK",Alaska
+1311502,13115,LVD,"Lime Village, AK",Alaska
+1311702,13117,LVK,"Livermore, CA",California
+1311703,13117,LVK,"Livermore, CA",California
+1312001,13120,LVS,"Las Vegas, NM",New Mexico
+1312102,13121,LWB,"Lewisburg, WV",West Virginia
+1312203,13122,LWC,"Lawrence, KS",Kansas
+1312506,13125,LWM,"Lawrence, MA",Massachusetts
+1312702,13127,LWS,"Lewiston, ID",Idaho
+1312703,13127,LWS,"Lewiston, ID",Idaho
+1313903,13139,LYH,"Lynchburg, VA",Virginia
+1314404,13144,LYU,"Ely, MN",Minnesota
+1315102,13151,LZU,"Lawrenceville, GA",Georgia
+1315201,13152,MA1,"Edgartown, MA",Massachusetts
+1315706,13157,MAE,"Madera, CA",California
+1315805,13158,MAF,"Midland/Odessa, TX",Texas
+1317603,13176,MAZ,"Mayaguez, PR",Puerto Rico
+1318202,13182,MBL,"Manistee/Ludington, MI",Michigan
+1318403,13184,MBS,"Saginaw/Bay City/Midland, MI",Michigan
+1319203,13192,MCC,"Sacramento, CA",California
+1319402,13194,MCE,"Merced, CA",California
+1319403,13194,MCE,"Merced, CA",California
+1319502,13195,MCF,"Tampa, FL",Florida
+1319603,13196,MCG,"McGrath, AK",Alaska
+1319801,13198,MCI,"Kansas City, MO",Missouri
+1319802,13198,MCI,"Kansas City, MO",Missouri
+1320002,13200,MCK,"McCook, NE",Nebraska
+1320003,13200,MCK,"McCook, NE",Nebraska
+1320302,13203,MCN,"Macon, GA",Georgia
+1320402,13204,MCO,"Orlando, FL",Florida
+1320403,13204,MCO,"Orlando, FL",Florida
+1321105,13211,MCW,"Mason City, IA",Iowa
+1321705,13217,MDD,"Midland/Odessa, TX",Texas
+1322102,13221,MDH,"Carbondale, IL",Illinois
+1322602,13226,MDO,"Middleton Island, AK",Alaska
+1323002,13230,MDT,"Harrisburg, PA",Pennsylvania
+1323202,13232,MDW,"Chicago, IL",Illinois
+1323602,13236,ME1,"Rangeley, ME",Maine
+1324102,13241,MEI,"Meridian, MS",Mississippi
+1324103,13241,MEI,"Meridian, MS",Mississippi
+1324201,13242,MEJ,"Meadville, PA",Pennsylvania
+1324402,13244,MEM,"Memphis, TN",Tennessee
+1324403,13244,MEM,"Memphis, TN",Tennessee
+1324601,13246,MEO,"Manteo, NC",North Carolina
+1324901,13249,MER,"Atwater, CA",California
+1325105,13251,MEV,"Minden, NV",Nevada
+1325502,13255,MFD,"Mansfield, OH",Ohio
+1325602,13256,MFE,"Mission/McAllen/Edinburg, TX",Texas
+1325603,13256,MFE,"Mission/McAllen/Edinburg, TX",Texas
+1325902,13259,MFH,"Mesquite, NV",Nevada
+1326404,13264,MFR,"Medford, OR",Oregon
+1327305,13273,MGE,"Marietta, GA",Georgia
+1327702,13277,MGM,"Montgomery, AL",Alabama
+1327703,13277,MGM,"Montgomery, AL",Alabama
+1328002,13280,MGR,"Moultrie/Thomasville, GA",Georgia
+1328206,13282,MGW,"Morgantown, WV",West Virginia
+1328207,13282,MGW,"Morgantown, WV",West Virginia
+1328702,13287,MHE,"Mitchell, SD",South Dakota
+1329003,13290,MHK,"Manhattan/Ft. Riley, KS",Kansas
+1329004,13290,MHK,"Manhattan/Ft. Riley, KS",Kansas
+1329204,13292,MHM,"Minchumina, AK",Alaska
+1329502,13295,MHR,"Sacramento, CA",California
+1329503,13295,MHR,"Sacramento, CA",California
+1329605,13296,MHT,"Manchester, NH",New Hampshire
+1329707,13297,MHV,"Mojave, CA",California
+1330105,13301,MI2,"Holland, MI",Michigan
+1330303,13303,MIA,"Miami, FL",Florida
+1330304,13303,MIA,"Miami, FL",Florida
+1330402,13304,MIB,"Minot, ND",North Dakota
+1330703,13307,MIE,"Muncie/Anderson/Newcastle, IN",Indiana
+1331405,13314,MIO,"Miami, OK",Oklahoma
+1332102,13321,MIV,"Millville, NJ",New Jersey
+1333806,13338,MJX,"Toms River, NJ",New Jersey
+1334102,13341,MKC,"Kansas City, MO",Missouri
+1334103,13341,MKC,"Kansas City, MO",Missouri
+1334207,13342,MKE,"Milwaukee, WI",Wisconsin
+1334403,13344,MKG,"Muskegon, MI",Michigan
+1334702,13347,MKK,"Hoolehua, HI",Hawaii
+1334802,13348,MKL,"Jackson, TN",Tennessee
+1334803,13348,MKL,"Jackson, TN",Tennessee
+1336004,13360,MLB,"Melbourne, FL",Florida
+1336005,13360,MLB,"Melbourne, FL",Florida
+1336102,13361,MLC,"McAlester, OK",Oklahoma
+1336706,13367,MLI,"Moline, IL",Illinois
+1336707,13367,MLI,"Moline, IL",Illinois
+1336708,13367,MLI,"Moline, IL",Illinois
+1336901,13369,MLL,"Marshall, AK",Alaska
+1337601,13376,MLT,"Millinocket, ME",Maine
+1337703,13377,MLU,"Monroe, LA",Louisiana
+1337704,13377,MLU,"Monroe, LA",Louisiana
+1338105,13381,MLY,"Manley Hot Springs, AK",Alaska
+1338801,13388,MMH,"Mammoth Lakes, CA",California
+1339802,13398,MMU,"Morristown, NJ",New Jersey
+1341503,13415,MNT,"Minto, AK",Alaska
+1341805,13418,MNZ,"Manassas, VA",Virginia
+1341902,13419,MO1,"Mosby, MO",Missouri
+1342202,13422,MOB,"Mobile, AL",Alabama
+1342402,13424,MOD,"Modesto, CA",California
+1343302,13433,MOT,"Minot, ND",North Dakota
+1343405,13434,MOU,"Mountain Village, AK",Alaska
+1343901,13439,MPB,"Miami, FL",Florida
+1344603,13446,MPO,"Mt. Pocono, PA",Pennsylvania
+1345002,13450,MPV,"Montpelier/Barre, VT",Vermont
+1345305,13453,MQJ,"Indianapolis, IN",Indiana
+1345903,13459,MQT,"Marquette, MI",Michigan
+1345904,13459,MQT,"Marquette, MI",Michigan
+1346101,13461,MQY,"Smyrna, TN",Tennessee
+1346305,13463,MRB,"Martinsburg, WV",West Virginia
+1346403,13464,MRC,"Columbia, TN",Tennessee
+1346706,13467,MRI,"Anchorage, AK",Alaska
+1346903,13469,MRK,"Marco Island, FL",Florida
+1347001,13470,MRN,"Morganton, NC",North Carolina
+1347605,13476,MRY,"Monterey, CA",California
+1347606,13476,MRY,"Monterey, CA",California
+1348401,13484,MSL,"Muscle Shoals, AL",Alabama
+1348502,13485,MSN,"Madison, WI",Wisconsin
+1348603,13486,MSO,"Missoula, MT",Montana
+1348604,13486,MSO,"Missoula, MT",Montana
+1348702,13487,MSP,"Minneapolis, MN",Minnesota
+1349007,13490,MSS,"Massena, NY",New York
+1349301,13493,MSV,"Monticello, NY",New York
+1349505,13495,MSY,"New Orleans, LA",Louisiana
+1349506,13495,MSY,"New Orleans, LA",Louisiana
+1349805,13498,MTC,"Mt. Clemens, MI",Michigan
+1350104,13501,MTH,"Marathon, FL",Florida
+1350202,13502,MTJ,"Montrose/Delta, CO",Colorado
+1350203,13502,MTJ,"Montrose/Delta, CO",Colorado
+1350401,13504,MTM,"Metlakatla, AK",Alaska
+1350501,13505,MTN,"Baltimore, MD",Maryland
+1350605,13506,MTO,"Mattoon/Charleston, IL",Illinois
+1350701,13507,MTP,"Montauk Point, NY",New York
+1351302,13513,MTX,"Fairbanks, AK",Alaska
+1352001,13520,MUE,"Kamuela, HI",Hawaii
+1352502,13525,MUO,"Mountain Home, ID",Idaho
+1353505,13535,MVL,"Morrisville, VT",Vermont
+1353702,13537,MVN,"Mount Vernon, IL",Illinois
+1354005,13540,MVW,"Burlington/Mount Vernon, WA",Washington
+1354102,13541,MVY,"Martha's Vineyard, MA",Massachusetts
+1354103,13541,MVY,"Martha's Vineyard, MA",Massachusetts
+1354305,13543,MWA,"Marion/Herrin, IL",Illinois
+1354604,13546,MWH,"Moses Lake, WA",Washington
+1354704,13547,MWL,"Mineral Wells, TX",Texas
+1354903,13549,MWO,"Middletown, OH",Ohio
+1356405,13564,MXY,"McCarthy, AK",Alaska
+1357004,13570,MYF,"San Diego, CA",California
+1357405,13574,MYK,"May Creek, AK",Alaska
+1357502,13575,MYL,"McCall, ID",Idaho
+1357702,13577,MYR,"Myrtle Beach, SC",South Carolina
+1357905,13579,MYU,"Mekoryuk, AK",Alaska
+1358002,13580,MYV,"Marysville, CA",California
+1358702,13587,MZJ,"Marana, AZ",Arizona
+1359504,13595,MZZ,"Marion, IN",Indiana
+1359602,13596,N47,"Pottstown, PA",Pennsylvania
+1359907,13599,NAD,"North Adams, MA",Massachusetts
+1361202,13612,NBG,"New Orleans, LA",Louisiana
+1362202,13622,NC4,"Currituck, NC",North Carolina
+1362904,13629,NCN,"Chenega, AK",Alaska
+1363001,13630,NCO,"North Kingstown, RI",Rhode Island
+1365502,13655,NEW,"New Orleans, LA",Louisiana
+1365503,13655,NEW,"New Orleans, LA",Louisiana
+1365602,13656,NFL,"Fallon, NV",Nevada
+1366201,13662,NGF,"Kaneohe, HI",Hawaii
+1366705,13667,NGU,"Norfolk, VA",Virginia
+1367105,13671,NHK,"Patuxent River, MD",Maryland
+1367405,13674,NHZ,"Brunswick, ME",Maine
+1367602,13676,NIB,"Nikolai, AK",Alaska
+1368102,13681,NIN,"Ninilchik, AK",Alaska
+1368207,13682,NIP,"Jacksonville, FL",Florida
+1368208,13682,NIP,"Jacksonville, FL",Florida
+1368501,13685,NJ1,"Berlin, NJ",New Jersey
+1368502,13685,NJ1,"Berlin, NJ",New Jersey
+1368605,13686,NJ2,"West Creek, NJ",New Jersey
+1368903,13689,NJK,"El Centro, CA",California
+1369301,13693,NKI,"Naukiti, AK",Alaska
+1369705,13697,N1C,"Cherry Point, NC",North Carolina
+1370005,13700,NKX,"San Diego, CA",California
+1370006,13700,NKX,"San Diego, CA",California
+1370402,13704,NLG,"Nelson Lagoon, AK",Alaska
+1371005,13710,NME,"Nightmute, AK",Alaska
+1371404,13714,NNK,"Naknek, AK",Alaska
+1371502,13715,NNL,"Nondalton, AK",Alaska
+1372505,13725,NOT,"Novato, CA",California
+1372802,13728,NPA,"Pensacola, FL",Florida
+1373104,13731,NPT,"Newport, RI",Rhode Island
+1373205,13732,NQA,"Millington, TN",Tennessee
+1373605,13736,NQX,"Key West, FL",Florida
+1375004,13750,1FL,"Titusville, FL",Florida
+1375605,13756,NTD,"Port Hueneme, CA",California
+1375606,13756,NTD,"Port Hueneme, CA",California
+1376302,13763,NTU,"Oceana, VA",Virginia
+1376705,13767,NUI,"Nuiqsut, AK",Alaska
+1376802,13768,NUL,"Nulato, AK",Alaska
+1377002,13770,NUP,"Nunapitchuk, AK",Alaska
+1377103,13771,NUQ,"Mountain View, CA",California
+1377202,13772,NUW,"Whidbey Island, WA",Washington
+1378102,13781,NY1,"Kingston, NY",New York
+1378502,13785,NYL,"Yuma, AZ",Arizona
+1378806,13788,VQQ,"Jacksonville, FL",Florida
+1378807,13788,VQQ,"Jacksonville, FL",Florida
+1379105,13791,NZY,"San Diego, CA",California
+1379204,13792,O85,"Redding, CA",California
+1379502,13795,OAJ,"Jacksonville/Camp Lejeune, NC",North Carolina
+1379609,13796,OAK,"Oakland, CA",California
+1379610,13796,OAK,"Oakland, CA",California
+1379611,13796,OAK,"Oakland, CA",California
+1380602,13806,OBU,"Kobuk, AK",Alaska
+1380801,13808,OCE,"Ocean City, MD",Maryland
+1380903,13809,OCF,"Ocala, FL",Florida
+1381405,13814,OCW,"Washington, NC",North Carolina
+1382102,13821,ODW,"Oak Harbor, WA",Washington
+1382103,13821,ODW,"Oak Harbor, WA",Washington
+1382402,13824,OFF,"Omaha, NE",Nebraska
+1382903,13829,OGD,"Ogden, UT",Utah
+1382904,13829,OGD,"Ogden, UT",Utah
+1383002,13830,OGG,"Kahului, HI",Hawaii
+1383003,13830,OGG,"Kahului, HI",Hawaii
+1383205,13832,OGS,"Ogdensburg, NY",New York
+1383502,13835,OH3,"Chillicothe, OH",Ohio
+1384101,13841,OHC,"Northeast Cape, AK",Alaska
+1384501,13845,OIC,"Norwich, NY",New York
+1385103,13851,OKC,"Oklahoma City, OK",Oklahoma
+1385104,13851,OKC,"Oklahoma City, OK",Oklahoma
+1385406,13854,OKK,"Kokomo/Logansport/Peru, IN",Indiana
+1386105,13861,OLE,"Olean, NY",New York
+1386202,13862,OLF,"Wolf Point, MT",Montana
+1386306,13863,OLH,"Old Harbor, AK",Alaska
+1386502,13865,OLM,"Olympia, WA",Washington
+1386802,13868,OLS,"Nogales, AZ",Arizona
+1387102,13871,OMA,"Omaha, NE",Nebraska
+1387103,13871,OMA,"Omaha, NE",Nebraska
+1387306,13873,OME,"Nome, AK",Alaska
+1388402,13884,ONH,"Oneonta, NY",New York
+1388801,13888,ONN,"Onion Bay, AK",Alaska
+1389003,13890,ONP,"Newport, OR",Oregon
+1389101,13891,ONT,"Ontario, CA",California
+1389402,13894,OOK,"Toksook, AK",Alaska
+1389403,13894,OOK,"Toksook, AK",Alaska
+1389806,13898,OPF,"Miami, FL",Florida
+1389807,13898,OPF,"Miami, FL",Florida
+1390201,13902,OQB,"Bible Camp, AK",Alaska
+1390601,13906,OQG,"Tracy Arm, AK",Alaska
+1392401,13924,OQZ,"American Creek, AK",Alaska
+1392502,13925,OR1,"Grants Pass, OR",Oregon
+1392701,13927,OR3,"Florence, OR",Oregon
+1393008,13930,ORD,"Chicago, IL",Illinois
+1393102,13931,ORF,"Norfolk, VA",Virginia
+1393305,13933,ORH,"Worcester, MA",Massachusetts
+1393405,13934,ORI,"Port Lions, AK",Alaska
+1393602,13936,ORL,"Orlando, FL",Florida
+1393603,13936,ORL,"Orlando, FL",Florida
+1393604,13936,ORL,"Orlando, FL",Florida
+1394002,13940,ORT,"Northway, AK",Alaska
+1394202,13942,ORV,"Noorvik, AK",Alaska
+1394702,13947,OSC,"Oscoda, MI",Michigan
+1394902,13949,OSH,"Oshkosh, WI",Wisconsin
+1394903,13949,OSH,"Oshkosh, WI",Wisconsin
+1395803,13958,OSU,"Columbus, OH",Ohio
+1396403,13964,OTH,"North Bend/Coos Bay, OR",Oregon
+1396805,13968,OTS,"Anacortes, WA",Washington
+1397005,13970,OTZ,"Kotzebue, AK",Alaska
+1397006,13970,OTZ,"Kotzebue, AK",Alaska
+1397602,13976,OUN,"Norman, OK",Oklahoma
+1398305,13983,OWB,"Owensboro, KY",Kentucky
+1398306,13983,OWB,"Owensboro, KY",Kentucky
+1398402,13984,OWD,"Norwood, MA",Massachusetts
+1398702,13987,OXC,"Waterbury, CT",Connecticut
+1398802,13988,OXR,"Oxnard/Ventura, CA",California
+1400102,14001,PA2,"Bedford, PA",Pennsylvania
+1400403,14004,PAE,"Everett, WA",Washington
+1400404,14004,PAE,"Everett, WA",Washington
+1400602,14006,PAH,"Paducah, KY",Kentucky
+1400603,14006,PAH,"Paducah, KY",Kentucky
+1400906,14009,PAM,"Panama City, FL",Florida
+1400907,14009,PAM,"Panama City, FL",Florida
+1401105,14011,PAO,"Palo Alto, CA",California
+1401304,14013,PAQ,"Palmer, AK",Alaska
+1402501,14025,PBG,"Plattsburgh, NY",New York
+1402702,14027,PBI,"West Palm Beach/Palm Beach, FL",Florida
+1402801,14028,PBK,"Pack Creek, AK",Alaska
+1403702,14037,PCA,"Portage Creek, AK",Alaska
+1403901,14039,PCD,"Prairie Du Chien, WI",Wisconsin
+1404402,14044,PCT,"Princeton, NJ",New Jersey
+1404602,14046,PDB,"Pedro Bay, AK",Alaska
+1405003,14050,PDK,"Atlanta, GA",Georgia
+1405004,14050,PDK,"Atlanta, GA",Georgia
+1405405,14054,PDT,"Pendleton, OR",Oregon
+1405406,14054,PDT,"Pendleton, OR",Oregon
+1405702,14057,PDX,"Portland, OR",Oregon
+1405703,14057,PDX,"Portland, OR",Oregon
+1406201,14062,PEC,"Pelican, AK",Alaska
+1408102,14081,PGA,"Page, AZ",Arizona
+1408203,14082,PGD,"Punta Gorda, FL",Florida
+1408804,14088,PGM,"Port Graham, AK",Alaska
+1408902,14089,PGO,"Pagosa Springs, CO",Colorado
+1409205,14092,PGV,"Greenville, NC",North Carolina
+1409803,14098,PHF,"Newport News/Williamsburg, VA",Virginia
+1409804,14098,PHF,"Newport News/Williamsburg, VA",Virginia
+1410005,14100,PHL,"Philadelphia, PA",Pennsylvania
+1410006,14100,PHL,"Philadelphia, PA",Pennsylvania
+1410206,14102,PHO,"Point Hope, AK",Alaska
+1410207,14102,PHO,"Point Hope, AK",Alaska
+1410702,14107,PHX,"Phoenix, AZ",Arizona
+1410703,14107,PHX,"Phoenix, AZ",Arizona
+1410803,14108,PIA,"Peoria, IL",Illinois
+1410804,14108,PIA,"Peoria, IL",Illinois
+1410902,14109,PIB,"Hattiesburg/Laurel, MS",Mississippi
+1411206,14112,PIE,"St. Petersburg, FL",Florida
+1411302,14113,PIH,"Pocatello, ID",Idaho
+1411303,14113,PIH,"Pocatello, ID",Idaho
+1411601,14116,PIM,"Pine Mountain, GA",Georgia
+1411902,14119,PIP,"Pilot Point, AK",Alaska
+1412002,14120,PIR,"Pierre, SD",South Dakota
+1412003,14120,PIR,"Pierre, SD",South Dakota
+1412202,14122,PIT,"Pittsburgh, PA",Pennsylvania
+1412502,14125,PIZ,"Point Lay, AK",Alaska
+1413003,14130,PKA,"Napaskiak, AK",Alaska
+1413106,14131,PKB,"Parkersburg, WV",West Virginia
+1415002,14150,PLN,"Pellston, MI",Michigan
+1415003,14150,PLN,"Pellston, MI",Michigan
+1416702,14167,PML,"Port Moller, AK",Alaska
+1418203,14182,PNE,"Philadelphia, PA",Pennsylvania
+1418204,14182,PNE,"Philadelphia, PA",Pennsylvania
+1419306,14193,PNS,"Pensacola, FL",Florida
+1419307,14193,PNS,"Pensacola, FL",Florida
+1419401,14194,PNX,"Sherman-Denison, TX",Texas
+1419706,14197,POB,"Fayetteville, NC",North Carolina
+1419802,14198,POC,"La Verne, CA",California
+1421205,14212,POU,"Poughkeepsie, NY",New York
+1421802,14218,PPC,"Prospect Creek, AK",Alaska
+1422208,14222,PPG,"Pago Pago, TT",U.S. Pacific Trust Territories and Possessions
+1422209,14222,PPG,"Pago Pago, TT",U.S. Pacific Trust Territories and Possessions
+1422305,14223,PPM,"Pompano Beach, FL",Florida
+1422306,14223,PPM,"Pompano Beach, FL",Florida
+1422901,14229,PPV,"Port Protection, AK",Alaska
+1423103,14231,PQI,"Presque Isle/Houlton, ME",Maine
+1423104,14231,PQI,"Presque Isle/Houlton, ME",Maine
+1423404,14234,PQS,"Pilot Station, AK",Alaska
+1423602,14236,PRB,"Paso Robles, CA",California
+1423603,14236,PRB,"Paso Robles, CA",California
+1423706,14237,PRC,"Prescott, AZ",Arizona
+1425203,14252,PSC,"Pasco/Kennewick/Richland, WA",Washington
+1425404,14254,PSE,"Ponce, PR",Puerto Rico
+1425505,14255,PSF,"Pittsfield, MA",Massachusetts
+1425605,14256,PSG,"Petersburg, AK",Alaska
+1425801,14258,PSK,"Dublin, VA",Virginia
+1425902,14259,PSM,"Portsmouth, NH",New Hampshire
+1426204,14262,PSP,"Palm Springs, CA",California
+1426802,14268,PTA,"Port Alsworth, AK",Alaska
+1427001,14270,PTD,"Port Alexander, AK",Alaska
+1427302,14273,PTH,"Port Heiden, AK",Alaska
+1427502,14275,PTK,"Pontiac, MI",Michigan
+1427503,14275,PTK,"Pontiac, MI",Michigan
+1427601,14276,PTL,"Port Armstrong, AK",Alaska
+1428102,14281,PTT,"Pratt, KS",Kansas
+1428205,14282,PTU,"Platinum, AK",Alaska
+1428402,14284,PTW,"Pottstown, PA",Pennsylvania
+1428805,14288,PUB,"Pueblo, CO",Colorado
+1428905,14289,PUC,"Price, UT",Utah
+1429501,14295,PUL,"Poulsbo, WA",Washington
+1430303,14303,PUW,"Pullman, WA",Washington
+1430604,14306,PVC,"Provincetown, MA",Massachusetts
+1430706,14307,PVD,"Providence, RI",Rhode Island
+1431402,14314,PVU,"Provo, UT",Utah
+1431403,14314,PVU,"Provo, UT",Utah
+1431502,14315,PVW,"Plainview, TX",Texas
+1431803,14318,PWA,"Oklahoma City, OK",Oklahoma
+1432004,14320,PWK,"Chicago, IL",Illinois
+1432105,14321,PWM,"Portland, ME",Maine
+1432303,14323,PWT,"Bremerton, WA",Washington
+1433205,14332,PYM,"Plymouth, MA",Massachusetts
+1433206,14332,PYM,"Plymouth, MA",Massachusetts
+1434402,14344,QAJ,"Globe, AZ",Arizona
+1437101,14371,CJR,"Culpeper, VA",Virginia
+1439705,14397,QMA,"Kennesaw, GA",Georgia
+1440006,14400,QMN,"Mansfield, MA",Massachusetts
+1441201,14412,QQB,"Keyes Point, AK",Alaska
+1441701,14417,QQG,"Westminster, MD",Maryland
+1442202,14422,QQL,"Bonners Ferry, ID",Idaho
+1442705,14427,QQQ,"Grass Valley, CA",California
+1443004,14430,QQT,"Peachtree City, GA",Georgia
+1443102,14431,QQU,"Window Rock, AZ",Arizona
+1443505,14435,QQY,"San Marcos, TX",Texas
+1444704,14447,RAC,"Racine, WI",Wisconsin
+1445402,14454,RAL,"Riverside, CA",California
+1445702,14457,RAP,"Rapid City, SD",South Dakota
+1445703,14457,RAP,"Rapid City, SD",South Dakota
+1446504,14465,RBD,"Dallas/Fort Worth, TX",Texas
+1446602,14466,RBF,"Big Bear City, CA",California
+1446705,14467,RBG,"Roseburg, OR",Oregon
+1446801,14468,RBH,"Brooks Lodge, AK",Alaska
+1446905,14469,RBL,"Red Bluff, CA",California
+1447001,14470,RBN,"Fort Jefferson, FL",Florida
+1447402,14474,RBY,"Ruby, AK",Alaska
+1447502,14475,RCA,"Rapid City, SD",South Dakota
+1447701,14477,RCE,"Roche Harbor, WA",Washington
+1448502,14485,RDB,"Red Dog, AK",Alaska
+1448702,14487,RDD,"Redding, CA",California
+1448703,14487,RDD,"Redding, CA",California
+1448704,14487,RDD,"Redding, CA",California
+1448802,14488,RDG,"Reading, PA",Pennsylvania
+1448903,14489,RDM,"Bend/Redmond, OR",Oregon
+1449202,14492,RDU,"Raleigh/Durham, NC",North Carolina
+1449203,14492,RDU,"Raleigh/Durham, NC",North Carolina
+1449302,14493,RDV,"Red Devil, AK",Alaska
+1451202,14512,RFD,"Rockford, IL",Illinois
+1452002,14520,RHI,"Rhinelander, WI",Wisconsin
+1452401,14524,RIC,"Richmond, VA",Virginia
+1452402,14524,RIC,"Richmond, VA",Virginia
+1453006,14530,RIL,"Rifle, CO",Colorado
+1453302,14533,RIV,"Riverside, CA",California
+1453403,14534,RIW,"Riverton/Lander, WY",Wyoming
+1453404,14534,RIW,"Riverton/Lander, WY",Wyoming
+1453903,14539,RKD,"Rockland, ME",Maine
+1454303,14543,RKS,"Rock Springs, WY",Wyoming
+1455101,14551,RLU,"Bornite/Ruby Creek, AK",Alaska
+1455302,14553,RME,"Rome, NY",New York
+1455701,14557,RMN,"Stafford, VA",Virginia
+1455902,14559,RMP,"Rampart, AK",Alaska
+1457002,14570,RNO,"Reno, NV",Nevada
+1457201,14572,RNT,"Renton, WA",Washington
+1457406,14574,ROA,"Roanoke, VA",Virginia
+1457407,14574,ROA,"Roanoke, VA",Virginia
+1457607,14576,ROC,"Rochester, NY",New York
+1457705,14577,ROG,"Rogers, AR",Arkansas
+1458209,14582,ROP,"Rota, TT",U.S. Pacific Trust Territories and Possessions
+1458805,14588,ROW,"Roswell, NM",New Mexico
+1459705,14597,RQE,"Prosser, WA",Washington
+1460101,14601,RQI,"Nixon Fork Mine, AK",Alaska
+1460302,14603,RQK,"China Lake, CA",California
+1461402,14614,RQV,"Salt Lake City, UT",Utah
+1461803,14618,RQZ,"Mary Esther, FL",Florida
+1462702,14627,RSH,"Russian Mission, AK",Alaska
+1462801,14628,RSJ,"Rosario, WA",Washington
+1463003,14630,RSN,"Ruston, LA",Louisiana
+1463303,14633,RST,"Rochester, MN",Minnesota
+1463304,14633,RST,"Rochester, MN",Minnesota
+1463502,14635,RSW,"Fort Myers, FL",Florida
+1464005,14640,RTN,"Raton, NM",New Mexico
+1464805,14648,RUT,"Rutland, VT",Vermont
+1465602,14656,RWI,"Rocky Mount, NC",North Carolina
+1465705,14657,RWL,"Rawlins, WY",Wyoming
+1466001,14660,RYE,"Greeley, CO",Colorado
+1467002,14670,SAA,"Saratoga, WY",Wyoming
+1467203,14672,SAC,"Sacramento, CA",California
+1467302,14673,SAD,"Safford, AZ",Arizona
+1467303,14673,SAD,"Safford, AZ",Arizona
+1467402,14674,SAF,"Santa Fe, NM",New Mexico
+1467403,14674,SAF,"Santa Fe, NM",New Mexico
+1467903,14679,SAN,"San Diego, CA",California
+1468305,14683,SAT,"San Antonio, TX",Texas
+1468306,14683,SAT,"San Antonio, TX",Texas
+1468502,14685,SAV,"Savannah, GA",Georgia
+1468503,14685,SAV,"Savannah, GA",Georgia
+1468902,14689,SBA,"Santa Barbara, CA",California
+1468903,14689,SBA,"Santa Barbara, CA",California
+1469103,14691,SBD,"San Bernardino, CA",California
+1469502,14695,SBM,"Sheboygan, WI",Wisconsin
+1469503,14695,SBM,"Sheboygan, WI",Wisconsin
+1469608,14696,SBN,"South Bend, IN",Indiana
+1469802,14698,SBP,"San Luis Obispo, CA",California
+1469803,14698,SBP,"San Luis Obispo, CA",California
+1470405,14704,SBY,"Salisbury, MD",Maryland
+1470406,14704,SBY,"Salisbury, MD",Maryland
+1470604,14706,SC1,"Beaufort, SC",South Carolina
+1470904,14709,SCC,"Deadhorse, AK",Alaska
+1471105,14711,SCE,"State College, PA",Pennsylvania
+1471106,14711,SCE,"State College, PA",Pennsylvania
+1471201,14712,SCF,"Phoenix, AZ",Arizona
+1471303,14713,SCH,"Schenectady, NY",New York
+1471304,14713,SCH,"Schenectady, NY",New York
+1471604,14716,SCK,"Stockton, CA",California
+1471605,14716,SCK,"Stockton, CA",California
+1471802,14718,SCM,"Scammon Bay, AK",Alaska
+1473004,14730,SDF,"Louisville, KY",Kentucky
+1473604,14736,SDM,"San Diego, CA",California
+1473605,14736,SDM,"San Diego, CA",California
+1473802,14738,SDP,"Sandpoint, AK",Alaska
+1474402,14744,SDX,"Sedona, AZ",Arizona
+1474505,14745,SDY,"Sidney, MT",Montana
+1474506,14745,SDY,"Sidney, MT",Montana
+1474703,14747,SEA,"Seattle, WA",Washington
+1474902,14749,SEE,"San Diego, CA",California
+1475002,14750,SEF,"Sebring, FL",Florida
+1475003,14750,SEF,"Sebring, FL",Florida
+1475102,14751,SEG,"Selinsgrove, PA",Pennsylvania
+1475302,14753,SEM,"Selma, AL",Alabama
+1476107,14761,SFB,"Sanford, FL",Florida
+1476108,14761,SFB,"Sanford, FL",Florida
+1476403,14764,SFF,"Spokane, WA",Washington
+1476905,14769,SFM,"Sanford, ME",Maine
+1477104,14771,SFO,"San Francisco, CA",California
+1478302,14783,SGF,"Springfield, MO",Missouri
+1478502,14785,SGH,"Springfield, OH",Ohio
+1479201,14792,SGR,"Sugar Land, TX",Texas
+1479405,14794,SGU,"St. George, UT",Utah
+1479703,14797,SGY,"Skagway, AK",Alaska
+1480202,14802,SHD,"Staunton, VA",Virginia
+1480402,14804,SHG,"Shungnak, AK",Alaska
+1480502,14805,SHH,"Shishmaref, AK",Alaska
+1481002,14810,SHN,"Shelton, WA",Washington
+1481202,14812,SHR,"Sheridan, WY",Wyoming
+1481203,14812,SHR,"Sheridan, WY",Wyoming
+1481403,14814,SHV,"Shreveport, LA",Louisiana
+1481404,14814,SHV,"Shreveport, LA",Louisiana
+1481602,14816,SHX,"Shageluk, AK",Alaska
+1481902,14819,SIG,"San Juan, PR",Puerto Rico
+1482202,14822,SIK,"Sikeston, MO",Missouri
+1482805,14828,SIT,"Sitka, AK",Alaska
+1483001,14830,SIY,"Montague, CA",California
+1483106,14831,SJC,"San Jose, CA",California
+1484202,14842,SJT,"San Angelo, TX",Texas
+1484306,14843,SJU,"San Juan, PR",Puerto Rico
+1484802,14848,SKA,"Spokane, WA",Washington
+1485305,14853,SKF,"San Antonio, TX",Texas
+1485501,14855,SKJ,"Sitkinak, AK",Alaska
+1485602,14856,SKK,"Shaktoolik, AK",Alaska
+1486305,14863,SKW,"Skwentna, AK",Alaska
+1486501,14865,SKY,"Sandusky, OH",Ohio
+1486903,14869,SLC,"Salt Lake City, UT",Utah
+1487102,14871,SLE,"Salem, OR",Oregon
+1487103,14871,SLE,"Salem, OR",Oregon
+1487502,14875,SLK,"Saranac Lake/Lake Placid, NY",New York
+1487503,14875,SLK,"Saranac Lake/Lake Placid, NY",New York
+1487706,14877,SLN,"Salina, KS",Kansas
+1487707,14877,SLN,"Salina, KS",Kansas
+1488002,14880,SLQ,"Sleetmute, AK",Alaska
+1489202,14892,SME,"Somerset, KY",Kentucky
+1489302,14893,SMF,"Sacramento, CA",California
+1489502,14895,SMK,"St. Michael, AK",Alaska
+1489705,14897,SMN,"Salmon, ID",Idaho
+1489802,14898,SMO,"Santa Monica, CA",California
+1489904,14899,NJ3,"Somerville, NJ",New Jersey
+1490505,14905,SMX,"Santa Maria, CA",California
+1490506,14905,SMX,"Santa Maria, CA",California
+1490803,14908,SNA,"Santa Ana, CA",California
+1490804,14908,SNA,"Santa Ana, CA",California
+1491902,14919,SNP,"St. Paul, AK",Alaska
+1492203,14922,SNS,"Salinas/Monterey, CA",California
+1492702,14927,SNY,"Sidney, NE",Nebraska
+1493805,14938,SOP,"Pinehurst/Southern Pines, NC",North Carolina
+1494205,14942,SOV,"Seldovia, AK",Alaska
+1494303,14943,SOW,"Show Low, AZ",Arizona
+1494304,14943,SOW,"Show Low, AZ",Arizona
+1494502,14945,SPB,"Charlotte Amalie, VI",U.S. Virgin Islands
+1495002,14950,SPG,"Tampa, FL",Florida
+1495203,14952,SPI,"Springfield, IL",Illinois
+1495204,14952,SPI,"Springfield, IL",Illinois
+1495503,14955,SPN,"Saipan, TT",U.S. Pacific Trust Territories and Possessions
+1496002,14960,SPS,"Wichita Falls, TX",Texas
+1496202,14962,SPW,"Spencer, IA",Iowa
+1496503,14965,SQA,"Santa Ynez, CA",California
+1496504,14965,SQA,"Santa Ynez, CA",California
+1496702,14967,SQL,"San Carlos, CA",California
+1497207,14972,SQV,"Sequim, WA",Washington
+1497502,14975,SRC,"Searcy, AR",Arkansas
+1498603,14986,SRQ,"Sarasota/Bradenton, FL",Florida
+1498702,14987,SRV,"Stony River, AK",Alaska
+1499202,14992,SSB,"Christiansted, VI",U.S. Virgin Islands
+1499303,14993,SSC,"Sumter, SC",South Carolina
+1499608,14996,SSI,"Brunswick, GA",Georgia
+1500803,15008,STC,"St. Cloud, MN",Minnesota
+1500804,15008,STC,"St. Cloud, MN",Minnesota
+1501003,15010,STE,"Stevens Point, WI",Wisconsin
+1501201,15012,STG,"St. George Island, AK",Alaska
+1501606,15016,STL,"St. Louis, MO",Missouri
+1502002,15020,STP,"Minneapolis/St. Paul, MN",Minnesota
+1502305,15023,STS,"Santa Rosa, CA",California
+1502306,15023,STS,"Santa Rosa, CA",California
+1502403,15024,STT,"Charlotte Amalie, VI",U.S. Virgin Islands
+1502704,15027,STX,"Christiansted, VI",U.S. Virgin Islands
+1502705,15027,STX,"Christiansted, VI",U.S. Virgin Islands
+1503002,15030,SUA,"Stuart, FL",Florida
+1504102,15041,SUN,"Sun Valley/Hailey/Ketchum, ID",Idaho
+1504202,15042,SUO,"Sunriver, OR",Oregon
+1504302,15043,SUS,"St. Louis, MO",Missouri
+1504303,15043,SUS,"St. Louis, MO",Missouri
+1504505,15045,SUU,"Fairfield, CA",California
+1504805,15048,SUX,"Sioux City, IA",Iowa
+1504902,15049,SVA,"Savoonga, AK",Alaska
+1505102,15051,SVC,"Silver City/Hurley, NM",New Mexico
+1505402,15054,SVH,"Statesville, NC",North Carolina
+1505702,15057,SVN,"Savannah, GA",Georgia
+1506102,15061,SVS,"Stevens Village, AK",Alaska
+1506302,15063,SVW,"Sparrevohn, AK",Alaska
+1506906,15069,SWD,"Seward, AK",Alaska
+1507003,15070,SWF,"Newburgh/Poughkeepsie, NY",New York
+1507402,15074,SWO,"Stillwater, OK",Oklahoma
+1507403,15074,SWO,"Stillwater, OK",Oklahoma
+1507804,15078,SWW,"Sweetwater, TX",Texas
+1508505,15085,SXP,"Sheldon Point, AK",Alaska
+1508605,15086,SXQ,"Soldotna, AK",Alaska
+1508902,15089,SXY,"Sidney, NY",New York
+1509002,15090,SYA,"Shemya, AK",Alaska
+1509101,15091,SYB,"Seal Bay, AK",Alaska
+1509302,15093,SYI,"Shelbyville/Tullahoma, TN",Tennessee
+1509602,15096,SYR,"Syracuse, NY",New York
+1510801,15108,SZL,"Knob Noster, MO",Missouri
+1512405,15124,TAL,"Tanana, AK",Alaska
+1513802,15138,TBN,"Fort Leonard Wood, MO",Missouri
+1514102,15141,TBR,"Statesboro, GA",Georgia
+1515303,15153,TCL,"Tuscaloosa, AL",Alabama
+1515304,15153,TCL,"Tuscaloosa, AL",Alabama
+1515402,15154,TCM,"Tacoma, WA",Washington
+1515905,15159,TCS,"Truth Or Consequences, NM",New Mexico
+1516006,15160,TCT,"Takotna, AK",Alaska
+1516303,15163,TDF,"Roxboro, NC",North Carolina
+1516501,15165,TDZ,"Toledo, OH",Ohio
+1516702,15167,TEB,"Teterboro, NJ",New Jersey
+1516703,15167,TEB,"Teterboro, NJ",New Jersey
+1517005,15170,TEH,"Tetlin, AK",Alaska
+1517102,15171,TEK,"Tatitlek, AK",Alaska
+1517702,15177,TEX,"Telluride, CO",Colorado
+1519506,15195,THA,"Tullahoma, TN",Tennessee
+1520302,15203,THV,"York, PA",Pennsylvania
+1521102,15211,TIK,"Oklahoma City, OK",Oklahoma
+1521103,15211,TIK,"Oklahoma City, OK",Oklahoma
+1521503,15215,TIQ,"Tinian, TT",U.S. Pacific Trust Territories and Possessions
+1521504,15215,TIQ,"Tinian, TT",U.S. Pacific Trust Territories and Possessions
+1522002,15220,TIW,"Tacoma, WA",Washington
+1522102,15221,TIX,"Titusville, FL",Florida
+1522805,15228,TKA,"Talkeetna, AK",Alaska
+1523101,15231,TKE,"Tenakee, AK",Alaska
+1523201,15232,TKF,"Truckee, CA",California
+1523202,15232,TKF,"Truckee, CA",California
+1523501,15235,TKI,"Tokeen, AK",Alaska
+1523602,15236,TKJ,"Tok, AK",Alaska
+1524502,15245,TLA,"Teller, AK",Alaska
+1524906,15249,TLH,"Tallahassee, FL",Florida
+1525006,15250,TLJ,"Tatalina, AK",Alaska
+1525502,15255,TLR,"Tulare, CA",California
+1525706,15257,TLT,"Tuluksak, AK",Alaska
+1526006,15260,TMB,"Miami, FL",Florida
+1526007,15260,TMB,"Miami, FL",Florida
+1527502,15275,TN6,"Dyersburg, TN",Tennessee
+1527802,15278,TNC,"Tin City, AK",Alaska
+1528205,15282,TNK,"Tununak, AK",Alaska
+1528602,15286,TNT,"Miami, FL",Florida
+1528603,15286,TNT,"Miami, FL",Florida
+1528902,15289,TOA,"Torrance, CA",California
+1529305,15293,TOG,"Togiak, AK",Alaska
+1529503,15295,TOL,"Toledo, OH",Ohio
+1529504,15295,TOL,"Toledo, OH",Ohio
+1529901,15299,TOR,"Torrington, WY",Wyoming
+1530402,15304,TPA,"Tampa, FL",Florida
+1530705,15307,TPF,"Tampa, FL",Florida
+1532305,15323,TRI,"Bristol/Johnson City/Kingsport, TN",Tennessee
+1532502,15325,TRM,"Thermal, CA",California
+1532503,15325,TRM,"Thermal, CA",California
+1533905,15339,TSG,"Tanacross, AK",Alaska
+1534205,15342,TSM,"Taos, NM",New Mexico
+1534206,15342,TSM,"Taos, NM",New Mexico
+1534402,15344,TSP,"Tehachapi, CA",California
+1534602,15346,TSS,"New York, NY",New York
+1535102,15351,TTD,"Troutdale, OR",Oregon
+1535602,15356,TTN,"Trenton, NJ",New Jersey
+1537002,15370,TUL,"Tulsa, OK",Oklahoma
+1537003,15370,TUL,"Tulsa, OK",Oklahoma
+1537405,15374,TUP,"Tupelo, MS",Mississippi
+1537604,15376,TUS,"Tucson, AZ",Arizona
+1537605,15376,TUS,"Tucson, AZ",Arizona
+1538005,15380,TVC,"Traverse City, MI",Michigan
+1538102,15381,TVF,"Thief River Falls, MN",Minnesota
+1538206,15382,TVI,"Thomasville, GA",Georgia
+1538302,15383,TVL,"Lake Tahoe, CA",California
+1538502,15385,TWA,"Twin Hills, AK",Alaska
+1538702,15387,TWD,"Port Townsend, WA",Washington
+1538902,15389,TWF,"Twin Falls, ID",Idaho
+1538903,15389,TWF,"Twin Falls, ID",Idaho
+1539301,15393,TX1,"Mesquite, TX",Texas
+1539601,15396,TX4,"Ballinger, TX",Texas
+1539801,15398,TX6,"Horseshoe Bay, TX",Texas
+1540103,15401,TXK,"Texarkana, AR",Arkansas
+1540104,15401,TXK,"Texarkana, AR",Arkansas
+1540602,15406,TYE,"Tyonek, AK",Alaska
+1541106,15411,TYR,"Tyler, TX",Texas
+1541107,15411,TYR,"Tyler, TX",Texas
+1541206,15412,TYS,"Knoxville, TN",Tennessee
+1542203,15422,UAM,"Guam, TT",U.S. Pacific Trust Territories and Possessions
+1542702,15427,UBF,"Chatham, MA",Massachusetts
+1543402,15434,UDD,"Bermuda Dunes, CA",California
+1544002,15440,UES,"Waukesha, WI",Wisconsin
+1544402,15444,UGB,"Pilot Point, AK",Alaska
+1544601,15446,UGI,"Uganik, AK",Alaska
+1544705,15447,UGN,"Waukegan, IL",Illinois
+1544706,15447,UGN,"Waukegan, IL",Illinois
+1544802,15448,UGS,"Ugashik, AK",Alaska
+1545405,15454,UIN,"Quincy, IL",Illinois
+1545802,15458,UKI,"Ukiah, CA",California
+1547202,15472,UMT,"Umiat, AK",Alaska
+1547802,15478,UNK,"Unalakleet, AK",Alaska
+1547803,15478,UNK,"Unalakleet, AK",Alaska
+1548102,15481,UOX,"Oxford, MS",Mississippi
+1548103,15481,UOX,"Oxford, MS",Mississippi
+1549705,15497,UST,"St. Augustine, FL",Florida
+1549802,15498,UT1,"Heber, UT",Utah
+1550406,15504,UTO,"Utopia, AK",Alaska
+1550801,15508,UUK,"Kuparuk, AK",Alaska
+1551101,15511,UVA,"Uvalde, TX",Texas
+1552501,15525,UXK,"Petaluma, CA",California
+1552902,15529,UXO,"Fitchburg, MA",Massachusetts
+1553002,15530,UXP,"Bay St. Louis, MS",Mississippi
+1553202,15532,UXR,"Monument Valley, UT",Utah
+1553402,15534,LPR,"Lorain/Elyria, OH",Ohio
+1554801,15548,VA4,"Leesburg, VA",Virginia
+1555005,15550,VAD,"Valdosta, GA",Georgia
+1555402,15554,VAK,"Chevak, AK",Alaska
+1556103,15561,VBG,"Lompoc, CA",California
+1556903,15569,VCT,"Victoria, TX",Texas
+1557001,15570,VCV,"Victorville, CA",California
+1557002,15570,VCV,"Victorville, CA",California
+1557003,15570,VCV,"Victorville, CA",California
+1557402,15574,VDI,"Vidalia, GA",Georgia
+1557902,15579,VDZ,"Valdez, AK",Alaska
+1558102,15581,VEE,"Venetie, AK",Alaska
+1558203,15582,VEL,"Vernal, UT",Utah
+1558903,15589,VGT,"Las Vegas, NV",Nevada
+1558904,15589,VGT,"Las Vegas, NV",Nevada
+1559901,15599,VIK,"Kavik River, AK",Alaska
+1560102,15601,VIS,"Visalia, CA",California
+1560702,15607,VLD,"Valdosta, GA",Georgia
+1560703,15607,VLD,"Valdosta, GA",Georgia
+1561503,15615,VNC,"Venice, FL",Florida
+1561801,15618,VNY,"Van Nuys, CA",California
+1562002,15620,VOK,"Camp Douglas, WI",Wisconsin
+1562404,15624,VPS,"Valparaiso, FL",Florida
+1562405,15624,VPS,"Valparaiso, FL",Florida
+1562503,15625,VPZ,"Valparaiso, IN",Indiana
+1562603,15626,VQS,"Vieques, PR",Puerto Rico
+1562805,15628,VRB,"Vero Beach, FL",Florida
+1563401,15634,VSF,"Springfield, VT",Vermont
+1563702,15637,VTN,"Valentine, NE",Nebraska
+1564002,15640,VUO,"Vancouver, WA",Washington
+1564805,15648,VWC,"Gallatin, TN",Tennessee
+1564902,15649,VWD,"Hanford, CA",California
+1565002,15650,VWE,"Chelan, WA",Washington
+1565602,15656,VWK,"Saratoga Springs, NY",New York
+1565603,15656,VWK,"Saratoga Springs, NY",New York
+1565902,15659,VWN,"Parker, AZ",Arizona
+1566002,15660,VWO,"Arlington, WA",Washington
+1566401,15664,VWS,"Wichita, KS",Kansas
+1568101,15681,VZF,"Afognak Straits, AK",Alaska
+1570001,15700,VZY,"Katmai Lodge, AK",Alaska
+1570601,15706,WA5,"Winthrop, WA",Washington
+1570902,15709,WAA,"Wales, AK",Alaska
+1572102,15721,WBB,"Stebbins, AK",Alaska
+1572505,15725,WBQ,"Beaver, AK",Alaska
+1573104,15731,WCR,"Chandalar, AK",Alaska
+1574101,15741,WFB,"Ketchikan, AK",Alaska
+1574902,15749,WGO,"Winchester, VA",Virginia
+1575401,15754,WHD,"Hyder, AK",Alaska
+1576902,15769,WJF,"Lancaster, CA",California
+1577901,15779,WKV,"Philadelphia, PA",Pennsylvania
+1578502,15785,WLK,"Selawik, AK",Alaska
+1579301,15793,WMK,"Meyers Chuck, AK",Alaska
+1579402,15794,WMO,"White Mountain, AK",Alaska
+1579802,15798,WNA,"Napakiak, AK",Alaska
+1580702,15807,WOW,"Willow, AK",Alaska
+1581503,15815,WQC,"Hamilton, MT",Montana
+1582502,15825,CWF,"Lake Charles, LA",Louisiana
+1583302,15833,WQU,"Portales, NM",New Mexico
+1583601,15836,WQX,"Kiavak, AK",Alaska
+1583902,15839,WRB,"Macon, GA",Georgia
+1584102,15841,WRG,"Wrangell, AK",Alaska
+1584202,15842,WRI,"Fort Dix, NJ",New Jersey
+1584802,15848,WSH,"Shirley, NY",New York
+1585205,15852,WSM,"Wiseman, AK",Alaska
+1585302,15853,WSN,"South Naknek, AK",Alaska
+1585502,15855,WST,"Westerly, RI",Rhode Island
+1585601,15856,WSX,"Westsound, WA",Washington
+1586105,15861,WTK,"Noatak, AK",Alaska
+1586206,15862,WTL,"Tuntutuliak, AK",Alaska
+1586602,15866,WTT,"Whittier, AK",Alaska
+1587703,15877,WVI,"Watsonville, CA",California
+1587902,15879,WVL,"Augusta/Waterville, ME",Maine
+1587903,15879,WVL,"Augusta/Waterville, ME",Maine
+1588102,15881,WWA,"Wasilla, AK",Alaska
+1588205,15882,WWD,"Cape May, NJ",New Jersey
+1588501,15885,WWP,"Whale Pass, AK",Alaska
+1588702,15887,WWT,"Newtok, AK",Alaska
+1588703,15887,WWT,"Newtok, AK",Alaska
+1589702,15897,WYS,"West Yellowstone, MT",Montana
+1591905,15919,XNA,"Fayetteville, AR",Arkansas
+1593402,15934,A8K,"Granite Point, AK",Alaska
+1595605,15956,XWW,"Driggs, ID",Idaho
+1596405,15964,XXE,"Lakewood, NJ",New Jersey
+1597102,15971,XXN,"Willits, CA",California
+1597202,15972,XXO,"Hurricane, UT",Utah
+1597302,15973,XXP,"Lakeport, CA",California
+1597602,15976,XXS,"Creswell, OR",Oregon
+1597802,15978,XXU,"Ashland, OR",Oregon
+1597902,15979,XXV,"Decatur, WA",Washington
+1598006,15980,LCQ,"Lake City, FL",Florida
+1598103,15981,XXX,"Mena, AR",Arkansas
+1598202,15982,XXY,"Fortuna, CA",California
+1599102,15991,YAK,"Yakutat, AK",Alaska
+1599103,15991,YAK,"Yakutat, AK",Alaska
+1609106,16091,YIP,"Detroit, MI",Michigan
+1609107,16091,YIP,"Detroit, MI",Michigan
+1610102,16101,YKM,"Yakima, WA",Washington
+1613305,16133,YNG,"Youngstown/Warren, OH",Ohio
+1613306,16133,YNG,"Youngstown/Warren, OH",Ohio
+1621802,16218,YUM,"Yuma, AZ",Arizona
+1631103,16311,ZNC,"Nyac, AK",Alaska
+1633503,16335,ZXB,"Albuquerque, NM",New Mexico
+1633602,16336,ZXC,"Gasquet, CA",California
+1633901,16339,ZXF,"Illinois Creek, AK",Alaska
+1634001,16340,ZXH,"Chomondely Sound, AK",Alaska
+1635301,16353,ZXU,"North Kingstown, RI",Rhode Island
+1636301,16363,FHB,"Fernandina Beach, FL",Florida
+1639005,16390,BVU,"Beluga, AK",Alaska
+1642204,16422,GUF,"Gulf Shores, AL",Alabama
+1642205,16422,GUF,"Gulf Shores, AL",Alabama
+1642504,16425,NY4,"Potsdam, NY",New York
+1642802,16428,L41,"Marble Canyon, AZ",Arizona
+1642905,16429,6B0,"Middlebury, VT",Vermont
+1644104,16441,CT1,"Plainville, CT",Connecticut
+1644201,16442,NY5,"Millbrook, NY",New York
+1644505,16445,ID1,"Driggs, ID",Idaho
+1645402,16454,VGC,"Hamilton, NY",New York
+1646301,16463,MD1,"Michellville, MD",Maryland
+1647904,16479,MA2,"Montague, MA",Massachusetts
+1648704,16487,MA3,"Taunton, MA",Massachusetts
+1649101,16491,PNN,"Princeton, ME",Maine
+1649701,16497,AL6,"Fairhope, AL",Alabama
+1649801,16498,NY7,"Skaneateles, NY",New York
+1649901,16499,NY6,"Johnstown, NY",New York
+1650001,16500,MN5,"Red Wing, MN",Minnesota
+1650301,16503,ME2,"Islesboro, ME",Maine
+1650404,16504,PA3,"Honesdale, PA",Pennsylvania
+1650901,16509,TN9,"Sevierville, TN",Tennessee
+1651004,16510,NC7,"Beaufort, NC",North Carolina
+1651201,16512,NY8,"Mattituck, NY",New York
+1651901,16519,PA4,"Carlisle, PA",Pennsylvania
+1652002,16520,DE2,"Middletown, DE",Delaware
+1652502,16525,PA5,"West Chester, PA",Pennsylvania
+1652604,16526,MA4,"Marshfield, MA",Massachusetts
+1652704,16527,MVC,"Monroeville, AL",Alabama
+1652801,16528,VA5,"Richmond, VA",Virginia
+1654001,16540,ME3,"Belfast, ME",Maine
+1654102,16541,OBE,"Okeechobee, FL",Florida
+1654103,16541,OBE,"Okeechobee, FL",Florida
+1654201,16542,RBW,"Walterboro, SC",South Carolina
+1654303,16543,MA5,"Northampton, MA",Massachusetts
+1654802,16548,NH1,"Hampton, NH",New Hampshire
+1655204,16552,NC8,"Burlington, NC",North Carolina
+1655301,16553,ME4,"Oxford, ME",Maine
+1655801,16558,LA2,"Hammond, LA",Louisiana
+1656001,16560,OR4,"Bend, OR",Oregon
+1656701,16567,7AK,"Akun, AK",Alaska
+1656802,16568,NJ4,"Ocean City, NJ",New Jersey
+1656901,16569,NY9,"Hornell, NY",New York
+1657103,16571,1NY,"Penn Yan, NY",New York
+1657104,16571,1NY,"Penn Yan, NY",New York
+1658201,16582,GA5,"Thomson, GA",Georgia
+1660301,16603,DHB,"Deer Harbor, WA",Washington
+1662401,16624,VT2,"Warren, VT",Vermont
+1662701,16627,ME5,"Bethel, ME",Maine
+1663501,16635,NM1,"Belen, NM",New Mexico
+1665601,16656,CT5,"Danielson, CT",Connecticut
+1665802,16658,GLE,"Gainesville, TX",Texas
+1666302,16663,IN6,"Jeffersonville, IN",Indiana
+1666601,16666,DE3,"Dover-Cheswold, DE",Delaware
+1666802,16668,A1K,"Deadhorse1, AK",Alaska
+1667901,16679,MRF,"Marfa, TX",Texas
+1668003,16680,N1Y,"Canandaigua, NY",New York
+1668101,16681,CT6,"East Haddam, CT",Connecticut
+1668203,16682,GTY,"Gettysburg, PA",Pennsylvania
+1668401,16684,PA8,"Collegeville, PA",Pennsylvania
+1670401,16704,NY3,"Brockport, NY",New York
+1671003,16710,MD2,"Indian Head, MD",Maryland
+1671101,16711,NV4,"Reno, NV",Nevada
+1671502,16715,N2Y,"Seneca Falls, NY",New York
+1672001,16720,A6K,"Fairbanks1, AK",Alaska
+1672506,16725,NV5,"Gerlach, NV",Nevada
+1672701,16727,NJ7,"New Jersey, NJ",New Jersey
+1672803,16728,N3C,"Franklin, NC",North Carolina
+1674501,16745,T6X,"Houston, TX",Texas
+1674801,16748,DYL,"Doylestown, PA",Pennsylvania
+1675103,16751,FL7,"Placida, FL",Florida
+1675503,16755,T8X,"Dallas, TX",Texas
+1676401,16764,FME,"Fort Meade, MD",Maryland
+1677101,16771,RNH,"New Richmond, WI",Wisconsin
+1677403,16774,VA8,"Richmond, VA",Virginia
+1677702,16777,P1A,"Farmington, PA",Pennsylvania
+1678301,16783,GA7,"Greensboro, GA",Georgia
+1678701,16787,RNM,"Ramona, CA",California
+1678901,16789,VHN,"Van Horn, TX",Texas
+1679501,16795,MN7,"Minneapolis, MN",Minnesota
+1680301,16803,A5K,"Paxson, AK",Alaska
+1680701,16807,MA6,"Hopedale, MA",Massachusetts
+1681303,16813,NH4,"Moultonboro, NH",New Hampshire
+1681502,16815,N4Y,"Southampton, NY",New York
+1681601,16816,FL8,"Deland, FL",Florida
+1681701,16817,NV6,"Pahrump, NV",Nevada
+1682101,16821,MI7,"South Haven, MI",Michigan
+1682901,16829,LNA,"West Palm Beach, FL",Florida
+1683001,16830,2NY,"Port Washington, NY",New York
+1683101,16831,3NY,"Suffolk, NY",New York
+1683203,16832,NYS,"New York, NY",New York
+1683204,16832,NYS,"New York, NY",New York
+1683801,16838,VA9,"Norfolk, VA",Virginia
+1684801,16848,2GA,"Camilla, GA",Georgia
+1685101,16851,NJ9,"Cross Keys, NJ",New Jersey
+1685301,16853,1TX,"Dumas, TX",Texas
+1685601,16856,VJI,"Abingdon, VA",Virginia
+1685602,16856,VJI,"Abingdon, VA",Virginia
+1685701,16857,SSF,"San Antonio, TX",Texas
+1686702,16867,N6Y,"Ellenville, NY",New York
+1686902,16869,XWA,"Williston, ND",North Dakota
+1687101,16871,CT7,"Chester, CT",Connecticut
+1687601,16876,SC6,"Charleston, SC",South Carolina
+1687901,16879,T4X,"Llano, TX",Texas
+1690101,16901,2FL,"West Palm Beach, FL",Florida
+1691001,16910,LOW,"Louisa, VA",Virginia
+1691402,16914,4CL,"El Mirage, CA",California
+1691801,16918,CO7,"Meeker, CO",Colorado
+1692301,16923,1AK,"Mertarvik, AK",Alaska
+1692302,16923,1AK,"Mertarvik, AK",Alaska
+1692701,16927,N8C,"Oak Island, NC",North Carolina
+1693502,16935,LNN,"Willoughby, OH",Ohio
+1693602,16936,MT3,"Ennis, MT",Montana
+1694201,16942,9TX,"Center, TX",Texas
+1694701,16947,T82,"Fredericksburg, TX",Texas
+1694801,16948,MKN,"Comanche, TX",Texas
+1695402,16954,BNH,"Boston, MA",Massachusetts
+1695403,16954,BNH,"Boston, MA",Massachusetts
+1695901,16959,1PA,"Connellsville, PA",Pennsylvania
+1697301,16973,AZ8,"Green Valley, AZ",Arizona
+1697402,16974,MD3,"Churchville, MD",Maryland
+1697601,16976,MLJ,"Milledgeville, GA",Georgia
+1698001,16980,2VA,"Williamsburg, VA",Virginia
+1698201,16982,2AK,"Deerpark, AK",Alaska
+1698301,16983,2WK,"Odessa, WA",Washington
+1698601,16986,PHK,"Pahokee, FL",Florida
+1698701,16987,BKT,"Blackstone, VA",Virginia
+1699001,16990,1NJ,"Andover, NJ",New Jersey
+1699101,16991,3NC,"Hendersonville, NC",North Carolina
+1699201,16992,3AK,"Tintina, AK",Alaska
+1699901,16999,PR1,"Cabo Rojo, PR",Puerto Rico
+1700201,17002,5GA,"Calhoun, GA",Georgia
+1700401,17004,OR5,"Condon, OR",Oregon
+1700701,17007,6GA,"Cornelia, GA",Georgia
+1700801,17008,2NJ,"Williamstown, NJ",New Jersey
+1701101,17011,6AK,"Newtok, AK",Alaska
+1701201,17012,3FL,"Wauchula, FL",Florida
+1701301,17013,TXX,"Fulshear, TX",Texas
+1701401,17014,SC7,"Allendale, SC",South Carolina
+1702001,17020,5CA,"Palmdale, CA",California
+1702102,17021,3NJ,"Camden, NJ",New Jersey
+1702301,17023,5NJ,"Newark, NJ",New Jersey
+1702401,17024,2PA,"Philadelphia, PA",Pennsylvania
+1703101,17031,1CT,"Somers, CT",Connecticut
+1703301,17033,OXD,"Oxford, OH",Ohio
+1703501,17035,6CA,"Little River, CA",California
+1703701,17037,2WA,"Tacoma, WA",Washington
+1703901,17039,4NC,"Andrews, NC",North Carolina
+1704001,17040,N8Y,"Harriman, NY",New York
+1704301,17043,NH6,"Newport, NH",New Hampshire
+1704401,17044,MD6,"Elkton, MD",Maryland
+1704501,17045,WI7,"Baraboo, WI",Wisconsin
+1704701,17047,MDN,"Madison, IN",Indiana
+1704801,17048,3VA,"West Point, VA",Virginia
+1704901,17049,5PA,"Allentown, PA",Pennsylvania
+1705001,17050,OWK,"Norridgewock, ME",Maine
+1705101,17051,5FL,"Apalachicola, FL",Florida
+1705201,17052,6PA,"Chambersburg, PA",Pennsylvania
+1705401,17054,MO6,"Lees Summit, MO",Missouri
+1705801,17058,BXK,"Buckeye, AZ",Arizona
+1706001,17060,7CA,"Lincoln, CA",California
+1706301,17063,2OH,"Coshocton, OH",Ohio
+1706401,17064,KY8,"Stanton, KY",Kentucky
+1706501,17065,7FL,"West Palm Beach, FL",Florida
+1707501,17075,JVI,"Manville, NJ",New Jersey
+1707601,17076,8FL,"Keystone Heights, FL",Florida
+1707801,17078,IL4,"Pittsfield, IL",Illinois
+1715501,17155,ANW,"Ainsworth, NE",Nebraska
+1716301,17163,05K,"Port Alsworth, AK",Alaska
